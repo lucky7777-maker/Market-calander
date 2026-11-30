@@ -412,7 +412,8 @@
     var hasEx = !!(e.explain && (e.explain.what || e.explain.why || e.explain.watch));
     var nt = eventTerms(e).length, nl = eventLinks(e).length;
     var sub = [];
-    if (hasEx || nt) sub.push('용어' + (nt ? ' ' + nt : ''));
+    if (hasEx) sub.push('해설');
+    if (nt) sub.push('용어 ' + nt);
     if (nl) sub.push('기사 ' + nl);
     var hot = (e.importance || 0) >= 3 ? ' hot' : '';
     return '<button type="button" class="ev-more' + hot + '" aria-expanded="false" aria-controls="ei-' + esc(e.id) + '">' +
