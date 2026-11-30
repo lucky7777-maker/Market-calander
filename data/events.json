@@ -1,0 +1,804 @@
+{
+  "title": "한국·미국 증시 주요 일정",
+  "timezone": "Asia/Seoul",
+  "updated_at": "2026-11-30T16:10:00+09:00",
+  "period": "2026-11-30 ~ 2027-01-04",
+  "events": [
+    {
+      "id": "msci-review-20261201",
+      "date": "2026-12-01",
+      "time": "06:00",
+      "market": "GLOBAL",
+      "category": "core",
+      "importance": 3,
+      "title": "MSCI 11월 정기변경 지수 적용",
+      "detail": "한국시간 12월 1일 06:00 적용(11/30 장 마감 기준). MSCI ACWI 13종목 편입·100종목 제외, MSCI World에 모더나·아리치아 편입.",
+      "source": "MSCI·인베스팅닷컴"
+    },
+    {
+      "id": "kr-trade-20261201",
+      "date": "2026-12-01",
+      "time": "09:00",
+      "market": "KR",
+      "category": "core",
+      "importance": 3,
+      "title": "한국 11월 수출입동향",
+      "detail": "산업통상부 발표. 11월 1~20일 수출 774억 달러(전년 대비 +101.5%), 반도체 비중 49.7%. 반도체 수출이 전체 흐름을 좌우.",
+      "source": "산업통상부·관세청"
+    },
+    {
+      "id": "us-jolts-20261202",
+      "date": "2026-12-02",
+      "time": "00:00",
+      "market": "US",
+      "category": "core",
+      "importance": 3,
+      "title": "미국 10월 JOLTS 구인·이직 보고서",
+      "detail": "현지 12/1 10:00 ET. 노동부 구인·이직 보고서 — 노동 수요 판단 지표.",
+      "source": "BLS"
+    },
+    {
+      "id": "us-ism-mfg-20261202",
+      "date": "2026-12-02",
+      "time": "00:00",
+      "market": "US",
+      "category": "core",
+      "importance": 3,
+      "title": "미국 11월 ISM 제조업 PMI",
+      "detail": "현지 12/1 10:00 ET. 제조업 경기 확장·위축 기준선 50.",
+      "source": "ISM"
+    },
+    {
+      "id": "mrvl-earnings-20261202",
+      "date": "2026-12-02",
+      "time": "06:30",
+      "market": "US",
+      "category": "earnings",
+      "importance": 2,
+      "title": "마벨테크놀로지(MRVL) FQ3 실적",
+      "detail": "2027 회계연도 3분기. 현지 12/1 장 마감 후 발표, 콘퍼런스콜 06:30 KST.",
+      "source": "기업 공시"
+    },
+    {
+      "id": "kr-cpi-20261202",
+      "date": "2026-12-02",
+      "time": "08:00",
+      "market": "KR",
+      "category": "core",
+      "importance": 2,
+      "title": "한국 11월 소비자물가동향",
+      "detail": "통계청 발표. 발표 시각은 통상 08:00 — 일정·시각 재확인 필요.",
+      "source": "통계청·미래에셋 리서치 캘린더",
+      "check": true
+    },
+    {
+      "id": "us-adp-20261202",
+      "date": "2026-12-02",
+      "time": "22:15",
+      "market": "US",
+      "category": "core",
+      "importance": 2,
+      "title": "미국 11월 ADP 민간고용",
+      "detail": "현지 12/2 08:15 ET. 12/4 고용보고서에 앞서 나오는 민간고용 선행 지표.",
+      "source": "ADP"
+    },
+    {
+      "id": "crm-snow-earnings-20261203",
+      "date": "2026-12-03",
+      "time": "07:00",
+      "market": "US",
+      "category": "earnings",
+      "importance": 2,
+      "title": "세일즈포스(CRM)·스노우플레이크(SNOW) 실적",
+      "detail": "현지 12/2 장 마감 후 발표, 콘퍼런스콜 07:00 KST. AI 소프트웨어 수요 확인.",
+      "source": "기업 공시"
+    },
+    {
+      "id": "us-claims-20261203",
+      "date": "2026-12-03",
+      "time": "22:30",
+      "market": "US",
+      "category": "core",
+      "importance": 2,
+      "title": "미국 신규 실업수당 청구건수",
+      "detail": "현지 12/3 08:30 ET. 노동부 주간 발표.",
+      "source": "노동부"
+    },
+    {
+      "id": "nvda-hearing-20261204",
+      "date": "2026-12-04",
+      "time": "00:00",
+      "market": "US",
+      "category": "core",
+      "importance": 3,
+      "title": "젠슨 황 엔비디아 CEO 미 상원 은행위 공개 청문회",
+      "detail": "현지 12/3 10:00 ET. 주제 '미국의 AI 우위 지키기: 수출통제 감독', 단독 증인. 지배구조와 대중 수출통제 준수 여부를 집중 질의할 전망.",
+      "source": "미 상원 은행위·Investing.com"
+    },
+    {
+      "id": "us-ism-svc-20261204",
+      "date": "2026-12-04",
+      "time": "00:00",
+      "market": "US",
+      "category": "core",
+      "importance": 3,
+      "title": "미국 11월 ISM 서비스업 PMI",
+      "detail": "현지 12/3 10:00 ET. 미국 경제의 3분의 2를 차지하는 서비스업 경기 지표.",
+      "source": "ISM"
+    },
+    {
+      "id": "tsla-meeting-20261204",
+      "date": "2026-12-04",
+      "time": "06:00",
+      "market": "US",
+      "category": "core",
+      "importance": 3,
+      "title": "테슬라 연례 주주총회",
+      "detail": "현지 12/3(목) 15:00 CT, 기가팩토리 텍사스·온라인. 안건은 이사 선임(머스크·덴홀름·스트라우벨), 임원보수 자문 표결, PwC 선임 — 스페이스X 합병 표결은 안건에 없음.",
+      "source": "테슬라 위임장"
+    },
+    {
+      "id": "us-nfp-20261204",
+      "date": "2026-12-04",
+      "time": "22:30",
+      "market": "US",
+      "category": "core",
+      "importance": 3,
+      "title": "미국 11월 고용보고서(NFP)",
+      "detail": "현지 12/4 08:30 ET. 12월 FOMC 전 마지막 고용지표 — 비농업 취업자 예상 +101K, 실업률 4.1%.",
+      "source": "BLS·미래에셋 리서치 캘린더"
+    },
+    {
+      "id": "nasdaq-23h-20261207",
+      "date": "2026-12-07",
+      "time": "11:00",
+      "market": "US",
+      "category": "core",
+      "importance": 3,
+      "title": "나스닥 23시간 야간 거래 개시",
+      "detail": "현지 12/6 21:00 ET 개시 → 한국시간 12/7 11:00. 야간 세션 21:00~04:00 ET(한국 11:00~18:00), 지정가 주문만 가능. NYSE Arca도 같은 일정. 시세 시스템 준비 상황에 따라 변경될 수 있음.",
+      "source": "나스닥·미래에셋 리서치 캘린더"
+    },
+    {
+      "id": "kr-gdp-20261209",
+      "date": "2026-12-09",
+      "time": null,
+      "market": "KR",
+      "category": "core",
+      "importance": 2,
+      "title": "한국 3분기 GDP 잠정치",
+      "detail": "한국은행. 발표 일정·시각 재확인 필요.",
+      "source": "미래에셋 리서치 캘린더",
+      "check": true
+    },
+    {
+      "id": "us-fomc-20261210",
+      "date": "2026-12-10",
+      "time": "04:00",
+      "market": "US",
+      "category": "core",
+      "importance": 3,
+      "title": "미국 12월 FOMC 금리 결정·점도표(SEP)",
+      "detail": "현지 12/9 14:00 ET 결정, 14:30 ET 기자회견. 2026년 마지막 회의. 현재 기준금리 3.75~4.00%, 시장은 0.25%p 인상을 기정사실로 보고 0.5%p 가능성과 새 점도표에 주목.",
+      "source": "연준·Investing.com"
+    },
+    {
+      "id": "avgo-earnings-20261210",
+      "date": "2026-12-10",
+      "time": "07:00",
+      "market": "US",
+      "category": "earnings",
+      "importance": 3,
+      "title": "브로드컴(AVGO) FQ4 실적",
+      "detail": "2026 회계연도 4분기. 현지 12/9 장 마감 후 발표, 콘퍼런스콜 07:00 KST. AI 반도체 수주·가이던스가 국내 공급망(이수페타시스·ISC·SK하이닉스)에 연동.",
+      "source": "기업 공시"
+    },
+    {
+      "id": "adbe-earnings-20261210",
+      "date": "2026-12-10",
+      "time": "07:00",
+      "market": "US",
+      "category": "earnings",
+      "importance": 1,
+      "title": "어도비(ADBE) FQ4 실적",
+      "detail": "2026 회계연도 4분기. 현지 12/9 장 마감 후 발표.",
+      "source": "기업 공시"
+    },
+    {
+      "id": "tsmc-revenue-20261210",
+      "date": "2026-12-10",
+      "time": "14:30",
+      "market": "GLOBAL",
+      "category": "earnings",
+      "importance": 2,
+      "title": "TSMC 11월 매출",
+      "detail": "월간 매출 발표(현지 12/10 00:30 ET). 파운드리 가동·AI 칩 수요의 선행 지표.",
+      "source": "TSMC"
+    },
+    {
+      "id": "kr-witching-20261210",
+      "date": "2026-12-10",
+      "time": "15:45",
+      "market": "KR",
+      "category": "core",
+      "importance": 3,
+      "title": "한국 선물·옵션 동시 만기(네 마녀의 날)",
+      "detail": "12월 둘째 목요일. 코스피200 선물·옵션 동시 만기(15:45)와 코스피200·코스닥150 정기변경이 같은 날.",
+      "source": "한국거래소"
+    },
+    {
+      "id": "us-cpi-20261210",
+      "date": "2026-12-10",
+      "time": "22:30",
+      "market": "US",
+      "category": "core",
+      "importance": 3,
+      "title": "미국 11월 CPI 소비자물가",
+      "detail": "현지 12/10 08:30 ET. FOMC 결정 다음 날 발표라 이번 회의 판단에는 반영되지 않음.",
+      "source": "BLS"
+    },
+    {
+      "id": "us-budget-20261211",
+      "date": "2026-12-11",
+      "time": null,
+      "market": "US",
+      "category": "issue",
+      "importance": 2,
+      "title": "미국 임시 예산(CR) 만료",
+      "detail": "임시 예산 만료 예정일 — 정부 폐쇄(셧다운) 리스크. 일정 재확인 필요.",
+      "source": "미래에셋 리서치 캘린더",
+      "check": true
+    },
+    {
+      "id": "boj-tankan-20261214",
+      "date": "2026-12-14",
+      "time": "08:50",
+      "market": "GLOBAL",
+      "category": "core",
+      "importance": 2,
+      "title": "BOJ 12월 단칸지수",
+      "detail": "일본은행 기업 체감경기 조사. 08:50 JST 발표 — 12/18 금리 결정의 배경 지표.",
+      "source": "일본은행"
+    },
+    {
+      "id": "us-ppi-20261215",
+      "date": "2026-12-15",
+      "time": "22:30",
+      "market": "US",
+      "category": "core",
+      "importance": 3,
+      "title": "미국 11월 PPI 생산자물가",
+      "detail": "현지 12/15 08:30 ET.",
+      "source": "BLS"
+    },
+    {
+      "id": "us-retail-20261216",
+      "date": "2026-12-16",
+      "time": "22:30",
+      "market": "US",
+      "category": "core",
+      "importance": 3,
+      "title": "미국 11월 소매판매",
+      "detail": "현지 12/16 08:30 ET. 인구조사국. 10월 +0.2%에서 이어지는 소비 흐름 확인.",
+      "source": "인구조사국"
+    },
+    {
+      "id": "ecb-20261217",
+      "date": "2026-12-17",
+      "time": "22:15",
+      "market": "GLOBAL",
+      "category": "core",
+      "importance": 3,
+      "title": "ECB 통화정책회의 금리 결정",
+      "detail": "현지 12/17 14:15 CET 결정, 14:45 CET 기자회견(한국 22:45). 2026년 마지막 회의·직원 전망 발표. 예금금리 2.50%, 0.25%p 인상이 유력.",
+      "source": "ECB"
+    },
+    {
+      "id": "boj-20261218",
+      "date": "2026-12-18",
+      "time": null,
+      "market": "GLOBAL",
+      "category": "core",
+      "importance": 3,
+      "title": "일본은행(BOJ) 금리 결정",
+      "detail": "12/17~18 회의, 결정은 18일. 발표 시각은 미정(보통 오전~정오 JST). 1.25% → 1.50% 인상이 시장 유력 전망.",
+      "source": "일본은행"
+    },
+    {
+      "id": "mu-earnings-20261218",
+      "date": "2026-12-18",
+      "time": "06:30",
+      "market": "US",
+      "category": "earnings",
+      "importance": 3,
+      "title": "마이크론(MU) FQ1 실적",
+      "detail": "2027 회계연도 1분기. 현지 12/17 장 마감 후 발표, 콘퍼런스콜 06:30 KST. HBM·D램 가격과 마진이 관전 포인트(SK하이닉스 연동).",
+      "source": "기업 공시"
+    },
+    {
+      "id": "nke-earnings-20261218",
+      "date": "2026-12-18",
+      "time": "07:00",
+      "market": "US",
+      "category": "earnings",
+      "importance": 1,
+      "title": "나이키(NKE) FQ2 실적",
+      "detail": "2027 회계연도 2분기. 현지 12/17 장 마감 후 발표.",
+      "source": "기업 공시"
+    },
+    {
+      "id": "us-quadwitching-20261218",
+      "date": "2026-12-18",
+      "time": null,
+      "market": "US",
+      "category": "core",
+      "importance": 3,
+      "title": "미국 트리플 위칭(분기 옵션·선물 동시 만기)",
+      "detail": "미국 현지 12/18(금) 장 마감 기준 → 한국시간 12/19 06:00. 지수·개별주 옵션과 선물이 함께 만기돼 거래량이 급증.",
+      "source": "CBOE·NYSE"
+    },
+    {
+      "id": "us-pce-20261223",
+      "date": "2026-12-23",
+      "time": "22:30",
+      "market": "US",
+      "category": "core",
+      "importance": 3,
+      "title": "미국 11월 PCE 물가지수",
+      "detail": "현지 12/23 08:30 ET. 연준이 가장 중시하는 물가 지표. 10월 PCE +3.8% y/y, 근원 +3.3%.",
+      "source": "BEA"
+    },
+    {
+      "id": "us-gdp-20261223",
+      "date": "2026-12-23",
+      "time": "22:30",
+      "market": "US",
+      "category": "core",
+      "importance": 2,
+      "title": "미국 3분기 GDP 확정치",
+      "detail": "현지 12/23 08:30 ET. 기업이익·산업별 GDP·주별 개인소득도 함께 발표.",
+      "source": "BEA"
+    },
+    {
+      "id": "us-earlyclose-20261224",
+      "date": "2026-12-24",
+      "time": "22:30",
+      "market": "US",
+      "category": "closed",
+      "importance": 3,
+      "title": "크리스마스 이브 — 미국 증시 조기 마감",
+      "detail": "미국 동부 13:00 마감 = 한국시간 12/25 03:00. 정규장은 12/24 22:30(KST) 개장.",
+      "source": "NYSE"
+    },
+    {
+      "id": "xmas-20261225",
+      "date": "2026-12-25",
+      "time": null,
+      "market": "GLOBAL",
+      "category": "closed",
+      "importance": 3,
+      "title": "크리스마스 — 한국·미국 증시 동시 휴장",
+      "detail": "한국거래소·NYSE·나스닥 모두 휴장. 성탄절이 금요일이라 12월 마지막 주 거래일은 28~30일 사흘뿐.",
+      "source": "한국거래소·NYSE"
+    },
+    {
+      "id": "kr-buydeadline-20261228",
+      "date": "2026-12-28",
+      "time": null,
+      "market": "KR",
+      "category": "issue",
+      "importance": 2,
+      "title": "배당기준일 12/31 종목 마지막 매수일",
+      "detail": "T+2 결제 기준 — 이날까지 매수해야 결산 배당 권리 확보. 기준일을 2~3월로 옮긴 종목은 해당 없음.",
+      "source": "한국거래소·예탁결제원"
+    },
+    {
+      "id": "kr-exdiv-20261229",
+      "date": "2026-12-29",
+      "time": null,
+      "market": "KR",
+      "category": "issue",
+      "importance": 2,
+      "title": "한국 배당락일",
+      "detail": "12월 결산 배당기준일(12/31) 종목의 배당락일. 이날부터 매수분은 배당 대상에서 제외.",
+      "source": "한국거래소"
+    },
+    {
+      "id": "kr-lastday-20261230",
+      "date": "2026-12-30",
+      "time": null,
+      "market": "KR",
+      "category": "core",
+      "importance": 3,
+      "title": "한국 증시 연말 폐장(마지막 거래일)",
+      "detail": "2026년 마지막 거래일. 정규장 15:30 종료.",
+      "source": "한국거래소"
+    },
+    {
+      "id": "fed-minutes-20261231",
+      "date": "2026-12-31",
+      "time": "04:00",
+      "market": "US",
+      "category": "core",
+      "importance": 2,
+      "title": "12월 FOMC 의사록 공개",
+      "detail": "현지 12/30 14:00 ET. 12/8~9 회의 의사록 — 인상 폭 논의 배경 확인.",
+      "source": "연준"
+    },
+    {
+      "id": "kr-holiday-20261231",
+      "date": "2026-12-31",
+      "time": null,
+      "market": "KR",
+      "category": "closed",
+      "importance": 3,
+      "title": "한국 증시 연말 휴장",
+      "detail": "한국거래소 연말 휴장일(배당기준일). 미국 증시는 정상 개장.",
+      "source": "한국거래소"
+    },
+    {
+      "id": "newyear-20270101",
+      "date": "2027-01-01",
+      "time": null,
+      "market": "GLOBAL",
+      "category": "closed",
+      "importance": 3,
+      "title": "신정 — 한국·미국 증시 휴장",
+      "detail": "한국거래소·NYSE·나스닥 모두 휴장.",
+      "source": "한국거래소·NYSE"
+    },
+    {
+      "id": "kr-firstday-20270104",
+      "date": "2027-01-04",
+      "time": "10:00",
+      "market": "KR",
+      "category": "core",
+      "importance": 2,
+      "title": "2027년 첫 거래일 (한국)",
+      "detail": "개장식으로 평소보다 1시간 늦은 10:00 개장.",
+      "source": "한국거래소"
+    },
+    {
+      "id": "ipo-adel-20261202",
+      "date": "2026-12-02",
+      "time": "09:00",
+      "market": "KR",
+      "category": "ipo",
+      "importance": 2,
+      "title": "아델 코스닥 상장",
+      "detail": "확정 공모가 25,000원 · 주관 삼성증권·미래에셋증권. 청약 11/23~24, 09:00 거래 시작.",
+      "source": "38커뮤니케이션·DART"
+    },
+    {
+      "id": "ipo-kmf-20261203",
+      "date": "2026-12-03",
+      "time": "09:00",
+      "market": "KR",
+      "category": "ipo",
+      "importance": 2,
+      "title": "케이엠에프 코스닥 상장",
+      "detail": "확정 공모가 17,800원 · 주관 IBK투자증권. 청약 11/24~25.",
+      "source": "38커뮤니케이션·DART"
+    },
+    {
+      "id": "ipo-sy12spac-20261203",
+      "date": "2026-12-03",
+      "time": "09:00",
+      "market": "KR",
+      "category": "ipo",
+      "importance": 1,
+      "title": "신영해피투모로우제12호스팩 상장",
+      "detail": "스팩(SPAC) · 공모가 2,000원 · 주관 신영증권.",
+      "source": "38커뮤니케이션·DART"
+    },
+    {
+      "id": "ipo-trcx-20261207",
+      "date": "2026-12-07",
+      "time": "22:30",
+      "market": "US",
+      "category": "ipo",
+      "importance": 2,
+      "title": "트랙스로지스(TRCX) 나스닥 상장",
+      "detail": "공모가 밴드 18~22달러, 100만주(약 2,300만 달러) · 주관 Roth Capital. NYSE IPO 캘린더 '12/7 주 예정'. 22:30(KST) 장 개시와 함께 시초가 형성.",
+      "source": "NYSE IPO 캘린더·Webull"
+    },
+    {
+      "id": "ipo-anh-20261208",
+      "date": "2026-12-08",
+      "time": "09:00",
+      "market": "KR",
+      "category": "ipo",
+      "importance": 1,
+      "title": "에이엔에이치스트럭쳐 코스닥 상장",
+      "detail": "확정 공모가 13,600원 · 주관 NH투자증권. 청약 11/27~30.",
+      "source": "38커뮤니케이션·DART"
+    },
+    {
+      "id": "ipo-enki-20261211",
+      "date": "2026-12-11",
+      "time": "09:00",
+      "market": "KR",
+      "category": "ipo",
+      "importance": 2,
+      "title": "엔키화이트햇 코스닥 상장",
+      "detail": "오펜시브 사이버보안 기업 · 확정 공모가 16,500원 · 주관 신영증권. 청약 12/1~2.",
+      "source": "38커뮤니케이션·아시아경제"
+    },
+    {
+      "id": "ipo-enjetbio-20261211",
+      "date": "2026-12-11",
+      "time": "09:00",
+      "market": "KR",
+      "category": "ipo",
+      "importance": 1,
+      "title": "엔젯바이오 코스닥 상장",
+      "detail": "확정 공모가 16,500원 · 주관 NH투자증권. 청약 12/1~2.",
+      "source": "38커뮤니케이션·DART"
+    },
+    {
+      "id": "ipo-woori1spac-20261214",
+      "date": "2026-12-14",
+      "time": "09:00",
+      "market": "KR",
+      "category": "ipo",
+      "importance": 1,
+      "title": "우리투자증권제1호스팩 상장",
+      "detail": "스팩(SPAC) · 공모가 2,000원 · 주관 우리투자증권.",
+      "source": "38커뮤니케이션·DART"
+    },
+    {
+      "id": "ipo-shinhan15spac-20261215",
+      "date": "2026-12-15",
+      "time": "09:00",
+      "market": "KR",
+      "category": "ipo",
+      "importance": 1,
+      "title": "신한제15호스팩 상장",
+      "detail": "스팩(SPAC) · 공모가 2,000원 · 주관 신한투자증권.",
+      "source": "38커뮤니케이션·DART"
+    },
+    {
+      "id": "ipo-dabeeo-20261218",
+      "date": "2026-12-18",
+      "time": "09:00",
+      "market": "KR",
+      "category": "ipo",
+      "importance": 2,
+      "title": "다비오 코스닥 상장",
+      "detail": "위성·드론 지구데이터 AI(어스아이) · 확정 공모가 16,600원 · 주관 대신증권. 청약 12/9~10.",
+      "source": "38커뮤니케이션·DART"
+    },
+    {
+      "id": "ipo-robostech-20261218",
+      "date": "2026-12-18",
+      "time": "09:00",
+      "market": "KR",
+      "category": "ipo",
+      "importance": 2,
+      "title": "로보스틱스 코스닥 상장",
+      "detail": "확정 공모가 22,000원 · 주관 한국투자증권. 청약 12/7~8.",
+      "source": "38커뮤니케이션·DART"
+    },
+    {
+      "id": "ipo-innovothera-20261218",
+      "date": "2026-12-18",
+      "time": "09:00",
+      "market": "KR",
+      "category": "ipo",
+      "importance": 2,
+      "title": "이노보테라퓨틱스 코스닥 상장",
+      "detail": "AI 신약개발 · 확정 공모가 24,000원 · 주관 한국투자증권. 청약 12/7~8. 일부 집계는 상장일을 12/16으로 표기 — 확인 필요.",
+      "source": "38커뮤니케이션·DART",
+      "check": true
+    },
+    {
+      "id": "ipo-motherspharm-20261218",
+      "date": "2026-12-18",
+      "time": "09:00",
+      "market": "KR",
+      "category": "ipo",
+      "importance": 2,
+      "title": "마더스제약 코스닥 상장",
+      "detail": "전문의약품 제약사 · 확정 공모가 14,500원 · 주관 KB증권·NH투자증권. 청약 12/8~9.",
+      "source": "38커뮤니케이션·DART"
+    },
+    {
+      "id": "ipo-interx-20261221",
+      "date": "2026-12-21",
+      "time": "09:00",
+      "market": "KR",
+      "category": "ipo",
+      "importance": 2,
+      "title": "인터엑스 코스닥 상장",
+      "detail": "제조 AX(자율제조) 기업 · 확정 공모가 13,000원 · 주관 한국투자증권·BNK투자증권. 청약 12/9~10. 일부 집계는 12/18 표기 — 확인 필요.",
+      "source": "38커뮤니케이션·DART",
+      "check": true
+    },
+    {
+      "id": "ipo-kb35spac-20261222",
+      "date": "2026-12-22",
+      "time": "09:00",
+      "market": "KR",
+      "category": "ipo",
+      "importance": 1,
+      "title": "KB제35호스팩 상장",
+      "detail": "스팩(SPAC) · 공모가 2,000원 · 주관 KB증권.",
+      "source": "38커뮤니케이션·DART"
+    },
+    {
+      "id": "ipo-xenon-20261223",
+      "date": "2026-12-23",
+      "time": "09:00",
+      "market": "KR",
+      "category": "ipo",
+      "importance": 2,
+      "title": "제논 코스닥 상장",
+      "detail": "엔터프라이즈 AX 플랫폼(제노스) · 확정 공모가 12,200원 · 주관 삼성증권. 청약 12/14~15. 일부 집계는 12/24 표기 — 확인 필요.",
+      "source": "38커뮤니케이션·DART",
+      "check": true
+    },
+    {
+      "id": "ipo-cischem-20261223",
+      "date": "2026-12-23",
+      "time": "09:00",
+      "market": "KR",
+      "category": "ipo",
+      "importance": 1,
+      "title": "씨아이에스케미칼 코스닥 상장",
+      "detail": "확정 공모가 6,800원 · 주관 KB증권. 청약 12/10~11.",
+      "source": "38커뮤니케이션·DART"
+    },
+    {
+      "id": "ipo-destin-20261223",
+      "date": "2026-12-23",
+      "time": "09:00",
+      "market": "KR",
+      "category": "ipo",
+      "importance": 2,
+      "title": "데스틴파워 코스닥 상장",
+      "detail": "연료전지·ESS 전력변환 기업 · 확정 공모가 11,000원 · 주관 한국투자증권. 청약 12/11~14.",
+      "source": "38커뮤니케이션·DART"
+    },
+    {
+      "id": "ipo-securei-20261224",
+      "date": "2026-12-24",
+      "time": "09:00",
+      "market": "KR",
+      "category": "ipo",
+      "importance": 1,
+      "title": "시큐어아이 코스닥 상장",
+      "detail": "확정 공모가 15,000원 · 주관 미래에셋증권. 청약 12/14~15.",
+      "source": "38커뮤니케이션·DART"
+    },
+    {
+      "id": "ipo-taeseok-20261224",
+      "date": "2026-12-24",
+      "time": "09:00",
+      "market": "KR",
+      "category": "ipo",
+      "importance": 1,
+      "title": "태석광학 코스닥 상장",
+      "detail": "아이웨어 기업 · 확정 공모가 20,200원 · 주관 신한투자증권·대신증권. 청약 12/14~15. 일부 집계는 12/23 표기 — 확인 필요.",
+      "source": "38커뮤니케이션·DART",
+      "check": true
+    },
+    {
+      "id": "ipo-kte-20261224",
+      "date": "2026-12-24",
+      "time": "09:00",
+      "market": "KR",
+      "category": "ipo",
+      "importance": 2,
+      "title": "케이티이(KTE) 코스닥 상장",
+      "detail": "선박·함정 전력·제어 장비 · 확정 공모가 23,000원 · 주관 NH투자증권. 청약 12/14~15.",
+      "source": "38커뮤니케이션·DART"
+    },
+    {
+      "id": "ipo-mds-20261224",
+      "date": "2026-12-24",
+      "time": "09:00",
+      "market": "KR",
+      "category": "ipo",
+      "importance": 1,
+      "title": "엠디에스코리아 코스닥 상장",
+      "detail": "델리 샐러드·간편식 · 확정 공모가 11,500원 · 주관 미래에셋증권. 청약 12/14~15.",
+      "source": "38커뮤니케이션·DART"
+    },
+    {
+      "id": "ipo-ninepay-20261229",
+      "date": "2026-12-29",
+      "time": "09:00",
+      "market": "KR",
+      "category": "ipo",
+      "importance": 2,
+      "title": "이나인페이 코스닥 상장",
+      "detail": "해외송금·결제 핀테크 · 확정 공모가 10,500원 · 주관 한국투자증권. 청약 12/16~17. 일부 집계는 12/28 표기 — 확인 필요.",
+      "source": "38커뮤니케이션·DART",
+      "check": true
+    },
+    {
+      "id": "ipo-pgt-20261229",
+      "date": "2026-12-29",
+      "time": "09:00",
+      "market": "KR",
+      "category": "ipo",
+      "importance": 1,
+      "title": "피지티 코스닥 상장",
+      "detail": "정밀화학 소재 · 확정 공모가 20,000원 · 주관 한국투자증권·유안타증권. 청약 12/17~18.",
+      "source": "38커뮤니케이션·DART"
+    }
+  ],
+  "watchlist": [
+    {
+      "id": "ipo-market",
+      "title": "12월 IPO 시장 — 미국은 연말 비수기, 한국은 24건",
+      "status": "상장 러시",
+      "updated": "2026-11-30",
+      "accent": "ipo",
+      "points": [
+        "한국: 12월 상장 예정 24건(공모주나우, 38커뮤니케이션·DART 기준 11/29). 스팩 4건 포함. 대부분 코스닥 기술특례·일반상장.",
+        "미국: 르네상스캐피털 기준 11/30 현재 이번 주·향후 예정된 공개 상장 없음. NYSE 캘린더에 잡힌 딜은 트랙스로지스(TRCX, 12/7 주)·프리마그로브(YHTE, 12/7 주) 등 소형주.",
+        "한국 상장일은 청약 후 확정되며 하루 이틀 조정될 수 있음 — 매매 전 한국거래소 KIND 공시로 재확인."
+      ]
+    },
+    {
+      "id": "tesla-spacex",
+      "title": "테슬라·스페이스X 합병 협상",
+      "status": "협상 진행",
+      "updated": "2026-11-30",
+      "accent": "core",
+      "points": [
+        "WSJ(11/29 현지) — 양사가 전액 주식교환 방식 합병을 논의 중이며 연말 이전 또는 직후 합의 가능성. 협상이 더 길어질 수도 있다고 보도.",
+        "양사 특별위원회: 테슬라(덴홀름·윌슨-톰슨·하퉁), 스페이스X(보타·글라인). 자문은 에버코어 / 골드만삭스·모건스탠리.",
+        "핵심 쟁점은 주식 교환비율 — 투자자·자문사는 테슬라 주주에 20% 이상 프리미엄이 필요하다고 봄.",
+        "성사 요건은 테슬라 전체 발행주식의 50% 초과 찬성. 12/3 주총 안건에는 합병 표결이 없어, 이번 주총은 합병 질의응답 자리가 될 전망.",
+        "합산 시가총액 약 3조 4천억 달러(스페이스X 1.8조 + 테슬라 1.6조) — 성사 시 사상 최대 M&A. EU·중국·미국 주(州) 법무장관 심사가 변수."
+      ]
+    },
+    {
+      "id": "nvda-governance",
+      "title": "엔비디아 지배구조·수출통제 리스크",
+      "status": "청문회 12/4 00:00",
+      "updated": "2026-11-30",
+      "accent": "core",
+      "points": [
+        "황 CEO가 12/3(현지) 미 상원 은행위 공개 청문회에 단독 증인으로 출석 — '미국의 AI 우위 지키기: 수출통제 감독'.",
+        "S&P글로벌이 엔비디아 신용등급(AA)을 '부정적 관찰대상'에 올리며 지배구조 문제를 지적.",
+        "결과에 따라 삼성전자·SK하이닉스 등 국내 공급망 종목도 함께 흔들릴 수 있음."
+      ]
+    },
+    {
+      "id": "us-shutdown",
+      "title": "미국 임시예산 만료(12/11) — 셧다운 리스크",
+      "status": "지켜보는 중",
+      "updated": "2026-11-30",
+      "accent": "issue",
+      "points": [
+        "임시 예산(CR) 만료 예정일이 12/11로 잡혀 있어, 협상 결렬 시 정부 폐쇄 가능성.",
+        "지표 발표 연기·변동성 확대 요인 — 일정 재확인 필요."
+      ]
+    },
+    {
+      "id": "kr-rate",
+      "title": "한국은행 기준금리 3.25% · 추가 인상 가능성",
+      "status": "긴축 기조",
+      "updated": "2026-11-30",
+      "accent": "issue",
+      "points": [
+        "한국은행이 11/26 기준금리를 연 3.25%로 인상하며 추가 인상 가능성을 열어둠.",
+        "미국 FOMC(12/10 04:00)도 인상이 유력 — 한·미 동반 긴축이 이어지면 성장주·부채 많은 기업에 부담."
+      ]
+    },
+    {
+      "id": "nasdaq-23h",
+      "title": "나스닥 23시간 거래 개시(12/7 11:00)",
+      "status": "일정 변경 가능",
+      "updated": "2026-11-30",
+      "accent": "issue",
+      "points": [
+        "야간 세션은 21:00~04:00 ET(한국 11:00~18:00), 지정가 주문만 가능.",
+        "시세 데이터 시스템 준비 상황에 따라 개시일이 바뀔 수 있음."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,434 @@
+/* 증시 일정 캘린더 — 데이터는 data/events.json 하나만 갱신하면 됩니다. */
+(function () {
+  'use strict';
+
+  var CAT = {
+    core: { label: '핵심' },
+    earnings: { label: '실적' },
+    ipo: { label: '상장' },
+    closed: { label: '휴장' },
+    issue: { label: '이슈' }
+  };
+  var MARKET = {
+    US: { label: '미국', flag: '🇺🇸', cls: 'us' },
+    KR: { label: '한국', flag: '🇰🇷', cls: 'kr' },
+    GLOBAL: { label: '글로벌', flag: '🌐', cls: 'global' }
+  };
+  var WD = ['일', '월', '화', '수', '목', '금', '토'];
+
+  var kstDate = new Intl.DateTimeFormat('en-CA', { timeZone: 'Asia/Seoul', year: 'numeric', month: '2-digit', day: '2-digit' });
+  var kstTime = new Intl.DateTimeFormat('en-GB', { timeZone: 'Asia/Seoul', hour: '2-digit', minute: '2-digit', hour12: false });
+
+  var $ = function (s, r) { return (r || document).querySelector(s); };
+
+  /* ── 날짜 유틸 (문자열 기반, UTC 연산) ── */
+  function pad(n) { return (n < 10 ? '0' : '') + n; }
+  function ms(s) { var p = s.split('-').map(Number); return Date.UTC(p[0], p[1] - 1, p[2]); }
+  function diffDays(a, b) { return Math.round((ms(a) - ms(b)) / 86400000); }
+  function dow(s) { return new Date(ms(s)).getUTCDay(); }
+  function monthOf(s) { return s.slice(0, 7); }
+  function labelDate(s) { var p = s.split('-').map(Number); return p[1] + '월 ' + p[2] + '일'; }
+  function dateKey(y, m, d) { return y + '-' + pad(m) + '-' + pad(d); }
+
+  function ddayText(dateStr, today) {
+    var n = diffDays(dateStr, today);
+    if (n === 0) return '오늘';
+    if (n === 1) return '내일';
+    if (n === -1) return '어제';
+    return n > 0 ? 'D-' + n : 'D+' + (-n);
+  }
+
+  var state = {
+    data: null,
+    today: kstDate.format(new Date()),
+    market: 'all',
+    cat: 'all',
+    view: 'calendar',
+    ym: null,
+    sel: null
+  };
+
+  /* ── 데이터 ── */
+  function load() {
+    fetch('data/events.json', { cache: 'no-cache' })
+      .then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
+      .then(function (d) { state.data = d; boot(); })
+      .catch(function (err) {
+        var app = $('#app');
+        var box = document.createElement('div');
+        box.className = 'err';
+        box.innerHTML = '<strong>일정 데이터를 불러오지 못했습니다.</strong><br>' +
+          '<code>data/events.json</code> 경로와 파일 형식을 확인하세요. (' + err.message + ')';
+        app.insertBefore(box, app.firstChild);
+      });
+  }
+
+  function boot() {
+    var d = state.data;
+    $('#updatedAt').textContent = fmtUpdated(d.updated_at);
+    state.ym = pickInitialMonth();
+    state.sel = pickInitialDay(state.ym);
+
+    bindControls();
+    renderSummary();
+    renderCalendar();
+    renderDayPanel();
+    renderList();
+    renderWatch();
+  }
+
+  function fmtUpdated(iso) {
+    if (!iso) return '—';
+    var dt = new Date(iso);
+    if (isNaN(dt.getTime())) return iso;
+    return kstDate.format(dt) + ' ' + kstTime.format(dt) + ' (KST)';
+  }
+
+  function pickInitialMonth() {
+    var p = state.today.split('-').map(Number);
+    var cands = [];
+    for (var i = 0; i < 3; i++) {
+      var dt = new Date(Date.UTC(p[0], p[1] - 1 + i, 1));
+      cands.push(dt.getUTCFullYear() + '-' + pad(dt.getUTCMonth() + 1));
+    }
+    var best = cands[0], bestN = -1;
+    cands.forEach(function (mo) {
+      var n = state.data.events.filter(function (e) { return monthOf(e.date) === mo; }).length;
+      if (n > bestN) { bestN = n; best = mo; }
+    });
+    return best;
+  }
+
+  function pickInitialDay(ym) {
+    if (monthOf(state.today) === ym) return state.today;
+    var inMonth = state.data.events.filter(function (e) { return monthOf(e.date) === ym; });
+    if (!inMonth.length) return ym + '-01';
+    var core = inMonth.filter(function (e) { return e.category === 'core'; })
+      .sort(byDateTime)[0];
+    return (core || inMonth.slice().sort(byDateTime)[0]).date;
+  }
+
+  /* ── 정렬 / 필터 ── */
+  function byDateTime(a, b) {
+    if (a.date !== b.date) return a.date < b.date ? -1 : 1;
+    var at = a.time || '00:00', bt = b.time || '00:00';
+    if (at !== bt) return at < bt ? -1 : 1;
+    return (b.importance || 0) - (a.importance || 0);
+  }
+
+  function matchMarket(e) {
+    if (state.market === 'all') return true;
+    return e.market === state.market || e.market === 'GLOBAL';
+  }
+  function matchCat(e) { return state.cat === 'all' || e.category === state.cat; }
+  function visible() { return state.data.events.filter(function (e) { return matchMarket(e) && matchCat(e); }); }
+
+  /* ── 요약 카드 ── */
+  function renderSummary() {
+    var today = state.today;
+    $('#todayLabel').textContent = labelDate(today) + ' ' + WD[dow(today)] + '요일 기준';
+
+    var cores = state.data.events.filter(function (e) { return e.category === 'core'; }).sort(byDateTime);
+    var week = cores.filter(function (e) {
+      var n = diffDays(e.date, today);
+      return n >= 0 && n <= 7;
+    }).slice(0, 4);
+
+    var list = $('#summaryList');
+    list.innerHTML = '';
+
+    if (!week.length) {
+      var next = cores.filter(function (e) { return diffDays(e.date, today) > 7; }).slice(0, 3);
+      if (!next.length) {
+        list.innerHTML = '<li class="summary-empty" style="display:block;background:none;border:0;padding:4px 2px">이번 주 예정된 핵심 일정이 없습니다.</li>';
+        return;
+      }
+      var note = document.createElement('li');
+      note.className = 'summary-empty';
+      note.style.cssText = 'display:block;background:none;border:0;padding:0 2px 2px';
+      note.textContent = '이번 주 핵심 일정은 없고, 다음 일정입니다.';
+      list.appendChild(note);
+      next.forEach(function (e) { list.appendChild(summaryRow(e, true)); });
+      return;
+    }
+    week.forEach(function (e) { list.appendChild(summaryRow(e, false)); });
+  }
+
+  function summaryRow(e, withDate) {
+    var mk = MARKET[e.market] || MARKET.GLOBAL;
+    var li = document.createElement('li');
+    li.className = diffDays(e.date, state.today) <= 1 ? '' : 'soon';
+    var timeTxt = e.time ? e.time : '종일';
+    var dateTxt = withDate ? ' · ' + labelDate(e.date) : '';
+    li.innerHTML =
+      '<span class="sdday">' + ddayText(e.date, state.today) + '</span>' +
+      '<span class="sflag">' + mk.flag + '</span>' +
+      '<span class="stitle">' + esc(e.title) + '<em>' + timeTxt + dateTxt + '</em></span>';
+    return li;
+  }
+
+  /* ── 달력 ── */
+  function renderCalendar() {
+    var p = state.ym.split('-').map(Number);
+    var y = p[0], m = p[1];
+    var startDow = dow(dateKey(y, m, 1));
+    var lastDay = new Date(Date.UTC(y, m, 0)).getUTCDate();
+
+    var vis = visible();
+    var byDate = {};
+    vis.forEach(function (e) { (byDate[e.date] = byDate[e.date] || []).push(e); });
+    Object.keys(byDate).forEach(function (k) { byDate[k].sort(byDateTime); });
+
+    var monthCount = vis.filter(function (e) { return monthOf(e.date) === state.ym; }).length;
+    $('#calMonth').textContent = y + '년 ' + m + '월';
+    $('#calCount').textContent = monthCount ? '일정 ' + monthCount + '건' : '일정 없음';
+
+    var grid = $('#calGrid');
+    grid.innerHTML = '';
+    var frag = document.createDocumentFragment();
+
+    for (var i = 0; i < startDow; i++) {
+      var blank = document.createElement('div');
+      blank.className = 'day empty';
+      frag.appendChild(blank);
+    }
+
+    for (var d = 1; d <= lastDay; d++) {
+      var key = dateKey(y, m, d);
+      var evs = byDate[key] || [];
+      var hasCore = evs.some(function (e) { return e.category === 'core'; });
+      var closedEvs = evs.filter(function (e) { return e.category === 'closed'; });
+      var hasClosed = closedEvs.length > 0;
+      var holTxt = closedEvs.some(function (e) { return e.title.indexOf('휴장') >= 0; }) ? '휴장' : '조기';
+      var w = dow(key);
+
+      var btn = document.createElement('button');
+      btn.type = 'button';
+      btn.className = 'day' + (w === 0 ? ' sun' : w === 6 ? ' sat' : '') +
+        (hasCore ? ' has-core' : '') + (hasClosed ? ' holiday' : '') +
+        (key === state.today ? ' is-today' : '') + (key === state.sel ? ' is-selected' : '');
+      btn.dataset.date = key;
+      btn.setAttribute('aria-label', labelDate(key) + ' ' + WD[w] + '요일, 일정 ' + evs.length + '건' +
+        (hasCore ? ', 핵심 일정 포함' : '') + (hasClosed ? ', 휴장' : ''));
+
+      var html = '<span class="dnum">' + d + '</span>';
+      if (hasClosed) html += '<span class="hol">' + holTxt + '</span>';
+
+      if (evs.length) {
+        var show = evs.slice(0, 3);
+        html += '<span class="dots">';
+        show.forEach(function (e) {
+          var mk = MARKET[e.market] || MARKET.GLOBAL;
+          var imp = e.importance || 2;
+          html += '<i class="dot ' + mk.cls + (imp >= 3 ? ' w3' : imp === 1 ? ' w1' : '') + '"></i>';
+        });
+        if (evs.length > 3) html += '<span class="more">+' + (evs.length - 3) + '</span>';
+        html += '</span>';
+      }
+      btn.innerHTML = html;
+      frag.appendChild(btn);
+    }
+
+    while ((startDow + lastDay) % 7 !== 0) {
+      var tail = document.createElement('div');
+      tail.className = 'day empty';
+      frag.appendChild(tail);
+      startDow++;
+    }
+
+    grid.appendChild(frag);
+  }
+
+  /* ── 선택한 날짜 상세 ── */
+  function renderDayPanel() {
+    var sel = state.sel;
+    if (!sel) return;
+    var w = dow(sel);
+    $('#dayTitle').textContent = labelDate(sel) + ' ' + WD[w] + '요일';
+    var dd = $('#dayDday');
+    dd.textContent = ddayText(sel, state.today);
+    dd.className = 'dday' + (diffDays(sel, state.today) < 0 ? ' muted' : '');
+
+    var all = state.data.events.filter(function (e) { return e.date === sel; }).sort(byDateTime);
+    var vis = all.filter(function (e) { return matchMarket(e) && matchCat(e); });
+
+    var box = $('#dayList');
+    box.innerHTML = '';
+
+    if (!vis.length) {
+      if (all.length) {
+        box.innerHTML = '<p class="day-empty">필터로 숨겨진 일정이 ' + all.length + '건 있습니다. ' +
+          '<button type="button" id="resetFilter" class="chip" style="margin-left:4px">전체 보기</button></p>';
+        var rb = $('#resetFilter');
+        if (rb) rb.addEventListener('click', function () {
+          state.market = 'all'; state.cat = 'all';
+          syncButtons(); renderAll();
+        });
+      } else {
+        box.innerHTML = '<p class="day-empty">이 날은 등록된 일정이 없습니다.</p>';
+      }
+      return;
+    }
+
+    var frag = document.createDocumentFragment();
+    vis.forEach(function (e) { frag.appendChild(evCard(e)); });
+    box.appendChild(frag);
+  }
+
+  function evCard(e) {
+    var mk = MARKET[e.market] || MARKET.GLOBAL;
+    var cat = CAT[e.category] || CAT.core;
+    var art = document.createElement('article');
+    art.className = 'ev cat-' + e.category + (diffDays(e.date, state.today) < 0 ? ' past' : '');
+    art.innerHTML =
+      '<div class="ev-top">' +
+        '<span class="mtag ' + mk.cls + '">' + mk.flag + ' ' + mk.label + '</span>' +
+        '<span class="ctag ' + e.category + '">' + cat.label + '</span>' +
+        (e.check ? '<span class="chk">일정 확인 중</span>' : '') +
+        '<span class="ev-time' + (e.time ? '' : ' allday') + '">' + (e.time || '종일') + '</span>' +
+      '</div>' +
+      '<h3>' + esc(e.title) + '</h3>' +
+      (e.detail ? '<p>' + esc(e.detail) + '</p>' : '') +
+      (e.source ? '<p class="src">출처 · ' + esc(e.source) + '</p>' : '');
+    return art;
+  }
+
+  /* ── 리스트 뷰 ── */
+  function renderList() {
+    var box = $('#listView');
+    var vis = visible().sort(byDateTime);
+    box.innerHTML = '';
+
+    if (!vis.length) {
+      box.innerHTML = '<div class="card"><p class="day-empty">조건에 맞는 일정이 없습니다.</p></div>';
+      return;
+    }
+
+    var groups = {};
+    var order = [];
+    vis.forEach(function (e) {
+      if (!groups[e.date]) { groups[e.date] = []; order.push(e.date); }
+      groups[e.date].push(e);
+    });
+
+    order.forEach(function (date) {
+      var evs = groups[date];
+      var w = dow(date);
+      var hasCore = evs.some(function (e) { return e.category === 'core'; });
+      var sec = document.createElement('section');
+      sec.className = 'dgroup' + (hasCore ? ' has-core' : '');
+      var head = '<div class="dhead"><h3>' + labelDate(date) + '</h3><span class="wd">' + WD[w] + '요일</span>' +
+        '<span class="dday' + (diffDays(date, state.today) < 0 ? ' muted' : '') + '">' +
+        ddayText(date, state.today) + '</span></div>';
+      sec.innerHTML = head + '<div class="day-list"></div>';
+      var inner = sec.querySelector('.day-list');
+      evs.forEach(function (e) { inner.appendChild(evCard(e)); });
+      box.appendChild(sec);
+    });
+  }
+
+  /* ── 수시 이슈 ── */
+  function renderWatch() {
+    var box = $('#watchList');
+    var items = state.data.watchlist || [];
+    box.innerHTML = '';
+    if (!items.length) { box.innerHTML = '<p class="day-empty">등록된 이슈가 없습니다.</p>'; return; }
+
+    items.forEach(function (w) {
+      var card = document.createElement('article');
+      card.className = 'wcard ' + (w.accent || 'issue');
+      var pts = (w.points || []).map(function (p) { return '<li>' + esc(p) + '</li>'; }).join('');
+      card.innerHTML =
+        '<div class="wtop"><h3>' + esc(w.title) + '</h3>' +
+        (w.status ? '<span class="wstatus">' + esc(w.status) + '</span>' : '') + '</div>' +
+        '<ul>' + pts + '</ul>' +
+        (w.updated ? '<p class="wmeta">업데이트 ' + esc(w.updated) + '</p>' : '');
+      box.appendChild(card);
+    });
+  }
+
+  /* ── 컨트롤 ── */
+  function bindControls() {
+    $('#marketSeg').addEventListener('click', function (ev) {
+      var b = ev.target.closest('[data-market]');
+      if (!b) return;
+      state.market = b.dataset.market;
+      syncButtons(); renderAll();
+    });
+
+    $('#catChips').addEventListener('click', function (ev) {
+      var b = ev.target.closest('[data-cat]');
+      if (!b) return;
+      state.cat = b.dataset.cat;
+      syncButtons(); renderAll();
+    });
+
+    document.querySelectorAll('[data-view]').forEach(function (b) {
+      b.addEventListener('click', function () {
+        state.view = b.dataset.view;
+        syncButtons(); renderViews();
+      });
+    });
+
+    $('#calGrid').addEventListener('click', function (ev) {
+      var cell = ev.target.closest('.day[data-date]');
+      if (!cell) return;
+      state.sel = cell.dataset.date;
+      renderCalendar(); renderDayPanel();
+      if (window.matchMedia('(max-width: 619px)').matches) {
+        var p = $('#dayPanel');
+        if (p) p.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }
+    });
+
+    $('#prevMonth').addEventListener('click', function () { shiftMonth(-1); });
+    $('#nextMonth').addEventListener('click', function () { shiftMonth(1); });
+  }
+
+  function shiftMonth(delta) {
+    var p = state.ym.split('-').map(Number);
+    var dt = new Date(Date.UTC(p[0], p[1] - 1 + delta, 1));
+    state.ym = dt.getUTCFullYear() + '-' + pad(dt.getUTCMonth() + 1);
+    if (monthOf(state.sel) !== state.ym) state.sel = pickInitialDay(state.ym);
+    renderCalendar(); renderDayPanel();
+  }
+
+  function syncButtons() {
+    document.querySelectorAll('[data-market]').forEach(function (b) {
+      var on = b.dataset.market === state.market;
+      b.classList.toggle('is-on', on);
+      b.setAttribute('aria-selected', on ? 'true' : 'false');
+    });
+    document.querySelectorAll('[data-cat]').forEach(function (b) {
+      b.classList.toggle('is-on', b.dataset.cat === state.cat);
+    });
+    document.querySelectorAll('[data-view]').forEach(function (b) {
+      var on = b.dataset.view === state.view;
+      b.classList.toggle('is-on', on);
+      b.setAttribute('aria-selected', on ? 'true' : 'false');
+    });
+  }
+
+  function renderViews() {
+    var cal = $('#calendarView'), list = $('#listView'), day = $('#dayPanel');
+    var isCal = state.view === 'calendar';
+    cal.hidden = !isCal;
+    day.hidden = !isCal;
+    list.hidden = isCal;
+    if (!isCal) renderList();
+  }
+
+  function renderAll() {
+    renderCalendar();
+    renderDayPanel();
+    if (state.view === 'list') renderList();
+  }
+
+  function esc(s) {
+    return String(s == null ? '' : s)
+      .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
+      .replace(/"/g, '&quot;');
+  }
+
+  load();
+})();
