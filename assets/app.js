@@ -25,7 +25,7 @@
      비밀번호 평문은 코드에 없다. SHA-256 해시를 비교하고,
      성공 시 해시를 localStorage에 기억해 다시 묻지 않는다. */
   var LOCK_KEY = 'mcal_unlocked_v1';
-  var PASS_SHA256 = 'fa68d2ed5f32f14746be3ce92a07e5dcc7431b3ac4e7717b6947a4054fae5c18';
+  var PASS_SHA256 = '9af15b336e6a9619928537df30b2e6a2376569fcf9d7e773eccede65606529a0';
 
   function hasCrypto() {
     return !!(window.crypto && window.crypto.subtle && window.TextEncoder);
