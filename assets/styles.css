@@ -73,6 +73,7 @@ body {
 
 /* ── hero ── */
 .hero {
+  position: relative;
   background: linear-gradient(160deg, var(--navy) 0%, var(--navy-2) 62%, #1d2a4a 100%);
   color: #f8fafc;
   padding: 22px 0 26px;
@@ -86,6 +87,59 @@ body {
 .hero-sub strong { color: #fff; font-weight: 700; }
 .hero-updated { margin: 10px 0 0; font-size: 11.5px; color: #8fa3c2; }
 .hero-updated span { color: #cfdcef; font-variant-numeric: tabular-nums; }
+
+/* 잠금 버튼 */
+.lockbtn {
+  position: absolute; top: 12px; right: 12px; z-index: 5;
+  width: 34px; height: 34px; border-radius: 50%;
+  display: grid; place-items: center; padding: 0;
+  background: rgba(255, 255, 255, .12); border: 1px solid rgba(255, 255, 255, .2);
+  color: #fff; font-size: 14px; line-height: 1; cursor: pointer;
+}
+.lockbtn:active { background: rgba(255, 255, 255, .25); }
+
+/* ── 잠금 화면 ── */
+body.locked { overflow: hidden; }
+.lock {
+  position: fixed; inset: 0; z-index: 300;
+  display: grid; place-items: center;
+  padding: 24px 20px calc(24px + env(safe-area-inset-bottom));
+  background: radial-gradient(120% 85% at 50% 0%, #1e2b4a 0%, #0b1220 62%);
+  color: #f8fafc;
+  -webkit-overflow-scrolling: touch;
+}
+.lock-card { width: 100%; max-width: 340px; text-align: center; }
+.lock-mark { font-size: 32px; line-height: 1; }
+.lock h2 { margin: 12px 0 5px; font-size: 21px; font-weight: 800; letter-spacing: -.02em; }
+.lock-sub { margin: 0 0 18px; font-size: 13px; color: #a9b8d0; }
+.lock-input {
+  width: 100%; box-sizing: border-box;
+  padding: 14px 10px 14px 24px; font: inherit;
+  font-size: 26px; font-weight: 800; letter-spacing: 16px;
+  text-align: center; color: #0b1220;
+  background: #fff; border: 0; border-radius: 14px; outline: none;
+  font-variant-numeric: tabular-nums;
+  box-shadow: 0 10px 26px rgba(0, 0, 0, .35);
+}
+.lock-input::placeholder { color: #c2ccdb; }
+.lock-input:focus { box-shadow: 0 0 0 3px #2563eb, 0 10px 26px rgba(0, 0, 0, .35); }
+.lock-btn {
+  width: 100%; margin-top: 10px; padding: 13px;
+  border: 0; border-radius: 14px; background: #2563eb; color: #fff;
+  font: inherit; font-size: 15px; font-weight: 800; cursor: pointer;
+}
+.lock-btn:active { transform: translateY(1px); }
+.lock-err { margin: 12px 0 0; font-size: 12.5px; font-weight: 700; color: #fda4af; }
+.lock-foot { margin: 22px 0 0; font-size: 11px; color: #7d8ca6; }
+
+@keyframes lock-shake {
+  10%, 90% { transform: translateX(-2px); }
+  20%, 80% { transform: translateX(3px); }
+  30%, 50%, 70% { transform: translateX(-5px); }
+  40%, 60% { transform: translateX(5px); }
+}
+.lock-card.shake { animation: lock-shake .5s ease-in-out; }
+@media (prefers-reduced-motion: reduce) { .lock-card.shake { animation: none; } }
 
 /* ── card ── */
 .card {
@@ -394,7 +448,7 @@ body {
 
 /* 인쇄 */
 @media print {
-  .controls, .nav-btn, .viewtoggle { display: none; }
+  .controls, .nav-btn, .viewtoggle, .lockbtn, .lock { display: none !important; }
   body { background: #fff; }
   .card, .wcard { box-shadow: none; }
 }

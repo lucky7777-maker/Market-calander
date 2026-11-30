@@ -21,6 +21,88 @@
 
   var $ = function (s, r) { return (r || document).querySelector(s); };
 
+  /* ── 입장 잠금 ────────────────────────────────────────────
+     비밀번호 평문은 코드에 없다. SHA-256 해시를 비교하고,
+     성공 시 해시를 localStorage에 기억해 다시 묻지 않는다. */
+  var LOCK_KEY = 'mcal_unlocked_v1';
+  var PASS_SHA256 = 'fa68d2ed5f32f14746be3ce92a07e5dcc7431b3ac4e7717b6947a4054fae5c18';
+
+  function hasCrypto() {
+    return !!(window.crypto && window.crypto.subtle && window.TextEncoder);
+  }
+
+  function sha256Hex(str) {
+    var data = new TextEncoder().encode(str);
+    return window.crypto.subtle.digest('SHA-256', data).then(function (buf) {
+      var b = new Uint8Array(buf), out = '', i;
+      for (i = 0; i < b.length; i++) out += (b[i] < 16 ? '0' : '') + b[i].toString(16);
+      return out;
+    });
+  }
+
+  function initLock() {
+    var lock = $('#lock'), form = $('#lockForm'), input = $('#lockInput'),
+        err = $('#lockErr'), btn = $('#lockBtn'),
+        card = lock ? lock.querySelector('.lock-card') : null;
+    if (!lock || !form || !input) return;
+
+    var remembered = false;
+    try { remembered = localStorage.getItem(LOCK_KEY) === PASS_SHA256; } catch (e) { remembered = false; }
+
+    function unlock(remember) {
+      lock.hidden = true;
+      document.body.classList.remove('locked');
+      if (remember) { try { localStorage.setItem(LOCK_KEY, PASS_SHA256); } catch (e) {} }
+    }
+
+    function fail(msg) {
+      err.hidden = false;
+      err.textContent = msg || '비밀번호가 맞지 않습니다.';
+      if (card) { card.classList.remove('shake'); void card.offsetWidth; card.classList.add('shake'); }
+      input.value = '';
+      input.focus();
+    }
+
+    function attempt() {
+      var v = input.value;
+      if (v.length !== 4 || !hasCrypto()) return;
+      sha256Hex(v).then(function (h) {
+        if (h === PASS_SHA256) unlock(true);
+        else fail('비밀번호가 맞지 않습니다.');
+      }).catch(function () { fail('잠금 확인 중 오류가 발생했습니다.'); });
+    }
+
+    form.addEventListener('submit', function (ev) { ev.preventDefault(); attempt(); });
+    input.addEventListener('input', function () {
+      input.value = input.value.replace(/[^0-9]/g, '').slice(0, 4);
+      err.hidden = true;
+      if (input.value.length === 4) attempt();
+    });
+
+    if (btn) btn.addEventListener('click', function () {
+      try { localStorage.removeItem(LOCK_KEY); } catch (e) {}
+      input.value = '';
+      err.hidden = true;
+      lock.hidden = false;
+      document.body.classList.add('locked');
+      window.scrollTo(0, 0);
+      input.focus();
+    });
+
+    if (remembered) {
+      unlock(false);
+    } else {
+      lock.hidden = false;
+      document.body.classList.add('locked');
+      setTimeout(function () { try { input.focus(); } catch (e) {} }, 120);
+    }
+
+    if (!hasCrypto()) {
+      err.hidden = false;
+      err.textContent = '이 페이지는 https 주소에서 열어야 잠금을 풀 수 있습니다.';
+    }
+  }
+
   /* ── 날짜 유틸 (문자열 기반, UTC 연산) ── */
   function pad(n) { return (n < 10 ? '0' : '') + n; }
   function ms(s) { var p = s.split('-').map(Number); return Date.UTC(p[0], p[1] - 1, p[2]); }
@@ -430,5 +512,6 @@
       .replace(/"/g, '&quot;');
   }
 
+  initLock();
   load();
 })();

@@ -3,15 +3,35 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow, noarchive, nosnippet, noimageindex">
+<meta name="googlebot" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
 <meta name="theme-color" content="#0b1220">
 <title>증시 일정 캘린더 | 한국·미국 주요 일정 (KST)</title>
 <meta name="description" content="한국·미국 증시 주요 일정을 한국시간(KST) 기준 월간 달력으로 한눈에. FOMC·CPI·고용보고서·네 마녀의 날·빅테크 실적·IPO·휴장일까지.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%230b1220'/%3E%3Crect x='18' y='26' width='64' height='56' rx='10' fill='none' stroke='%23f8fafc' stroke-width='7'/%3E%3Cpath d='M18 44h64' stroke='%23f8fafc' stroke-width='7'/%3E%3Cpath d='M34 18v16M66 18v16' stroke='%23e11d48' stroke-width='8' stroke-linecap='round'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="assets/styles.css">
 </head>
-<body>
+<body class="locked">
+
+<!-- 입장 잠금 -->
+<div class="lock" id="lock" role="dialog" aria-modal="true" aria-labelledby="lockTitle">
+  <div class="lock-card">
+    <div class="lock-mark" aria-hidden="true">📈</div>
+    <h2 id="lockTitle">증시 일정 캘린더</h2>
+    <p class="lock-sub">공유받은 4자리 비밀번호를 입력하세요</p>
+    <form id="lockForm" autocomplete="off" novalidate>
+      <input id="lockInput" class="lock-input" type="tel" inputmode="numeric" pattern="[0-9]*"
+             maxlength="4" placeholder="••••" aria-label="4자리 비밀번호" autocomplete="off">
+      <button type="submit" class="lock-btn">들어가기</button>
+    </form>
+    <p class="lock-err" id="lockErr" role="alert" hidden>비밀번호가 맞지 않습니다.</p>
+    <p class="lock-foot">링크를 공유받은 분만 볼 수 있는 페이지입니다.</p>
+  </div>
+</div>
 
 <header class="hero">
+  <button class="lockbtn" id="lockBtn" type="button" aria-label="화면 잠금" title="화면 잠금">🔒</button>
   <div class="wrap">
     <p class="eyebrow"><span class="flag">🇰🇷</span> 한국 · <span class="flag">🇺🇸</span> 미국 증시</p>
     <h1>증시 일정 캘린더</h1>

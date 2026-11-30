@@ -24,6 +24,27 @@ GitHub Pages로 서빙되며, 서버·빌드 과정이 없습니다.
 - **휴장·조기마감**: 회색 빗금 + `휴장` 배지
 - 오늘 = 검은 테두리, 선택한 날 = 파란 테두리
 
+## 접근 제한 (공유용 잠금)
+
+- **검색엔진 차단**: `index.html`의 `<meta name="robots" content="noindex, nofollow, noarchive, nosnippet, noimageindex">` + `robots.txt`(`Disallow: /`), `<meta name="referrer" content="no-referrer">` — 검색 결과에 노출되지 않습니다.
+- **입장 비밀번호**: 첫 화면 잠금 모달에서 4자리 입력. 한 번 맞히면 브라우저 `localStorage`에 기억되어 다시 묻지 않습니다(오른쪽 위 🔒 버튼으로 다시 잠금).
+- 초기 비밀번호는 **`7392`** — 링크와 함께 이 번호만 공유하면 됩니다.
+- 코드에는 평문이 없고 **SHA-256 해시로만 비교**합니다(`assets/app.js`의 `PASS_SHA256`).
+
+### 비밀번호 바꾸는 법
+
+```bash
+# 1) 새 4자리(또는 원하는 길이)의 SHA-256 해시 계산
+printf '%s' '1234' | sha256sum
+# 예: 03ac674216f3e15c761ee1a5e255f067953623c8b388b4459e13f978d7c846f4
+
+# 2) assets/app.js 의 PASS_SHA256 값을 위 해시로 교체 후 커밋·푸시
+# 3) 이미 잠금 해제한 기기는 🔒 버튼으로 잠그면 새 비밀번호가 적용됩니다.
+```
+
+> 이 잠금은 '링크를 아무나 못 보게' 하는 간단한 가림막입니다. 정적 페이지라 링크를 아는 사람이 소스를 볼 수 있으므로,
+> 생일·전화번호 같은 개인정보나 민감한 내용은 넣지 마세요.
+
 ## 데이터 갱신 방법
 
 `data/events.json`의 `events` 배열에 항목을 더하거나 고치고, `updated_at`을 현재 시각(KST)으로 바꾼 뒤 커밋·푸시하면 끝입니다.
@@ -77,10 +98,11 @@ git push
 
 ```
 market-calendar/
-├── index.html            화면 뼈대
+├── index.html            화면 뼈대(잠금 화면 포함)
 ├── assets/styles.css     디자인(모바일 우선, 다크모드 지원)
-├── assets/app.js         달력·리스트·필터 렌더링
+├── assets/app.js         잠금 확인 + 달력·리스트·필터 렌더링
 ├── data/events.json      ★ 일정 데이터 (여기만 갱신)
+├── robots.txt            검색엔진 수집 차단
 ├── .nojekyll             GitHub Pages가 파일을 그대로 서빙하도록
 └── README.md
 ```
