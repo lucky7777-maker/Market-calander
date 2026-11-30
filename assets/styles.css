@@ -293,10 +293,14 @@ body.locked { overflow: hidden; }
   background: var(--closed); border-radius: 4px; padding: 1px 3px; line-height: 1.25;
 }
 
-/* 핵심 일정이 있는 날 — 색을 뚜렷하게 */
-.day.has-core { background-color: var(--core-soft); border-color: color-mix(in srgb, var(--core) 30%, transparent); }
-.day.has-core .dnum { color: var(--core); font-weight: 800; }
-.day.has-core::before {
+/* 핵심 일정이 있는 날 — 색을 뚜렷하게 (3단계: 없음 / 핵심 / 최상위 핵심) */
+.day.has-core { background-color: color-mix(in srgb, var(--core) 5%, var(--card)); border-color: color-mix(in srgb, var(--core) 18%, transparent); }
+.day.has-major {
+  background-color: color-mix(in srgb, var(--core) 13%, var(--card));
+  border-color: color-mix(in srgb, var(--core) 40%, transparent);
+}
+.day.has-major .dnum { color: var(--core); font-weight: 800; }
+.day.has-major::before {
   content: ""; position: absolute; inset: 0 0 auto 0; height: 3px;
   background: linear-gradient(90deg, var(--core), #f43f5e);
 }

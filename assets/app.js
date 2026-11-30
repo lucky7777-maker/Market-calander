@@ -279,6 +279,7 @@
       var key = dateKey(y, m, d);
       var evs = byDate[key] || [];
       var hasCore = evs.some(function (e) { return e.category === 'core'; });
+      var hasMajor = evs.some(function (e) { return (e.importance || 0) >= 3; });
       var closedEvs = evs.filter(function (e) { return e.category === 'closed'; });
       var hasClosed = closedEvs.length > 0;
       var holTxt = closedEvs.some(function (e) { return e.title.indexOf('휴장') >= 0; }) ? '휴장' : '조기';
@@ -287,11 +288,12 @@
       var btn = document.createElement('button');
       btn.type = 'button';
       btn.className = 'day' + (w === 0 ? ' sun' : w === 6 ? ' sat' : '') +
-        (hasCore ? ' has-core' : '') + (hasClosed ? ' holiday' : '') +
+        (hasCore ? ' has-core' : '') + (hasMajor ? ' has-major' : '') +
+        (hasClosed ? ' holiday' : '') +
         (key === state.today ? ' is-today' : '') + (key === state.sel ? ' is-selected' : '');
       btn.dataset.date = key;
       btn.setAttribute('aria-label', labelDate(key) + ' ' + WD[w] + '요일, 일정 ' + evs.length + '건' +
-        (hasCore ? ', 핵심 일정 포함' : '') + (hasClosed ? ', 휴장' : ''));
+        (hasMajor ? ', 핵심 일정 포함' : '') + (hasClosed ? ', ' + holTxt : ''));
 
       var html = '<span class="dnum">' + d + '</span>';
       if (hasClosed) html += '<span class="hol">' + holTxt + '</span>';
