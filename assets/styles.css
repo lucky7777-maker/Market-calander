@@ -108,9 +108,18 @@ body.locked { overflow: hidden; }
   color: #f8fafc;
   -webkit-overflow-scrolling: touch;
 }
-.lock-card { width: 100%; max-width: 340px; text-align: center; }
+.lock-card {
+  width: 100%; max-width: 360px; text-align: center;
+  padding: 26px 22px 24px;
+  border-radius: 24px;
+  background: rgba(255, 255, 255, .045);
+  border: 1px solid rgba(255, 255, 255, .09);
+  box-shadow: 0 24px 60px -20px rgba(0, 0, 0, .6);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+}
 .lock-mark { font-size: 32px; line-height: 1; }
-.lock h2 { margin: 12px 0 5px; font-size: 21px; font-weight: 800; letter-spacing: -.02em; }
+.lock h2 { margin: 14px 0 6px; font-size: 21px; font-weight: 800; letter-spacing: -.02em; }
 .lock-sub { margin: 0 0 18px; font-size: 13px; color: #a9b8d0; }
 .lock-input {
   width: 100%; box-sizing: border-box;
