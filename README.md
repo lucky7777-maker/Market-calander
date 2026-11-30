@@ -28,7 +28,7 @@ GitHub Pages로 서빙되며, 서버·빌드 과정이 없습니다.
 
 - **검색엔진 차단**: `index.html`의 `<meta name="robots" content="noindex, nofollow, noarchive, nosnippet, noimageindex">` + `robots.txt`(`Disallow: /`), `<meta name="referrer" content="no-referrer">` — 검색 결과에 노출되지 않습니다.
 - **입장 비밀번호**: 첫 화면 잠금 모달에서 4자리 입력. 한 번 맞히면 브라우저 `localStorage`에 기억되어 다시 묻지 않습니다(오른쪽 위 🔒 버튼으로 다시 잠금).
-- 비밀번호는 저장소에 적지 않습니다. `assets/app.js`의 `PASS_SHA256`에 설정된 **SHA-256 해시로만 비교**하므로 코드·README 어디에도 평문이 남지 않고, 비밀번호 값은 따로 관리합니다. 바꾸는 법은 아래 항목을 따르세요.
+- 비밀번호는 저장소에 적지 않습니다. 코드는 `assets/app.js`의 `PASS_SHA256`에 설정된 **SHA-256 해시로만 비교**하고, 비밀번호 값은 잠금을 설정한 사람이 따로 관리합니다. 값을 정하거나 바꾸는 법은 아래 항목을 따르세요.
 
 ### 비밀번호 바꾸는 법
 
