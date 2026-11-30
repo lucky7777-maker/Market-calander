@@ -3,7 +3,7 @@
 한국·미국 증시 주요 일정을 **한국시간(KST)** 기준 월간 달력 한 장으로 보는 정적 웹사이트입니다.
 GitHub Pages로 서빙되며, 서버·빌드 과정이 없습니다.
 
-- 배포 주소: `https://lucky7777-maker.github.io/market-calendar/`
+- 배포 주소: `https://lucky7777-maker.github.io/Market-calander/`
 - 데이터 파일: `data/events.json` **(이 파일만 고쳐서 푸시하면 사이트가 자동 갱신됩니다)**
 
 ## 화면 구성
@@ -28,8 +28,7 @@ GitHub Pages로 서빙되며, 서버·빌드 과정이 없습니다.
 
 - **검색엔진 차단**: `index.html`의 `<meta name="robots" content="noindex, nofollow, noarchive, nosnippet, noimageindex">` + `robots.txt`(`Disallow: /`), `<meta name="referrer" content="no-referrer">` — 검색 결과에 노출되지 않습니다.
 - **입장 비밀번호**: 첫 화면 잠금 모달에서 4자리 입력. 한 번 맞히면 브라우저 `localStorage`에 기억되어 다시 묻지 않습니다(오른쪽 위 🔒 버튼으로 다시 잠금).
-- 초기 비밀번호는 **`7392`** — 링크와 함께 이 번호만 공유하면 됩니다.
-- 코드에는 평문이 없고 **SHA-256 해시로만 비교**합니다(`assets/app.js`의 `PASS_SHA256`).
+- 비밀번호는 저장소에 적지 않습니다. `assets/app.js`의 `PASS_SHA256`에 설정된 **SHA-256 해시로만 비교**하므로 코드·README 어디에도 평문이 남지 않고, 비밀번호 값은 따로 관리합니다. 바꾸는 법은 아래 항목을 따르세요.
 
 ### 비밀번호 바꾸는 법
 
