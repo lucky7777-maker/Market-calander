@@ -157,6 +157,7 @@
     renderDayPanel();
     renderList();
     renderWatch();
+    renderGlossary();
   }
 
   function fmtUpdated(iso) {
@@ -247,6 +248,14 @@
       '<span class="sflag">' + mk.flag + '</span>' +
       '<span class="stitle">' + esc(e.title) + (dateTxt ? '<em>' + dateTxt + '</em>' : '') + '</span>' +
       '<span class="stime">' + timeTxt + '</span>';
+    if (hasInfo(e)) {
+      li.dataset.date = e.date;
+      li.dataset.ev = e.id;
+      li.classList.add('clickable');
+      li.tabIndex = 0;
+      li.setAttribute('role', 'button');
+      li.setAttribute('aria-label', e.title + ' — 용어 설명과 관련 기사 열기');
+    }
     return li;
   }
 
@@ -365,6 +374,7 @@
     var cat = CAT[e.category] || CAT.core;
     var art = document.createElement('article');
     art.className = 'ev cat-' + e.category + (diffDays(e.date, state.today) < 0 ? ' past' : '');
+    art.dataset.evId = e.id;
     art.innerHTML =
       '<div class="ev-top">' +
         '<span class="mtag ' + mk.cls + '">' + mk.flag + ' ' + mk.label + '</span>' +
@@ -374,8 +384,140 @@
       '</div>' +
       '<h3>' + esc(e.title) + '</h3>' +
       (e.detail ? '<p>' + esc(e.detail) + '</p>' : '') +
-      (e.source ? '<p class="src">출처 · ' + esc(e.source) + '</p>' : '');
+      (e.source ? '<p class="src">출처 · ' + esc(e.source) + '</p>' : '') +
+      infoButton(e) + infoPanel(e);
     return art;
+  }
+
+  /* ── 핵심 링크: 용어·배경 설명 + 관련 기사 ──
+     events.json 의 terms / explain / links 를 그대로 그린다. */
+  function glossaryOf() { return (state.data && state.data.glossary) || {}; }
+
+  function eventTerms(e) {
+    var g = glossaryOf();
+    return (e.terms || []).map(function (k) { return g[k]; }).filter(Boolean);
+  }
+
+  function eventLinks(e) {
+    return (e.links || []).filter(function (l) { return l && /^https?:\/\//i.test(String(l.url || '')); });
+  }
+
+  function hasInfo(e) {
+    return !!((e.explain && (e.explain.what || e.explain.why || e.explain.watch)) ||
+      eventTerms(e).length || eventLinks(e).length);
+  }
+
+  function infoButton(e) {
+    if (!hasInfo(e)) return '';
+    var hasEx = !!(e.explain && (e.explain.what || e.explain.why || e.explain.watch));
+    var nt = eventTerms(e).length, nl = eventLinks(e).length;
+    var sub = [];
+    if (hasEx || nt) sub.push('용어' + (nt ? ' ' + nt : ''));
+    if (nl) sub.push('기사 ' + nl);
+    var hot = (e.importance || 0) >= 3 ? ' hot' : '';
+    return '<button type="button" class="ev-more' + hot + '" aria-expanded="false" aria-controls="ei-' + esc(e.id) + '">' +
+      '<span class="ev-more-ico" aria-hidden="true">' + (nl ? '📎' : '💡') + '</span>' +
+      '<span class="ev-more-label">관련 기사·용어 보기</span>' +
+      '<span class="ev-more-sub">' + esc(sub.join(' · ')) + '</span>' +
+      '<span class="ev-more-arrow" aria-hidden="true">▾</span></button>'; 
+  }
+
+  function infoPanel(e) {
+    if (!hasInfo(e)) return '';
+    var ex = e.explain || {};
+    var terms = eventTerms(e);
+    var links = eventLinks(e);
+    var html = '<div class="ei" id="ei-' + esc(e.id) + '" hidden>';
+
+    if (ex.what || ex.why || ex.watch) {
+      html += '<div class="ei-sec">' +
+        '<p class="ei-h">💡 이 일정이 뭐예요?</p>' +
+        (ex.what ? '<p class="ei-row">' + esc(ex.what) + '</p>' : '') +
+        (ex.why ? '<p class="ei-row"><b>왜 중요한가</b> ' + esc(ex.why) + '</p>' : '') +
+        (ex.watch ? '<p class="ei-row"><b>이번엔 볼 것</b> ' + esc(ex.watch) + '</p>' : '') +
+        '</div>';
+    }
+
+    if (terms.length) {
+      html += '<div class="ei-sec"><p class="ei-h">📖 용어 풀이</p><dl class="ei-terms">' +
+        terms.map(function (t) {
+          return '<div class="ei-term"><dt>' + esc(t.term || '') +
+            (t.full ? '<span>' + esc(t.full) + '</span>' : '') + '</dt>' +
+            '<dd>' + esc(t.body || '') + '</dd></div>';
+        }).join('') + '</dl></div>';
+    }
+
+    if (links.length) {
+      html += '<div class="ei-sec"><p class="ei-h">🔗 관련 기사 · 공식 자료 <span class="ei-num">' + links.length + '</span></p><ul class="ei-links">' +
+        links.map(function (l) {
+          var meta = [l.source, l.date].filter(Boolean).join(' · ');
+          return '<li><a href="' + esc(l.url) + '" target="_blank" rel="noopener noreferrer">' +
+            '<span class="ei-link-t">' + esc(l.title || l.url) + '<i class="ei-ext" aria-hidden="true"> ↗</i></span>' +
+            (meta ? '<span class="ei-link-m">' + esc(meta) + '</span>' : '') + '</a></li>';
+        }).join('') + '</ul></div>';
+    }
+
+    html += '</div>';
+    return html;
+  }
+
+  function toggleInfo(btn) {
+    var card = btn.closest('.ev') || btn.closest('.wcard');
+    if (!card) return;
+    var panel = card.querySelector('.ei');
+    if (!panel) return;
+    var open = panel.hidden;
+    panel.hidden = !open;
+    btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    btn.classList.toggle('is-open', open);
+    card.classList.toggle('is-open', open);
+  }
+
+  /* 요약 카드에서 핵심 일정을 누르면 그 날짜 패널로 이동해 설명을 펼친다. */
+  function openEvent(date, id) {
+    if (!date) return;
+    state.sel = date;
+    if (state.view !== 'calendar') {
+      state.view = 'calendar';
+      syncButtons();
+      renderViews();
+    }
+    renderCalendar();
+    renderDayPanel();
+    var card = null;
+    try {
+      card = $('#dayPanel').querySelector('[data-ev-id="' + (window.CSS && CSS.escape ? CSS.escape(id) : id) + '"]');
+    } catch (err) { card = null; }
+    if (!card) return;
+    var btn = card.querySelector('.ev-more');
+    if (btn && btn.getAttribute('aria-expanded') !== 'true') toggleInfo(btn);
+    card.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    card.classList.add('flash');
+    setTimeout(function () { card.classList.remove('flash'); }, 2400);
+  }
+
+  /* ── 용어 사전 ── */
+  function renderGlossary() {
+    var box = $('#glossaryList');
+    if (!box) return;
+    var g = glossaryOf();
+    var keys = Object.keys(g);
+    var sec = $('#glossarySection');
+    if (!keys.length) { if (sec) sec.hidden = true; return; }
+    var cnt = $('#glossaryCount');
+    if (cnt) cnt.textContent = keys.length + '개 용어';
+    box.innerHTML = '';
+    var frag = document.createDocumentFragment();
+    keys.forEach(function (k) {
+      var t = g[k] || {};
+      var d = document.createElement('details');
+      d.className = 'gl-item';
+      d.innerHTML = '<summary><span class="gl-term">' + esc(t.term || k) + '</span>' +
+        (t.full ? '<span class="gl-full">' + esc(t.full) + '</span>' : '') + '</summary>' +
+        '<p class="gl-body">' + esc(t.body || '') + '</p>';
+      frag.appendChild(d);
+    });
+    box.appendChild(frag);
   }
 
   /* ── 리스트 뷰 ── */
@@ -423,11 +565,28 @@
       var card = document.createElement('article');
       card.className = 'wcard ' + (w.accent || 'issue');
       var pts = (w.points || []).map(function (p) { return '<li>' + esc(p) + '</li>'; }).join('');
+      var wlinks = (w.links || []).filter(function (l) { return l && /^https?:\/\//i.test(String(l.url || '')); });
+      var wmore = '';
+      if (wlinks.length) {
+        wmore = '<button type="button" class="ev-more" aria-expanded="false" aria-controls="ei-w-' + esc(w.id) + '">' +
+          '<span class="ev-more-ico" aria-hidden="true">📎</span>' +
+          '<span class="ev-more-label">관련 기사·공식 자료</span>' +
+          '<span class="ev-more-sub">기사 ' + wlinks.length + '</span>' +
+          '<span class="ev-more-arrow" aria-hidden="true">▾</span></button>' +
+          '<div class="ei" id="ei-w-' + esc(w.id) + '" hidden><div class="ei-sec"><p class="ei-h">🔗 관련 기사 · 공식 자료</p><ul class="ei-links">' +
+          wlinks.map(function (l) {
+            var meta = [l.source, l.date].filter(Boolean).join(' · ');
+            return '<li><a href="' + esc(l.url) + '" target="_blank" rel="noopener noreferrer">' +
+              '<span class="ei-link-t">' + esc(l.title || l.url) + '<i class="ei-ext" aria-hidden="true"> ↗</i></span>' +
+              (meta ? '<span class="ei-link-m">' + esc(meta) + '</span>' : '') + '</a></li>';
+          }).join('') + '</ul></div></div>';
+      }
       card.innerHTML =
         '<div class="wtop"><h3>' + esc(w.title) + '</h3>' +
         (w.status ? '<span class="wstatus">' + esc(w.status) + '</span>' : '') + '</div>' +
         '<ul>' + pts + '</ul>' +
-        (w.updated ? '<p class="wmeta">업데이트 ' + esc(w.updated) + '</p>' : '');
+        (w.updated ? '<p class="wmeta">업데이트 ' + esc(w.updated) + '</p>' : '') +
+        wmore;
       box.appendChild(card);
     });
   }
@@ -468,6 +627,27 @@
 
     $('#prevMonth').addEventListener('click', function () { shiftMonth(-1); });
     $('#nextMonth').addEventListener('click', function () { shiftMonth(1); });
+
+    /* 핵심 링크·용어 보기 — 카드가 다시 그려져도 살아 있도록 위임 */
+    document.addEventListener('click', function (ev) {
+      var b = ev.target && ev.target.closest ? ev.target.closest('.ev-more') : null;
+      if (!b) return;
+      ev.preventDefault();
+      toggleInfo(b);
+    });
+
+    $('#summaryList').addEventListener('click', function (ev) {
+      var row = ev.target.closest ? ev.target.closest('li[data-date]') : null;
+      if (!row) return;
+      openEvent(row.dataset.date, row.dataset.ev);
+    });
+    $('#summaryList').addEventListener('keydown', function (ev) {
+      if (ev.key !== 'Enter' && ev.key !== ' ') return;
+      var row = ev.target.closest ? ev.target.closest('li[data-date]') : null;
+      if (!row) return;
+      ev.preventDefault();
+      openEvent(row.dataset.date, row.dataset.ev);
+    });
   }
 
   function shiftMonth(delta) {
