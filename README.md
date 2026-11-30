@@ -109,12 +109,27 @@ market-calendar/
 
 ## 배포 (GitHub Pages)
 
+- 사이트 주소: `https://lucky7777-maker.github.io/Market-calander/`
+- 저장소: `lucky7777-maker/Market-calander` (public)
+- 현재 Pages 소스는 **`gh-pages` 브랜치**입니다. 피클의 GitHub 앱 권한으로는 Pages 설정을 바꿀 수 없어(`403 Resource not accessible by integration`) `gh-pages` 브랜치를 올려 자동 활성화된 상태입니다.
+
+### 갱신할 때 (중요)
+
+`main`과 `gh-pages` 두 브랜치를 함께 올려야 사이트에 반영됩니다.
+
 ```bash
-# 저장소가 이미 있고 Pages가 켜져 있다면 push만 하면 됩니다.
-gh api -X POST repos/lucky7777-maker/market-calendar/pages \
-  -f 'source[branch]=main' -f 'source[path]=/'   # 최초 1회
-gh api repos/lucky7777-maker/market-calendar/pages --jq .html_url
+cd market-calendar
+git add -A && git commit -m "일정 업데이트"
+git push origin main
+git push -f origin main:gh-pages    # 사이트에 실제로 서빙되는 사본
 ```
+
+`handoffs/📈-증시-일정-사이트-제작-배포/deploy.sh`가 위 과정 + 배포 확인(200)까지 자동으로 합니다.
+
+> Settings → Pages → Source를 `main / (root)`로 바꾸면 `gh-pages` 동기화 없이 `main` 푸시만으로 갱신됩니다.
+> (브랜치를 바꾸면 `gh-pages` 브랜치는 지워도 됩니다.)
+
+파일을 고친 뒤에는 브라우저 캐시 때문에 최대 10분 정도 예전 화면이 보일 수 있습니다 — 새로고침하면 됩니다.
 
 ## 고지
 
