@@ -241,11 +241,12 @@
     var li = document.createElement('li');
     li.className = diffDays(e.date, state.today) <= 1 ? '' : 'soon';
     var timeTxt = e.time ? e.time : '종일';
-    var dateTxt = withDate ? ' · ' + labelDate(e.date) : '';
+    var dateTxt = withDate ? labelDate(e.date) : '';
     li.innerHTML =
       '<span class="sdday">' + ddayText(e.date, state.today) + '</span>' +
       '<span class="sflag">' + mk.flag + '</span>' +
-      '<span class="stitle">' + esc(e.title) + '<em>' + timeTxt + dateTxt + '</em></span>';
+      '<span class="stitle">' + esc(e.title) + (dateTxt ? '<em>' + dateTxt + '</em>' : '') + '</span>' +
+      '<span class="stime">' + timeTxt + '</span>';
     return li;
   }
 
