@@ -280,7 +280,7 @@
       var key = dateKey(y, m, d);
       var evs = byDate[key] || [];
       var hasCore = evs.some(function (e) { return e.category === 'core'; });
-      var hasMajor = evs.some(function (e) { return (e.importance || 0) >= 3; });
+      var hasMajor = evs.some(function (e) { return (e.importance || 0) >= 3 && e.category !== 'closed'; });
       var closedEvs = evs.filter(function (e) { return e.category === 'closed'; });
       var hasClosed = closedEvs.length > 0;
       var holTxt = closedEvs.some(function (e) { return e.title.indexOf('휴장') >= 0; }) ? '휴장' : '조기';
