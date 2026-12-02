@@ -1,7 +1,7 @@
 {
   "title": "한국·미국 증시 주요 일정",
   "timezone": "Asia/Seoul",
-  "updated_at": "2026-12-02T06:42+09:00",
+  "updated_at": "2026-12-03T06:45+09:00",
   "period": "2026-12-01 ~ 2027-01-04",
   "events": [
     {
@@ -355,6 +355,12 @@
           "url": "https://www.evdbs.com/%ed%85%8c%ec%8a%ac%eb%9d%bc-%eb%89%b4%ec%8a%a4/2026-11-29-tesla-shareholder-meeting-december-3-guide/",
           "source": "EV DBs",
           "date": "2026-11-29"
+        },
+        {
+          "title": "테슬라 주총서 스페이스X 합병 협상자 덴홀름 재선임 표결(Electrek)",
+          "url": "https://electrek.co/2026/12/02/tesla-tsla-annual-meeting-denholm-iss-glass-lewis-spacex-merger/",
+          "source": "Electrek",
+          "date": "2026-12-02"
         }
       ]
     },
