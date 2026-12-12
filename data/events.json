@@ -1,7 +1,7 @@
 {
   "title": "한국·미국 증시 주요 일정",
   "timezone": "Asia/Seoul",
-  "updated_at": "2026-12-12T06:48+09:00",
+  "updated_at": "2026-12-13T06:46+09:00",
   "period": "2026-12-01 ~ 2027-01-04",
   "events": [
     {
@@ -933,15 +933,15 @@
       "category": "issue",
       "importance": 2,
       "title": "미국 임시 예산(CR) 만료",
-      "detail": "임시 예산(CR, P.L. 119-103) 만료 12/11 23:59 ET. 상원 절차투표(85-14) 압도적 통과 후 최종 표결 조율 중(장기 셧다운 회피 유력).",
+      "detail": "임시 예산(CR, P.L. 119-103) 만료 12/11 23:59 ET. 상원 최종 통과(82-14) 후 12/12 트럼프 대통령 서명 완료 — 내년 3/19까지 연장으로 셧다운 회피.",
       "source": "미래에셋 리서치 캘린더",
       "terms": [
         "셧다운"
       ],
       "explain": {
-        "what": "미국 임시예산(CR)이 12월 11일 23:59 ET에 만료됩니다(법률 P.L. 119-103).",
-        "why": "이날까지 정식 예산이나 새 임시예산을 통과시키지 못하면 12일부터 연방정부 업무가 멈추는 셧다운이 시작됩니다. 지표 발표가 밀리거나 변동성이 커질 수 있습니다.",
-        "watch": "연장안 통과 여부(2~3월까지 연장한다는 이야기도 있습니다), 국방비 증액·전쟁 예산 조건을 둘러싼 협상."
+        "what": "미국 임시예산(CR)이 12월 11일 23:59 ET에 만료됨에 따라 상원이 12월 11일 밤 82-14로 연장안을 최종 가결했고, 12월 12일 트럼프 대통령이 서명해 발효됐습니다.",
+        "why": "예산 공백으로 연방정부 업무가 멈추는 셧다운과 지표 발표 지연 리스크가 해소됐습니다.",
+        "watch": "2027년 3월 19일 다음 시한까지의 예산 협상 및 국방·이란전 관련 추가 예산 논의."
       },
       "links": [
         {
@@ -961,6 +961,12 @@
           "url": "https://www.nbcnews.com/politics/congress/senate-votes-short-term-funding-bill-avert-shutdown-weekend-rcna613838",
           "source": "NBC News",
           "date": "2026-12-11"
+        },
+        {
+          "title": "Trump signs bill that keeps the government open and averts shutdown",
+          "url": "https://apnews.com/article/trump-government-shutdown-funding-march-deadline-f13c82f6a5b1f25e14dc8a0cf4792a03",
+          "source": "AP News",
+          "date": "2026-12-12"
         }
       ]
     },
@@ -1213,7 +1219,7 @@
       "category": "ipo",
       "importance": 2,
       "title": "다비오 코스닥 상장",
-      "detail": "위성·드론 지구데이터 AI(어스아이) · 공모가 10,000원 확정(희망 12,300~16,600원 하단 미만, 기관 74.28:1) · 주관 대신증권. 청약 12/9~10, 상장일 미정.",
+      "detail": "위성·드론 지구데이터 AI(어스아이) · 공모가 10,000원 확정(희망 12,300~16,600원 하단 미만, 기관 74.28:1) · 주관 대신증권. 청약 12/9~10, 12/18 상장 예정.",
       "source": "38커뮤니케이션·DART",
       "terms": [
         "공모가"
@@ -1227,6 +1233,12 @@
           "title": "38커뮤니케이션 신규상장 일정",
           "url": "http://www.38.co.kr/html/fund/ipo.htm?o=nw",
           "source": "38커뮤니케이션"
+        },
+        {
+          "title": "[주간 IPO] 제논·엠디에스코리아 등 4곳 청약…다비오 등 2곳 상장",
+          "url": "https://www.etoday.co.kr/news/view/2659839",
+          "source": "이투데이",
+          "date": "2026-12-12"
         }
       ],
       "check": true
@@ -1903,12 +1915,12 @@
     {
       "id": "us-shutdown",
       "title": "미국 임시예산 만료(12/11) — 셧다운 리스크",
-      "status": "상원 절차투표(85-14) 통과 · 최종 표결 진행 중",
-      "updated": "2026-12-12",
+      "status": "서명 완료 (3/19까지 연장 · 셧다운 회피)",
+      "updated": "2026-12-13",
       "accent": "issue",
       "points": [
-        "12/11 상원이 하원 통과 임시예산 연장안(내년 3/19까지)에 대한 절차투표(필리버스터 종결)를 85대 14로 통과시켰습니다.",
-        "일부 의원의 막판 일정 조율로 최종 표결이 주말로 넘어가더라도 장기 셧다운은 피할 가능성이 높습니다."
+        "12/11 밤 미국 상원이 하원 통과 임시예산 연장안(내년 3/19까지)을 82대 14로 최종 통과시켰습니다.",
+        "12/12 트럼프 대통령이 법안에 서명해 셧다운 위기가 해소됐으며, 다음 시한은 2027년 3월 19일입니다."
       ],
       "links": [
         {
@@ -1940,6 +1952,12 @@
           "url": "https://www.nbcnews.com/politics/congress/senate-votes-short-term-funding-bill-avert-shutdown-weekend-rcna613838",
           "source": "NBC News",
           "date": "2026-12-11"
+        },
+        {
+          "title": "Trump signs bill that keeps the government open and averts shutdown",
+          "url": "https://apnews.com/article/trump-government-shutdown-funding-march-deadline-f13c82f6a5b1f25e14dc8a0cf4792a03",
+          "source": "AP News",
+          "date": "2026-12-12"
         }
       ]
     },
