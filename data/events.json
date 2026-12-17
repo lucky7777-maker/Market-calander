@@ -1,7 +1,7 @@
 {
   "title": "한국·미국 증시 주요 일정",
   "timezone": "Asia/Seoul",
-  "updated_at": "2026-12-17T06:44+09:00",
+  "updated_at": "2026-12-18T06:45+09:00",
   "period": "2026-12-01 ~ 2027-01-04",
   "events": [
     {
@@ -1137,7 +1137,7 @@
       "category": "core",
       "importance": 3,
       "title": "ECB 통화정책회의 금리 결정",
-      "detail": "현지 12/17 14:15 CET 결정, 14:45 CET 기자회견(한국 22:45). 2026년 마지막 회의·직원 전망 발표. 예금금리 2.50%, 0.25%p 인상이 유력.",
+      "detail": "실제 0.25%p 인상(예금금리 2.50%→2.75%, 올해 세 번째 인상). 에너지 충격으로 2026·2027년 물가 전망 3.1% 상향, 추가 경로 선약속 유보.",
       "source": "ECB",
       "terms": [
         "ECB",
@@ -1149,6 +1149,12 @@
         "watch": "인상 폭, 추가 인상을 멈춘다는 신호가 나오는지, 2027~2028년 성장·물가 전망 수정."
       },
       "links": [
+        {
+          "title": "ECB 12월 통화정책 결정문 (25bp 인상)",
+          "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
+          "source": "ECB",
+          "date": "2026-12-17"
+        },
         {
           "title": "ECB 정책금리 현황",
           "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html",
@@ -1170,7 +1176,7 @@
       "category": "earnings",
       "importance": 3,
       "title": "마이크론(MU) FQ1 실적",
-      "detail": "2027 회계연도 1분기. 현지 12/17 장 마감 후 발표, 콘퍼런스콜 06:30 KST. HBM·D램 가격과 마진이 관전 포인트(SK하이닉스 연동).",
+      "detail": "FQ1 매출 636.1억 달러(전년비 +366%)·조정 EPS $39.93·매출총이익률 86.7%로 컨센서스 상회. FQ2 매출 가이던스 680억 달러 제시, 다만 연중 200% 급등 부담으로 시간외 -5%대.",
       "source": "기업 공시",
       "terms": [
         "HBM",
@@ -1182,6 +1188,12 @@
         "watch": "매출과 총마진(가이던스 86.25%) 달성, HBM 가격 인상 폭, 2분기 가이던스."
       },
       "links": [
+        {
+          "title": "마이크론 FY27 Q1 실적 공식 발표 (SEC Form 8-K)",
+          "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000042/a2027q1ex991-pressrelease.htm",
+          "source": "SEC EDGAR",
+          "date": "2026-12-17"
+        },
         {
           "title": "마이크론 1분기 실적 발표 안내",
           "url": "https://investors.micron.com/news/press-release/2026/Micron-Technology-to-Report-Fiscal-First-Quarter-Results-on-December-17-2026/default.aspx",
@@ -1204,7 +1216,7 @@
       "category": "earnings",
       "importance": 1,
       "title": "나이키(NKE) FQ2 실적",
-      "detail": "2027 회계연도 2분기. 현지 12/17 장 마감 후 발표.",
+      "detail": "FQ2 매출 110.2억 달러(-11%)·EPS $0.37로 예상치 하회(중화권 -29%). FY27 매출 한 자릿수 후반 감소·조정 EPS $1.15~$1.35 가이던스 유지, 시간외 -2%대.",
       "source": "기업 공시",
       "terms": [
         "컨퍼런스콜"
@@ -1215,6 +1227,12 @@
         "watch": "재고 축소, 중국 매출 반등 여부, 연간 가이던스."
       },
       "links": [
+        {
+          "title": "나이키 FY27 Q2 실적 공식 보도자료",
+          "url": "https://investors.nike.com/news-events/press-releases/detail/581/nike-inc-reports-fiscal-2027-second-quarter-results",
+          "source": "NIKE, Inc.",
+          "date": "2026-12-17"
+        },
         {
           "title": "나이키 2분기 실적·콘퍼런스콜 공지",
           "url": "https://investors.nike.com/news-events/press-releases/detail/580/nike-inc-announces-second-quarter-fiscal-2027-earnings-and-conference-call",
@@ -1759,7 +1777,7 @@
       "category": "core",
       "importance": 2,
       "title": "2027년 첫 거래일 (한국)",
-      "detail": "개장식으로 평소보다 1시간 늦은 10:00 개장.",
+      "detail": "한국거래소 12/17 확정 — 증권시장 10:00, 파생시장 09:45 개장(마감 동일). 넥스트레이드도 프리마켓 없이 10:00:30 시작.",
       "source": "한국거래소",
       "explain": {
         "what": "2027년 첫 거래일입니다. 개장식 때문에 평소보다 1시간 늦은 10:00에 엽니다.",
