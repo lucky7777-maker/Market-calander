@@ -1,7 +1,7 @@
 {
   "title": "한국·미국 증시 주요 일정",
   "timezone": "Asia/Seoul",
-  "updated_at": "2026-12-18T06:45+09:00",
+  "updated_at": "2026-12-19T06:47+09:00",
   "period": "2026-12-01 ~ 2027-01-04",
   "events": [
     {
@@ -1305,35 +1305,35 @@
       "category": "core",
       "importance": 3,
       "title": "일본은행(BOJ) 금리 결정",
-      "detail": "12/17~18 회의, 결정은 18일. 발표 시각은 미정(보통 오전~정오 JST). 1.25% → 1.50% 인상이 시장 유력 전망.",
+      "detail": "12/18 기준금리 0.25%p 인상(1.25% → 1.50%, 찬성 7·동결 소수의견 2). 올해 6·9월 이어 연 3회 인상(1989년 이후 처음), 1995년 4월 이후 31년 만에 최고치.",
       "source": "일본은행",
       "terms": [
         "BOJ",
         "기준금리"
       ],
       "explain": {
-        "what": "일본은행 금융정책결정회의(12/17~18) 결과가 나옵니다. 1.25%에서 1.50%로 0.25%p 인상이 시장의 유력한 전망입니다.",
-        "why": "한 해에 세 번째 인상이 되면 37년 만의 속도입니다. 엔화 약세를 막으려는 인상은 일본에서 빌린 돈으로 투자하던 엔캐리 자금을 되돌려 국내 증시 수급에도 영향을 줄 수 있습니다.",
-        "watch": "결정 시각(보통 오전~정오 JST), 우에다 총재 기자회견의 추가 인상 시사, 엔·달러 반응."
+        "what": "일본은행(BOJ)이 12월 18일 금융정책결정회의에서 기준금리를 1.25%에서 1.50%로 0.25%p 인상했습니다(7대 2 표결).",
+        "why": "연 3회 인상은 1989년 이후 처음이며, 근원 물가가 2% 목표에 부합한다는 판단과 엔저(달러·엔 160엔대)에 따른 수입 물가 압력을 반영했습니다.",
+        "watch": "우에다 총재의 추가 인상 시사와 엔·달러 환율 및 엔캐리 자금 흐름 변화."
       },
       "links": [
         {
-          "title": "日銀 植田総裁、12月利上げに含み",
-          "url": "https://www.nikkei.com/article/DGXZQOUB292JP0Z21C26A1000000/",
-          "source": "日本経済新聞",
-          "date": "2026-11-30"
+          "title": "Japan's central bank raises its benchmark interest rate to around 1.5%",
+          "url": "https://apnews.com/article/boj-japan-yen-rate-economy-655a56fd3df89ad97fb37e604f8f859c",
+          "source": "AP News",
+          "date": "2026-12-18"
         },
         {
-          "title": "Bank of Japan to raise rates in December, economists say",
-          "url": "https://www.investing.com/news/economy-news/bank-of-japan-to-raise-interest-rates-in-december-and-again-by-endmarch-economistssay-5037220",
+          "title": "BOJ raises key interest rate to 1.5%",
+          "url": "https://www3.nhk.or.jp/nhkworld/news/20261218de93640/",
+          "source": "NHK WORLD-JAPAN",
+          "date": "2026-12-18"
+        },
+        {
+          "title": "BOJ raises interest rates to 31-year high",
+          "url": "https://www.investing.com/news/economy-news/boj-raises-interest-rates-to-31year-high-5094102",
           "source": "Reuters·Investing.com",
-          "date": "2026-11-19"
-        },
-        {
-          "title": "BOJ chief signals strong chance of December rate hike",
-          "url": "https://asia.nikkei.com/economy/bank-of-japan/bank-of-japan-chief-signals-strong-chance-of-december-rate-hike",
-          "source": "Nikkei Asia",
-          "date": "2026-11-30"
+          "date": "2026-12-18"
         }
       ]
     },
@@ -1843,6 +1843,60 @@
           "title": "BLS 소비자물가지수 발표 일정",
           "url": "https://www.bls.gov/schedule/news_release/cpi.htm",
           "source": "미 노동부(BLS)"
+        }
+      ]
+    },
+    {
+      "id": "us-ppi-20270114",
+      "date": "2027-01-14",
+      "time": "22:30",
+      "market": "US",
+      "category": "core",
+      "importance": 2,
+      "title": "미국 12월 PPI 생산자물가",
+      "detail": "현지 1/14 08:30 ET. 12월 CPI(1/13) 발표 다음 날 공개되는 도매 물가 지표.",
+      "source": "BLS",
+      "terms": [
+        "PPI",
+        "근원물가"
+      ],
+      "explain": {
+        "what": "미국 2026년 12월 생산자물가지수 발표(한국 22:30).",
+        "why": "기업 단계의 도매 물가 흐름을 보여주며, 1월 말 FOMC를 앞두고 PCE 물가 전망을 가늠하는 선행 지표입니다.",
+        "watch": "전월·전년 대비 PPI와 근원 PPI가 전날 발표된 CPI 흐름과 일치하는지 여부."
+      },
+      "links": [
+        {
+          "title": "Schedule of Releases for the Producer Price Index",
+          "url": "https://www.bls.gov/schedule/news_release/ppi.htm",
+          "source": "미 노동부(BLS)"
+        }
+      ]
+    },
+    {
+      "id": "us-retail-20270115",
+      "date": "2027-01-15",
+      "time": "22:30",
+      "market": "US",
+      "category": "core",
+      "importance": 2,
+      "title": "미국 12월 소매판매",
+      "detail": "현지 1/15 08:30 ET. 연말 홀리데이 쇼핑 시즌 소비 흐름 확인 지표.",
+      "source": "Census Bureau",
+      "terms": [
+        "CPI",
+        "PCE"
+      ],
+      "explain": {
+        "what": "미국 2026년 12월 월간 소매판매 잠정치 발표(한국 22:30).",
+        "why": "미국 GDP의 약 70%를 차지하는 개인 소비가 연말 쇼핑 시즌 동안 얼마나 견조했는지 확인하는 지표입니다.",
+        "watch": "전월 대비 전체 소매판매 및 자동차·휘발유 제외 근원 소매판매 증감률."
+      },
+      "links": [
+        {
+          "title": "Monthly Retail Trade - Release Schedule",
+          "url": "https://www.census.gov/retail/release_schedule.html",
+          "source": "미 인구조사국(Census Bureau)"
         }
       ]
     }
