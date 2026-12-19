@@ -1,7 +1,7 @@
 {
   "title": "한국·미국 증시 주요 일정",
   "timezone": "Asia/Seoul",
-  "updated_at": "2026-12-19T06:47+09:00",
+  "updated_at": "2026-12-20T06:43+09:00",
   "period": "2026-12-01 ~ 2027-01-04",
   "events": [
     {
@@ -1388,6 +1388,33 @@
       ]
     },
     {
+      "id": "us-rebalance-20261221",
+      "date": "2026-12-21",
+      "time": "23:30",
+      "market": "US",
+      "category": "index",
+      "importance": 2,
+      "title": "S&P 500·나스닥 100 분기 리밸런싱 발효",
+      "detail": "12/18(금) 종가 기준 패시브 자금 반영 뒤 12/21(월) 개장부터 새 비중 적용.",
+      "source": "S&P Dow Jones · Nasdaq",
+      "terms": [
+        "리밸런싱"
+      ],
+      "explain": {
+        "what": "분기마다 S&P 500과 나스닥 100 지수의 편입·편출 종목과 시가총액 비중이 바뀌어 12/21(월) 정규장부터 새 비중이 적용됩니다.",
+        "why": "전 거래일(12/18) 종가에 맞춰 인덱스 펀드·ETF가 대량 매매를 끝낸 뒤 첫 거래일이라, 비중이 커지거나 줄어든 종목의 단기 수급 변화가 나타날 수 있습니다.",
+        "watch": "개장 직후 빅테크·신규 편입 종목의 거래량과 수급 쏠림 여부."
+      },
+      "links": [
+        {
+          "title": "Wall Street Week Ahead (Dec. 21–25, 2026)",
+          "url": "https://premarketletter.com/en-us/wall-street-week-ahead-dec-21-2026",
+          "source": "Premarket Letter",
+          "date": "2026-12-19"
+        }
+      ]
+    },
+    {
       "id": "ipo-destin-20261222",
       "date": "2026-12-22",
       "time": "09:00",
@@ -1406,44 +1433,50 @@
       ]
     },
     {
-      "id": "ipo-kb35spac-20261222",
-      "date": "2026-12-22",
-      "time": "09:00",
-      "market": "KR",
-      "category": "ipo",
+      "id": "us-cb-20261223",
+      "date": "2026-12-23",
+      "time": "00:00",
+      "market": "US",
+      "category": "macro",
       "importance": 1,
-      "title": "KB제35호스팩 상장",
-      "detail": "스팩(SPAC) · 공모가 2,000원 · 주관 KB증권.",
-      "source": "38커뮤니케이션·DART",
+      "title": "미국 12월 컨퍼런스보드 소비자신뢰지수",
+      "detail": "현지 12/22 10:00 ET(한국 12/23 00:00). 시장 예상 102.9(이전 11월 103.3).",
+      "source": "Conference Board",
+      "explain": {
+        "what": "미국 소비자들이 현재 경기와 앞으로의 소득·고용 여건을 어떻게 느끼는지 조사해 발표하는 지표입니다.",
+        "why": "미국 GDP의 약 70%가 소비에서 나오기 때문에, 소비자 심리가 꺾이는지 버티는지 가늠하는 참고 지표가 됩니다.",
+        "watch": "예상치(102.9) 및 전월(103.3) 대비 방향성과 인플레이션 기대치 변화."
+      },
       "links": [
         {
-          "title": "38커뮤니케이션 신규상장 일정",
-          "url": "http://www.38.co.kr/html/fund/ipo.htm?o=nw",
-          "source": "38커뮤니케이션"
+          "title": "Weekly Markets Planner: Dec. 21–25, 2026",
+          "url": "https://www.morningstar.com/markets/whats-happening-markets-this-week",
+          "source": "Morningstar",
+          "date": "2026-12-18"
         }
       ]
     },
     {
-      "id": "ipo-xenon-20261223",
-      "date": "2026-12-24",
+      "id": "ipo-mds-20261224",
+      "date": "2026-12-23",
       "time": "09:00",
       "market": "KR",
       "category": "ipo",
-      "importance": 2,
-      "title": "제논 코스닥 상장",
-      "detail": "엔터프라이즈 AX 플랫폼(제노스) · 확정 공모가 8,000원(희망 9,700~12,200원 하단 미만, 기관 65.52:1) · 주관 삼성증권. 일반청약(12/14~15) 123.88:1 마감, 납입·환불 12/17, 상장 12/24(목) 확정.",
+      "importance": 1,
+      "title": "엠디에스코리아 코스닥 상장",
+      "detail": "델리 샐러드·간편식 · 확정 공모가 11,500원(밴드 상단, 기관 879.92:1 · 확약 1.07%) · 주관 미래에셋증권. 일반청약(12/14~15) 1,795.57:1 흥행 마감, 납입·환불 12/17, 상장 12/23(수) 확정.",
       "source": "38커뮤니케이션·DART",
       "links": [
         {
-          "title": "38커뮤니케이션 제논 IPO 일정(상장일 12/24)",
-          "url": "http://www.38.co.kr/html/ipo/ipo.htm?key=1&no=3543&o=v",
-          "source": "38커뮤니케이션"
+          "title": "[엠디에스코리아 IPO] 수요예측서 흥행, 공모가 상단 확정",
+          "url": "https://www.thebell.co.kr/front/newsview.asp?key=202612111703169080108743",
+          "source": "더벨",
+          "date": "2026-12-11"
         },
         {
-          "title": "제논, 공모가 8000원 확정…수요예측 경쟁률 65.5대 1",
-          "url": "https://newspim.com/news/view/20261211000923",
-          "source": "뉴스핌",
-          "date": "2026-12-11"
+          "title": "38커뮤니케이션 신규상장 일정",
+          "url": "http://www.38.co.kr/html/fund/ipo.htm?o=nw",
+          "source": "38커뮤니케이션"
         },
         {
           "title": "엠디에스코리아/제논, 공모청약 마감날 청약경쟁률",
@@ -1515,50 +1548,32 @@
       ]
     },
     {
-      "id": "ipo-mds-20261224",
-      "date": "2026-12-23",
+      "id": "ipo-xenon-20261223",
+      "date": "2026-12-24",
       "time": "09:00",
       "market": "KR",
       "category": "ipo",
-      "importance": 1,
-      "title": "엠디에스코리아 코스닥 상장",
-      "detail": "델리 샐러드·간편식 · 확정 공모가 11,500원(밴드 상단, 기관 879.92:1 · 확약 1.07%) · 주관 미래에셋증권. 일반청약(12/14~15) 1,795.57:1 흥행 마감, 납입·환불 12/17, 상장 12/23(수) 확정.",
+      "importance": 2,
+      "title": "제논 코스닥 상장",
+      "detail": "엔터프라이즈 AX 플랫폼(제노스) · 확정 공모가 8,000원(희망 9,700~12,200원 하단 미만, 기관 65.52:1) · 주관 삼성증권. 일반청약(12/14~15) 123.88:1 마감, 납입·환불 12/17, 상장 12/24(목) 확정.",
       "source": "38커뮤니케이션·DART",
       "links": [
         {
-          "title": "[엠디에스코리아 IPO] 수요예측서 흥행, 공모가 상단 확정",
-          "url": "https://www.thebell.co.kr/front/newsview.asp?key=202612111703169080108743",
-          "source": "더벨",
-          "date": "2026-12-11"
+          "title": "38커뮤니케이션 제논 IPO 일정(상장일 12/24)",
+          "url": "http://www.38.co.kr/html/ipo/ipo.htm?key=1&no=3543&o=v",
+          "source": "38커뮤니케이션"
         },
         {
-          "title": "38커뮤니케이션 신규상장 일정",
-          "url": "http://www.38.co.kr/html/fund/ipo.htm?o=nw",
-          "source": "38커뮤니케이션"
+          "title": "제논, 공모가 8000원 확정…수요예측 경쟁률 65.5대 1",
+          "url": "https://newspim.com/news/view/20261211000923",
+          "source": "뉴스핌",
+          "date": "2026-12-11"
         },
         {
           "title": "엠디에스코리아/제논, 공모청약 마감날 청약경쟁률",
           "url": "http://www.38communication.co.kr/html/news/readnews.php3?no=2073824",
           "source": "38커뮤니케이션",
           "date": "2026-12-15"
-        }
-      ]
-    },
-    {
-      "id": "ipo-securei-20261224",
-      "date": "2026-12-24",
-      "time": "09:00",
-      "market": "KR",
-      "category": "ipo",
-      "importance": 1,
-      "title": "시큐어아이 코스닥 상장",
-      "detail": "확정 공모가 15,000원 · 주관 미래에셋증권. 청약 12/14~15.",
-      "source": "38커뮤니케이션·DART",
-      "links": [
-        {
-          "title": "38커뮤니케이션 신규상장 일정",
-          "url": "http://www.38.co.kr/html/fund/ipo.htm?o=nw",
-          "source": "38커뮤니케이션"
         }
       ]
     },
