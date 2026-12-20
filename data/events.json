@@ -1,7 +1,7 @@
 {
   "title": "한국·미국 증시 주요 일정",
   "timezone": "Asia/Seoul",
-  "updated_at": "2026-12-20T06:43+09:00",
+  "updated_at": "2026-12-21T06:45+09:00",
   "period": "2026-12-01 ~ 2027-01-04",
   "events": [
     {
@@ -1388,6 +1388,33 @@
       ]
     },
     {
+      "id": "kr-trade-20d-20261221",
+      "date": "2026-12-21",
+      "time": "09:00",
+      "market": "KR",
+      "category": "macro",
+      "importance": 2,
+      "title": "한국 12월 1~20일 수출입 잠정치",
+      "detail": "관세청 발표(09:00). 11월 1~20일 반도체 수출 +294.4% 흐름이 이어지는지, 조업일당 수출액이 늘었는지 확인.",
+      "source": "관세청",
+      "terms": [
+        "HBM"
+      ],
+      "explain": {
+        "what": "관세청이 12월 1~20일 수출입 잠정치를 발표합니다.",
+        "why": "월말 전체 수출 발표 전에 반도체 수출 흐름을 먼저 가늠할 수 있어 국내 반도체주 수급에 영향을 줍니다. 11월 1~20일 반도체 수출은 전년 대비 294.4% 늘었습니다.",
+        "watch": "반도체 수출 증가율이 11월 같은 기간(+294.4%)을 웃도는지, 조업일당 수출액이 늘었는지."
+      },
+      "links": [
+        {
+          "title": "11월 1~20일 반도체 수출 294.4% 증가…12월엔 일평균 수출액도 변수",
+          "url": "https://moneygil.com/articles/mxssho5zw5lp",
+          "source": "머니길",
+          "date": "2026-12-18"
+        }
+      ]
+    },
+    {
       "id": "us-rebalance-20261221",
       "date": "2026-12-21",
       "time": "23:30",
@@ -1395,15 +1422,15 @@
       "category": "index",
       "importance": 2,
       "title": "S&P 500·나스닥 100 분기 리밸런싱 발효",
-      "detail": "12/18(금) 종가 기준 패시브 자금 반영 뒤 12/21(월) 개장부터 새 비중 적용.",
+      "detail": "12/18(금) 종가 기준 패시브 자금 반영 뒤 12/21(월) 개장부터 새 비중 적용. 나스닥 100에 앤트로픽(ANT)·GM·힐튼·킴벌리클라크·메드라인 편입, 코어위브 등 편출 / S&P 500에 셰니에르·로이반트 편입.",
       "source": "S&P Dow Jones · Nasdaq",
       "terms": [
         "리밸런싱"
       ],
       "explain": {
-        "what": "분기마다 S&P 500과 나스닥 100 지수의 편입·편출 종목과 시가총액 비중이 바뀌어 12/21(월) 정규장부터 새 비중이 적용됩니다.",
+        "what": "분기마다 S&P 500과 나스닥 100 지수의 편입·편출 종목과 시가총액 비중이 바뀌어 12/21(월) 정규장부터 새 비중이 적용됩니다. 이번 나스닥 100에는 앤트로픽(ANT)·GM·힐튼 등이 새로 들어오고 코어위브 등이 빠집니다.",
         "why": "전 거래일(12/18) 종가에 맞춰 인덱스 펀드·ETF가 대량 매매를 끝낸 뒤 첫 거래일이라, 비중이 커지거나 줄어든 종목의 단기 수급 변화가 나타날 수 있습니다.",
-        "watch": "개장 직후 빅테크·신규 편입 종목의 거래량과 수급 쏠림 여부."
+        "watch": "앤트로픽 편입 첫 거래일 수급과 편출 종목 변동성, 개장 직후 거래량."
       },
       "links": [
         {
@@ -1411,6 +1438,36 @@
           "url": "https://premarketletter.com/en-us/wall-street-week-ahead-dec-21-2026",
           "source": "Premarket Letter",
           "date": "2026-12-19"
+        },
+        {
+          "title": "주말·주간 프리뷰: 앤트로픽 나스닥100 데뷔·11월 PCE",
+          "url": "https://econbriefing.com/posts/2026-12-20-christmas-week-preview-anthropic-nasdaq100-pce-santa-rally/",
+          "source": "이코노브리핑",
+          "date": "2026-12-20"
+        },
+        {
+          "title": "2026년 12월 4주(12.21~12.25) 주간 증시 주요 일정",
+          "url": "https://hibulls.com/?p=91116",
+          "source": "하이불스",
+          "date": "2026-12-20"
+        }
+      ]
+    },
+    {
+      "id": "kr-ppi-20261222",
+      "date": "2026-12-22",
+      "time": "06:00",
+      "market": "KR",
+      "category": "macro",
+      "importance": 1,
+      "title": "한국 11월 생산자물가지수",
+      "detail": "한국은행 발표(06:00, ECOS 08:00 수록).",
+      "source": "한국은행",
+      "links": [
+        {
+          "title": "한국은행 12월 통계공표일정",
+          "url": "https://www.bok.or.kr/portal/stats/statsPublictSchdul/listCldr.do?date=2026-12&menuNo=200775",
+          "source": "한국은행"
         }
       ]
     },
@@ -1487,6 +1544,30 @@
       ]
     },
     {
+      "id": "kr-bok-fsi-20261223",
+      "date": "2026-12-23",
+      "time": "11:00",
+      "market": "KR",
+      "category": "macro",
+      "importance": 2,
+      "title": "한국은행 금융안정보고서(12월)",
+      "detail": "한국은행 하반기 금융안정보고서(11:00). 금리 상승이 금융시스템 안정에 미치는 영향 집중 분석.",
+      "source": "한국은행",
+      "explain": {
+        "what": "한국은행이 12월 금융안정보고서를 공개합니다(11:00).",
+        "why": "매년 6월과 12월 국내 금융시스템의 잠재 위험 요인을 점검해 국회에 제출하는 보고서입니다. 이번에는 최근 기준금리 인상(2.5%→3.25%)에 따른 이자 부담과 취약 차주 건전성이 핵심입니다.",
+        "watch": "금리 상승의 가계·기업 이자 부담 추정, 반도체 호황 속 K자형 양극화 언급."
+      },
+      "links": [
+        {
+          "title": "[다음주 경제] 정부 내년 경제 전망은…한은 금융안정 점검도",
+          "url": "https://www.fnnews.com/news/202612190932223069",
+          "source": "파이낸셜뉴스",
+          "date": "2026-12-19"
+        }
+      ]
+    },
+    {
       "id": "us-gdp-20261223",
       "date": "2026-12-23",
       "time": "22:30",
@@ -1544,6 +1625,46 @@
           "title": "PCE 물가지수 설명·최근 수치",
           "url": "https://www.bea.gov/data/personal-consumption-expenditures-price-index",
           "source": "미 경제분석국(BEA)"
+        }
+      ]
+    },
+    {
+      "id": "us-durable-20261223",
+      "date": "2026-12-23",
+      "time": "22:30",
+      "market": "US",
+      "category": "macro",
+      "importance": 1,
+      "title": "미국 11월 내구재 주문",
+      "detail": "현지 12/23 08:30 ET. 시장 예상 전월비 -0.5%.",
+      "source": "미 상무부 인구조사국"
+    },
+    {
+      "id": "us-newhomesales-20261224",
+      "date": "2026-12-24",
+      "time": "00:00",
+      "market": "US",
+      "category": "macro",
+      "importance": 1,
+      "title": "미국 11월 신규주택판매",
+      "detail": "현지 12/23 10:00 ET. 시장 예상 64.9만 건(이전 70.1만 건).",
+      "source": "미 상무부 인구조사국"
+    },
+    {
+      "id": "kr-consumer-20261224",
+      "date": "2026-12-24",
+      "time": "06:00",
+      "market": "KR",
+      "category": "macro",
+      "importance": 1,
+      "title": "한국 12월 소비자동향조사",
+      "detail": "한국은행 발표(06:00). 소비자심리지수(CCSI) 확인.",
+      "source": "한국은행",
+      "links": [
+        {
+          "title": "한국은행 12월 통계공표일정",
+          "url": "https://www.bok.or.kr/portal/stats/statsPublictSchdul/listCldr.do?date=2026-12&menuNo=200775",
+          "source": "한국은행"
         }
       ]
     },
@@ -1629,6 +1750,17 @@
       ]
     },
     {
+      "id": "kr-bok-policy-20261227",
+      "date": "2026-12-27",
+      "time": "12:00",
+      "market": "KR",
+      "category": "macro",
+      "importance": 1,
+      "title": "한국은행 2027년 통화신용정책 운영방향",
+      "detail": "한국은행(12:00). 내년 금리 운용 방향 제시.",
+      "source": "한국은행"
+    },
+    {
       "id": "kr-buydeadline-20261228",
       "date": "2026-12-28",
       "time": null,
@@ -1689,6 +1821,17 @@
           "date": "2026-11-13"
         }
       ]
+    },
+    {
+      "id": "kr-esi-20261229",
+      "date": "2026-12-29",
+      "time": "06:00",
+      "market": "KR",
+      "category": "macro",
+      "importance": 1,
+      "title": "한국 12월 기업경기조사·경제심리지수(ESI)",
+      "detail": "한국은행 발표(06:00).",
+      "source": "한국은행"
     },
     {
       "id": "kr-lastday-20261230",
@@ -1808,6 +1951,31 @@
       ]
     },
     {
+      "id": "us-jolts-20270106",
+      "date": "2027-01-06",
+      "time": "00:00",
+      "market": "US",
+      "category": "macro",
+      "importance": 1,
+      "title": "미국 11월 JOLTS 구인·이직 보고서",
+      "detail": "현지 1/5 10:00 ET. 구인 건수와 자발적 이직률 확인.",
+      "source": "미 노동부(BLS)",
+      "terms": [
+        "JOLTS"
+      ]
+    },
+    {
+      "id": "tsmc-revenue-20270108",
+      "date": "2027-01-08",
+      "time": "14:30",
+      "market": "GLOBAL",
+      "category": "earnings",
+      "importance": 1,
+      "title": "TSMC 12월 매출",
+      "detail": "대만시간 13:30 = 한국 14:30.",
+      "source": "TSMC"
+    },
+    {
       "id": "us-jobs-20270108",
       "date": "2027-01-08",
       "time": "22:30",
@@ -1862,6 +2030,57 @@
       ]
     },
     {
+      "id": "kr-bok-rate-20270114",
+      "date": "2027-01-14",
+      "time": "10:30",
+      "market": "KR",
+      "category": "core",
+      "importance": 3,
+      "title": "한국은행 1월 기준금리 결정(금통위)",
+      "detail": "본회의 09:00, 통화정책방향 보도자료 10:30경, 총재 기자간담회 11:10. 현 기준금리 3.25%.",
+      "source": "한국은행",
+      "terms": [
+        "기준금리"
+      ],
+      "explain": {
+        "what": "한국은행 금융통화위원회가 새해 첫 기준금리를 결정합니다. 보도자료는 오전 10시 30분경, 총재 기자간담회는 11시 10분에 이어집니다.",
+        "why": "11월에 3.25%로 인상한 뒤 추가 인상을 열어둔 상태에서 나오는 첫 회의라, 연준(1/27)·일본은행(1/21~22)보다 먼저 금리 경로의 힌트를 줍니다.",
+        "watch": "동결과 추가 인상 중 어느 쪽인지, 결정문에서 물가·가계부채·환율 언급이 어떻게 바뀌는지."
+      },
+      "links": [
+        {
+          "title": "한국은행 2027년 통화정책방향 결정회의 일정",
+          "url": "https://www.bok.or.kr/portal/singl/crncyPolicyDrcMtg/listYear.do?menuNo=200755&mtgSe=A&pYear=2027",
+          "source": "한국은행"
+        },
+        {
+          "title": "내년 첫 금리 결정 1월 14일…금통위 일정 확정",
+          "url": "https://www.yonhapnewstv.co.kr/news/AKR20261029153525XvR",
+          "source": "연합뉴스TV",
+          "date": "2026-10-29"
+        }
+      ]
+    },
+    {
+      "id": "us-bank-earnings-20270114",
+      "date": "2027-01-14",
+      "time": "20:45",
+      "market": "US",
+      "category": "earnings",
+      "importance": 2,
+      "title": "미 4분기 실적 시즌 개막 — JP모건·씨티·웰스파고·모건스탠리",
+      "detail": "현지 1/14 장 시작 전. JP모건 20:45 KST, 웰스파고 21:00 KST 발표, 씨티·모건스탠리도 같은 날.",
+      "source": "각 사 IR",
+      "links": [
+        {
+          "title": "2027년 1월 미국 증시 일정(한국시간)",
+          "url": "https://stock.toronto-tokyo.com/us-market-calendar-2027-01/",
+          "source": "나스닥 산책",
+          "date": "2026-12-12"
+        }
+      ]
+    },
+    {
       "id": "us-ppi-20270114",
       "date": "2027-01-14",
       "time": "22:30",
@@ -1889,6 +2108,17 @@
       ]
     },
     {
+      "id": "us-bac-earnings-20270115",
+      "date": "2027-01-15",
+      "time": null,
+      "market": "US",
+      "category": "earnings",
+      "importance": 1,
+      "title": "뱅크오브아메리카(BAC) 4분기 실적",
+      "detail": "현지 1/15 장 시작 전 발표.",
+      "source": "뱅크오브아메리카 IR"
+    },
+    {
       "id": "us-retail-20270115",
       "date": "2027-01-15",
       "time": "22:30",
@@ -1914,19 +2144,107 @@
           "source": "미 인구조사국(Census Bureau)"
         }
       ]
+    },
+    {
+      "id": "us-mlk-20270118",
+      "date": "2027-01-18",
+      "time": null,
+      "market": "GLOBAL",
+      "category": "closed",
+      "importance": 3,
+      "title": "마틴 루서 킹 주니어 데이 — 미국 증시 휴장",
+      "detail": "NYSE·나스닥 휴장. 미국 채권 시장도 휴장.",
+      "source": "NYSE·Nasdaq",
+      "links": [
+        {
+          "title": "NYSE 휴장일·거래시간",
+          "url": "https://www.nyse.com/trade/hours-calendars/",
+          "source": "NYSE"
+        }
+      ]
+    },
+    {
+      "id": "nflx-earnings-20270122",
+      "date": "2027-01-22",
+      "time": "06:00",
+      "market": "US",
+      "category": "earnings",
+      "importance": 2,
+      "title": "넷플릭스(NFLX) 4분기 실적",
+      "detail": "현지 1/21 장 마감 후 = 한국 1/22 새벽.",
+      "source": "넷플릭스 IR"
+    },
+    {
+      "id": "us-fomc-20270128",
+      "date": "2027-01-28",
+      "time": "04:00",
+      "market": "US",
+      "category": "core",
+      "importance": 3,
+      "title": "미국 1월 FOMC 금리 결정",
+      "detail": "1/26~27 회의. 결과는 현지 1/27 14:00 ET = 한국 1/28 04:00, 기자회견 04:30. 점도표(SEP)는 없는 회의.",
+      "source": "연준",
+      "terms": [
+        "FOMC",
+        "기준금리"
+      ],
+      "explain": {
+        "what": "미 연준 FOMC가 1월 26~27일 회의를 열고 기준금리를 결정합니다. 결과는 현지 1/27 14:00 ET(한국 1/28 04:00), 기자회견은 30분 뒤입니다.",
+        "why": "12월 회의에서 0.25%p 인상과 함께 2027년 추가 인상 2회를 시사한 뒤 나오는 첫 회의입니다. 시장은 1월 추가 인상 확률을 80% 안팎으로 반영하고 있습니다.",
+        "watch": "동결과 인상 여부, 성명서에서 물가·고용 평가 변화, 기자회견의 추가 인상 시사."
+      },
+      "links": [
+        {
+          "title": "연준 FOMC 회의 일정",
+          "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+          "source": "미 연준"
+        },
+        {
+          "title": "2027년 1월 미국 증시 일정(한국시간)",
+          "url": "https://stock.toronto-tokyo.com/us-market-calendar-2027-01/",
+          "source": "나스닥 산책",
+          "date": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "us-gdp-20270128",
+      "date": "2027-01-28",
+      "time": "22:30",
+      "market": "US",
+      "category": "core",
+      "importance": 2,
+      "title": "미국 4분기 GDP 속보치",
+      "detail": "현지 1/28 08:30 ET. 2026년 4분기 성장률 속보치.",
+      "source": "BEA"
+    },
+    {
+      "id": "us-pce-20270128",
+      "date": "2027-01-28",
+      "time": "22:30",
+      "market": "US",
+      "category": "core",
+      "importance": 2,
+      "title": "미국 12월 PCE 물가지수",
+      "detail": "현지 1/28 08:30 ET. 4분기 GDP 속보치와 같은 시각 발표.",
+      "source": "BEA",
+      "terms": [
+        "PCE",
+        "근원물가"
+      ]
     }
   ],
   "watchlist": [
     {
       "id": "ipo-market",
-      "title": "12월 IPO 시장 — 공모 철회·연기 잇따라",
-      "status": "철회 9건 · 내년 연기 4건",
-      "updated": "2026-12-14",
+      "title": "12월 IPO 시장 — 이번 주 상장 4곳, 청약은 새해부터",
+      "status": "이번 주 상장 4곳 · 청약 없음",
+      "updated": "2026-12-21",
       "accent": "ipo",
       "points": [
-        "한국: KTE(케이티이)가 12/10 공모 철회신고서를 제출해 올해 누적 공모 철회가 9건으로 늘었습니다.",
-        "범한메카텍(내년 1/25~26 청약)·태석광학·씨아이에스케미칼·이나인페이 4곳은 내년 1월 이후로 일정이 순연됐습니다.",
-        "이번 주(12/14~18): 14일 우리투자제1호스팩·18일 다비오 상장이 예정돼 있고, 데스틴파워·제논·엠디에스코리아·피지티 4곳이 공모청약을 진행합니다."
+        "이번 주(12/21~24) 인터엑스(21일)·데스틴파워(22일)·엠디에스코리아(23일)·제논(24일) 4곳이 나흘 연속 코스닥에 상장합니다. 이번 주 공모청약은 없습니다.",
+        "피지티는 12/16 정정으로 청약이 2027년 1월 26~27일로 연기됐고, 올해 공모 철회는 9건(KTE 등)으로 늘었습니다.",
+        "다음 청약은 2027년 1월 11일 비엔케이제4호기업인수목적(1/11~12)부터 이어집니다. 범한메카텍은 1/25~26, 피지티는 1/26~27 청약 예정입니다."
       ],
       "links": [
         {
@@ -1945,6 +2263,18 @@
           "url": "https://www.mt.co.kr/stock/2026/12/09/2026120910092364061",
           "source": "머니투데이",
           "date": "2026-12-09"
+        },
+        {
+          "title": "인터엑스·데스틴파워·엠디에스코리아 등 4곳 코스닥 입성[증시캘린더]",
+          "url": "https://www.edaily.co.kr/News/Read?newsId=01207046645680488",
+          "source": "이데일리",
+          "date": "2026-12-20"
+        },
+        {
+          "title": "12월 4주차 공모주 캘린더: 4곳 상장, 청약은 1월로",
+          "url": "https://ipomoa.com/notes/56",
+          "source": "공모주나침반",
+          "date": "2026-12-18"
         }
       ]
     },
