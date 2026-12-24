@@ -1,7 +1,7 @@
 {
   "title": "한국·미국 증시 주요 일정",
   "timezone": "Asia/Seoul",
-  "updated_at": "2026-12-24T06:46+09:00",
+  "updated_at": "2026-12-25T06:47+09:00",
   "period": "2026-12-01 ~ 2027-01-28",
   "events": [
     {
@@ -2061,32 +2061,32 @@
       "market": "US",
       "category": "core",
       "importance": 3,
-      "title": "미 대중국 반도체 수출통제법 서명·거부권 결정 시한",
-      "detail": "의회 공식 송부일(12/21) 기준 일요일(12/27) 제외 10일째인 1/1이 서명·거부권 결정 시한. 트럼프는 WSJ 인터뷰에서 대규모 무역전쟁을 우려하며 신중·부정적 기류를 시사. 무조치 시 자동 발효되나, 상원 형식적 회기 진행으로 포켓 거부권 논란 가능.",
-      "source": "Congress.gov·로이터·IBD",
+      "title": "미 대중국 반도체 수출통제법 서명 시한 (트럼프 서명 방침)",
+      "detail": "트럼프 대통령이 12/24(현지) NBC 인터뷰에서 수출통제현대화법(ECMA)에 대해 \"문제를 일으킬 수 있지만 서명할 것, 거부권은 행사하지 않겠다\"며 \"법안이 내게 전달되는 대로 곧 서명\"이라고 밝힘. 의회 송부일(12/21) 기준 헌법상 서명·거부권 시한은 1/1. 중국 외교부·상무부는 단호한 대응을 경고하고, 로이터는 중국이 희토류 수출 전면 금지 등 확대 보복을 검토 중이라고 보도.",
+      "source": "연합뉴스·NBC·AP·로이터",
       "explain": {
-        "what": "미 상원(12/20)·하원(12/21, 331-0)을 통과해 12/21 공식 송부된 대중국 첨단 AI 칩 수출통제 강화 법안(S.6088)에 대해 트럼프 대통령이 서명하거나 거부권을 행사해야 하는 헌법상 시한(일요일 제외 10일)입니다.",
-        "why": "트럼프 대통령이 12/23 WSJ 인터뷰에서 전면 금지 시 대규모 무역전쟁을 부를 수 있다며 블랙웰 등 최상위 칩만 제한해야 한다는 취지로 언급해, 서명 여부와 중국의 희토류 보복 가능성에 따라 글로벌 반도체 주가 변동성이 커질 수 있습니다.",
-        "watch": "1/1(금) 휴장일 결정 결과는 1/4(월) 미 증시에 첫 반영됩니다. 거부권 행사 시 1/3 새 의회 출범 전 양원 3분의 2 재의결 여부와 중국 상무부 후속 조치도 함께 확인해야 합니다."
+        "what": "미 상원(12/20)·하원(12/21, 331-0)을 만장일치로 통과해 트럼프 대통령에게 송부된 대중국 첨단 AI 칩 수출통제 강화법(수출통제현대화법·ECMA)의 서명 시한(1/1)입니다. 트럼프 대통령은 12/24 NBC 인터뷰에서 거부권을 쓰지 않고 서명하겠다고 밝혔습니다.",
+        "why": "미·중이 12/23 무역휴전을 2027년 7월 10일까지 연장했지만, 이 법은 블랙웰급 AI 칩의 대중 수출 제한, 수출 칩 위치 추적, 동맹국의 대중 장비 수출통제 동참(매치법)을 담아 중국의 희토류 보복을 부를 수 있습니다. 국내로는 삼성전자·SK하이닉스 중국 공장 장비 반입과 HBM 장비 수출에도 영향이 예상됩니다.",
+        "watch": "서명 시점(법안 송부 직후 전망)과 중국의 희토류 수출 제한 등 후속 보복 조치, 1/1 휴장 뒤 1/4(월) 미 증시 반도체주 첫 반응을 함께 확인해야 합니다."
       },
       "links": [
         {
-          "title": "트럼프, 대중 AI칩 수출통제법 1월 1일까지 서명·거부권 결정 (Reuters)",
-          "url": "https://www.investing.com/news/stock-market-news/explainerafter-nvidia-scandal-trump-must-sign-veto-or-ignore-ai-chip-export-restrictions-5102711",
-          "source": "Investing.com (Reuters)",
-          "date": "2026-12-23"
-        },
-        {
-          "title": "트럼프, AI칩 수출통제법 반대 기류…대중 무역전쟁 경고",
-          "url": "https://www.investors.com/news/technology/chip-stocks-trump-opposition-ai-chips-export-bill/",
-          "source": "IBD",
-          "date": "2026-12-23"
-        },
-        {
-          "title": "대중 칩통제법 서명도 거부권도 부담…침묵하는 트럼프의 딜레마",
-          "url": "https://www.yna.co.kr/view/AKR20261223001200071",
+          "title": "트럼프 \"칩 수출통제법안에 거부권 행사 안 하고 서명할 것\"",
+          "url": "https://www.yna.co.kr/view/AKR20261225003600071",
           "source": "연합뉴스",
-          "date": "2026-12-23"
+          "date": "2026-12-25"
+        },
+        {
+          "title": "Trump says he will sign a bill curbing China's access to advanced US computing chips",
+          "url": "https://apnews.com/article/trump-china-ai-chip-controls-congress-315ba62255081296ea4ecfecb404d7b1",
+          "source": "AP News",
+          "date": "2026-12-24"
+        },
+        {
+          "title": "Trump will sign sweeping export controls bill despite reservations",
+          "url": "https://www.nbcnews.com/business/economy/trump-sign-export-controls-bill-reservations-rcna616312",
+          "source": "NBC News",
+          "date": "2026-12-24"
         }
       ]
     },
@@ -2110,6 +2110,35 @@
           "title": "한국거래소 증시일정 — 휴장일·거래시간",
           "url": "https://open.krx.co.kr/contents/MKD/01/0110/01100305/MKD01100305.jsp",
           "source": "한국거래소"
+        }
+      ]
+    },
+    {
+      "id": "ces-2027-20270106",
+      "date": "2027-01-06",
+      "time": null,
+      "market": "GLOBAL",
+      "category": "issue",
+      "importance": 2,
+      "title": "CES 2027 개막 (라스베이거스, ~1/9)",
+      "detail": "현지 1/6(수)~9(토) 라스베이거스. 미디어데이는 1/4~5로 삼성전자(1/5 09:00 KST)·LG전자(1/6 01:00 KST) 등 프레스컨퍼런스가 열리고, 전시 개막일은 1/6. 한국 기업과 스타트업 참가.",
+      "source": "CTA(주최 측)·딜로이트",
+      "explain": {
+        "what": "세계 최대 전자·IT 전시회 CES 2027이 미국 라스베이거스에서 1월 6일부터 9일까지 열립니다(올해로 60주년).",
+        "why": "AI PC·피지컬 AI·로보틱스·자율주행 등 신제품과 산업 방향이 나와 국내 AI·반도체·로봇 관련주 투자심리에 영향을 줄 수 있습니다.",
+        "watch": "삼성전자·LG전자·현대차 계열 발표와 엔비디아·인텔 등 빅테크 키노트, AI 로봇·모빌리티 신제품."
+      },
+      "links": [
+        {
+          "title": "CES 2027 공식 일정 (January 6–9, 2027 · Las Vegas)",
+          "url": "https://www.cta.tech/events/ces-2027/",
+          "source": "CTA"
+        },
+        {
+          "title": "CES 2027 Preview — 기술 트렌드와 관전포인트",
+          "url": "https://www.deloitte.com/content/dam/assets-zone1/kr/ko/docs/industries/technology-media-telecommunications/2026/ces-2027-preview.pdf",
+          "source": "딜로이트",
+          "date": "2026-12"
         }
       ]
     },
@@ -2193,30 +2222,6 @@
           "title": "BLS 고용보고서 공식 발표 일정",
           "url": "https://www.bls.gov/schedule/news_release/empsit.htm",
           "source": "미 노동부(BLS)"
-        }
-      ]
-    },
-    {
-      "id": "us-china-truce-expiry-20270110",
-      "date": "2027-01-10",
-      "time": null,
-      "market": "GLOBAL",
-      "category": "core",
-      "importance": 3,
-      "title": "미·중 무역휴전 만료 예정",
-      "detail": "1월 10일 만료 예정. 12월 말 미 의회의 대중국 AI 칩 수출통제 강화법 통과 이후 중국의 보복 경고로 연장 여부가 불투명.",
-      "source": "연합뉴스·블룸버그",
-      "explain": {
-        "what": "미국과 중국이 합의했던 무역휴전 기간이 2027년 1월 10일 만료 예정입니다.",
-        "why": "미국의 대중국 반도체 수출통제 강화법이 발효될 경우 중국이 희토류 수출통제 등으로 보복하고 무역휴전이 연장되지 않을 위험이 커집니다.",
-        "watch": "만료 전 양국 추가 협상·연장 발표 여부, 희토류·관세 보복 조치 현실화 여부."
-      },
-      "links": [
-        {
-          "title": "美 칩통제법에 글로벌 파장…中 보복 예고, 유럽·日 강력 반발",
-          "url": "https://www.yna.co.kr/view/AKR20261223002000071",
-          "source": "연합뉴스",
-          "date": "2026-12-23"
         }
       ]
     },
@@ -2674,6 +2679,31 @@
       ]
     },
     {
+      "id": "bigtech-q4-20270128",
+      "date": "2027-01-28",
+      "time": "06:00",
+      "market": "US",
+      "category": "earnings",
+      "importance": 3,
+      "title": "마이크로소프트·메타·테슬라 4분기 실적 (일정 확인 중)",
+      "detail": "현지 1/27 장 마감 후 발표 예상(한국 1/28 새벽). 과거 패턴 기반 추정으로 공식 일정은 미공지. 같은 날 새벽 1월 FOMC 결과도 나옴.",
+      "source": "블루오라 카탈리스트 캘린더(추정)",
+      "check": true,
+      "explain": {
+        "what": "마이크로소프트·메타·테슬라가 2026년 4분기(10~12월) 실적을 발표하는 날입니다(일정 확인 중).",
+        "why": "클라우드·AI 설비투자(capex) 규모와 광고 매출이 엔비디아 등 AI 반도체·전력기기 업종의 방향을 가릅니다. 테슬라는 전기차 인도량·에너지 부문과 2027년 가이던스가 관건입니다.",
+        "watch": "MS 애저 성장률과 AI capex 가이던스, 메타 설비투자 계획과 광고 매출, 테슬라 마진과 차기 모델·로보택시 일정."
+      },
+      "links": [
+        {
+          "title": "카탈리스트 캘린더 (2026.12.19 기준) — 1/28 MSFT·META·TSLA 실적(추정)",
+          "url": "https://bluaura.github.io/posts/2026-12-19-catalyst-calendar.html",
+          "source": "블루오라 투자노트",
+          "date": "2026-12-19"
+        }
+      ]
+    },
+    {
       "id": "us-gdp-20270128",
       "date": "2027-01-28",
       "time": "22:30",
@@ -2698,21 +2728,69 @@
         "PCE",
         "근원물가"
       ]
+    },
+    {
+      "id": "us-china-truce-expiry-20270710",
+      "date": "2027-07-10",
+      "time": null,
+      "market": "GLOBAL",
+      "category": "core",
+      "importance": 3,
+      "title": "미·중 무역휴전 만료 (7/10로 6개월 연장)",
+      "detail": "12/23(현지) 베선트 재무장관·그리어 USTR 대표 공동성명과 12/24 중국 상무부 발표로 부산 합의 적용 시한을 2027년 1월 10일에서 7월 10일까지 6개월 연장. 연장 조건은 비공개. 미 행정부 당국자는 수출통제는 휴전에 포함되지 않는다고 설명.",
+      "source": "연합뉴스·뉴시스·중국 상무부",
+      "explain": {
+        "what": "2025년 10월 부산 정상회담에서 나온 미·중 무역휴전(부산 합의)의 새 만료일인 2027년 7월 10일입니다. 당초 1월 10일 만료 예정이던 휴전을 12월 23일 6개월 연장했습니다.",
+        "why": "미국은 대중 펜타닐 관세를 20%→10%로 낮추고 상호관세 24%포인트 부과를 유예하며, 중국은 희토류 수출통제 강화를 유예하는 내용입니다. 휴전 연장으로 1월 관세 절벽은 피했지만, AI 칩 수출통제법(ECMA) 서명으로 중국의 희토류 보복 가능성은 남아 있습니다.",
+        "watch": "중국이 희토류 수출 제한 등 보복 카드를 실제로 쓰는지, 7월 만료 전 추가 연장 협상과 통상 정책 변화."
+      },
+      "links": [
+        {
+          "title": "美 \"중국과 무역휴전 내년 7월 10일까지 6개월 연장 합의\"(종합)",
+          "url": "https://www.yna.co.kr/view/AKR20261224007551071",
+          "source": "연합뉴스",
+          "date": "2026-12-24"
+        },
+        {
+          "title": "China, U.S. agree to extend Kuala Lumpur economic and trade arrangement to July 2027",
+          "url": "https://english.www.gov.cn/news/202612/24/content_WS6b2cce2ac6d00ca5f9a0f182.html",
+          "source": "중국 정부·신화통신",
+          "date": "2026-12-24"
+        },
+        {
+          "title": "美재무·USTR 대표 \"미중 무역휴전 6개월 연장…내년 7월10일까지\"",
+          "url": "https://www.newsis.com/view/NISX20261224_0003922134",
+          "source": "뉴시스",
+          "date": "2026-12-24"
+        }
+      ]
     }
   ],
   "watchlist": [
     {
       "id": "chip-export-controls",
-      "title": "미 수출통제 현대화법 — 하원 통과, 트럼프 서명 대기",
-      "status": "하원 331-0 통과 · 서명 대기",
-      "updated": "2026-12-22",
+      "title": "미 수출통제 현대화법 — 트럼프 서명 방침",
+      "status": "거부권 불행사 · 서명 방침 (12/24)",
+      "updated": "2026-12-25",
       "accent": "core",
       "points": [
         "12/21(현지) 미 하원이 '수출통제 현대화법'을 331대 0으로 통과시켜 트럼프 대통령 서명만 남았습니다(상원은 12/20 만장일치 통과).",
         "AI 오버워치법(최첨단 AI 칩 대중 수출 제한·의회 통보), 칩 보안법(수출 칩 위치 추적 의무), 매치법(동맹국의 대중 반도체 장비 통제 동참 — DUV 노광·HBM용 하이브리드/TC 본딩 장비 포함) 등을 묶은 법안입니다.",
-        "삼성전자·SK하이닉스의 기존 중국 공장은 규제 예외 가능성이 있으나, 장비 반입은 해마다 미국 정부 승인이 필요하고 올해분 승인은 이달 말 끝납니다. 트럼프 대통령의 서명 여부가 변수입니다."
+        "트럼프 대통령은 12/24 NBC 인터뷰에서 거부권을 쓰지 않고 \"법안이 전달되는 대로 곧\" 서명하겠다고 밝혔습니다. 중국 외교부·상무부는 단호한 대응을 경고하고, 로이터는 중국이 희토류 수출 전면 금지 등 확대 보복을 검토 중이라고 보도했습니다. 삼성전자·SK하이닉스의 기존 중국 공장은 규제 예외 가능성이 있으나, 장비 반입은 해마다 미국 정부 승인이 필요합니다. 서명 시점과 중국의 후속 조치가 관건입니다."
       ],
       "links": [
+        {
+          "title": "트럼프 \"칩 수출통제법안에 거부권 행사 안 하고 서명할 것\"",
+          "url": "https://www.yna.co.kr/view/AKR20261225003600071",
+          "source": "연합뉴스",
+          "date": "2026-12-25"
+        },
+        {
+          "title": "Trump will sign sweeping export controls bill despite reservations",
+          "url": "https://www.nbcnews.com/business/economy/trump-sign-export-controls-bill-reservations-rcna616312",
+          "source": "NBC News",
+          "date": "2026-12-24"
+        },
         {
           "title": "House passes bill to tighten AI export controls in aftermath of Nvidia hearings",
           "url": "https://apnews.com/article/chips-china-nvidia-export-controls-c9e2cf6aa5d50855eb8328f43faa74f7",
