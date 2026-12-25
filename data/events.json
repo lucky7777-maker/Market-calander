@@ -1,7 +1,7 @@
 {
   "title": "한국·미국 증시 주요 일정",
   "timezone": "Asia/Seoul",
-  "updated_at": "2026-12-25T06:47+09:00",
+  "updated_at": "2026-12-26T06:42+09:00",
   "period": "2026-12-01 ~ 2027-01-28",
   "events": [
     {
@@ -577,39 +577,6 @@
       ]
     },
     {
-      "id": "nvda-10q-20261210",
-      "date": "2026-12-10",
-      "time": null,
-      "market": "US",
-      "category": "core",
-      "importance": 3,
-      "title": "엔비디아(NVDA) 10-Q 분기보고서 연장 기한",
-      "detail": "[결과] 기한 내 10-Q 제출 완료. 다만 데이터센터 파트너 자금조달 난항 첫 경고와 연방·주 조사, CEO 연봉 1달러 삭감 공시로 주가 -4%대 하락.",
-      "source": "SEC EDGAR·연합인포맥스",
-      "terms": [
-        "10-Q"
-      ],
-      "explain": {
-        "what": "엔비디아가 12월 4일 장 마감 후 제출한 지연 공시(Form 12b-25)에 따라 2027회계연도 3분기(10/25 종료) 공식 분기보고서(10-Q)를 미국 현지 12월 9일(한국 12월 10일)까지 내야 하는 기한입니다.",
-        "why": "이사회 독립 조사 과정에서 재무보고 내부통제(ICFR)의 중대한 결함이 확인됐고, 대만 수출통제 제품 출하 건과 의회 청문회 공시를 재평가 중이라 AI 반도체 전반의 투자심리에 큰 변수입니다.",
-        "watch": "기한 내 정상 제출 여부, 앞서 11월에 발표한 분기 실적 숫자가 바뀌는지 여부, 대만 선적·수출통제 관련 추가 공시 내용."
-      },
-      "links": [
-        {
-          "title": "엔비디아 Form 12b-25 지연 제출 통지 원문(SEC)",
-          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm",
-          "source": "SEC EDGAR",
-          "date": "2026-12-04"
-        },
-        {
-          "title": "엔비디아, 분기보고서 제출 결국 연기…젠슨 황 의혹·수출통제 조사",
-          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448162",
-          "source": "연합인포맥스",
-          "date": "2026-12-05"
-        }
-      ]
-    },
-    {
       "id": "us-fomc-20261210",
       "date": "2026-12-10",
       "time": "04:00",
@@ -823,47 +790,35 @@
       ]
     },
     {
-      "id": "us-budget-20261211",
-      "date": "2026-12-11",
+      "id": "nvda-10q-20261210",
+      "date": "2026-12-10",
       "time": null,
       "market": "US",
-      "category": "issue",
-      "importance": 2,
-      "title": "미국 임시 예산(CR) 만료",
-      "detail": "임시 예산(CR, P.L. 119-103) 만료 12/11 23:59 ET. 상원 최종 통과(82-14) 후 12/12 트럼프 대통령 서명 완료 — 내년 3/19까지 연장으로 셧다운 회피.",
-      "source": "미래에셋 리서치 캘린더",
+      "category": "core",
+      "importance": 3,
+      "title": "엔비디아(NVDA) 10-Q 분기보고서 연장 기한",
+      "detail": "[결과] 기한 내 10-Q 제출 완료. 다만 데이터센터 파트너 자금조달 난항 첫 경고와 연방·주 조사, CEO 연봉 1달러 삭감 공시로 주가 -4%대 하락.",
+      "source": "SEC EDGAR·연합인포맥스",
       "terms": [
-        "셧다운"
+        "10-Q"
       ],
       "explain": {
-        "what": "미국 임시예산(CR)이 12월 11일 23:59 ET에 만료됨에 따라 상원이 12월 11일 밤 82-14로 연장안을 최종 가결했고, 12월 12일 트럼프 대통령이 서명해 발효됐습니다.",
-        "why": "예산 공백으로 연방정부 업무가 멈추는 셧다운과 지표 발표 지연 리스크가 해소됐습니다.",
-        "watch": "2027년 3월 19일 다음 시한까지의 예산 협상 및 국방·이란전 관련 추가 예산 논의."
+        "what": "엔비디아가 12월 4일 장 마감 후 제출한 지연 공시(Form 12b-25)에 따라 2027회계연도 3분기(10/25 종료) 공식 분기보고서(10-Q)를 미국 현지 12월 9일(한국 12월 10일)까지 내야 하는 기한입니다.",
+        "why": "이사회 독립 조사 과정에서 재무보고 내부통제(ICFR)의 중대한 결함이 확인됐고, 대만 수출통제 제품 출하 건과 의회 청문회 공시를 재평가 중이라 AI 반도체 전반의 투자심리에 큰 변수입니다.",
+        "watch": "기한 내 정상 제출 여부, 앞서 11월에 발표한 분기 실적 숫자가 바뀌는지 여부, 대만 선적·수출통제 관련 추가 공시 내용."
       },
       "links": [
         {
-          "title": "Senate poised to pass bill to avoid shutdown before deadline",
-          "url": "https://apnews.com/article/shutdown-spending-bill-house-senate-ca5c089ce4addfb8ec981a7be23ebddd",
-          "source": "AP News",
-          "date": "2026-12-10"
+          "title": "엔비디아 Form 12b-25 지연 제출 통지 원문(SEC)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm",
+          "source": "SEC EDGAR",
+          "date": "2026-12-04"
         },
         {
-          "title": "Shutdown risk ebbs as Senate turns to House-passed funding bill",
-          "url": "https://rollcall.com/2026/12/10/shutdown-risk-ebbs-as-senate-turns-to-house-passed-funding-bill",
-          "source": "Roll Call",
-          "date": "2026-12-10"
-        },
-        {
-          "title": "Senate advances a short-term funding bill to avert a shutdown this weekend",
-          "url": "https://www.nbcnews.com/politics/congress/senate-votes-short-term-funding-bill-avert-shutdown-weekend-rcna613838",
-          "source": "NBC News",
-          "date": "2026-12-11"
-        },
-        {
-          "title": "Trump signs bill that keeps the government open and averts shutdown",
-          "url": "https://apnews.com/article/trump-government-shutdown-funding-march-deadline-f13c82f6a5b1f25e14dc8a0cf4792a03",
-          "source": "AP News",
-          "date": "2026-12-12"
+          "title": "엔비디아, 분기보고서 제출 결국 연기…젠슨 황 의혹·수출통제 조사",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448162",
+          "source": "연합인포맥스",
+          "date": "2026-12-05"
         }
       ]
     },
@@ -967,6 +922,51 @@
           "url": "https://iandeeptech.com/december-market-calendar-fomc-broadcom/",
           "source": "iandeeptech",
           "date": "2026-12-05"
+        }
+      ]
+    },
+    {
+      "id": "us-budget-20261211",
+      "date": "2026-12-11",
+      "time": null,
+      "market": "US",
+      "category": "issue",
+      "importance": 2,
+      "title": "미국 임시 예산(CR) 만료",
+      "detail": "임시 예산(CR, P.L. 119-103) 만료 12/11 23:59 ET. 상원 최종 통과(82-14) 후 12/12 트럼프 대통령 서명 완료 — 내년 3/19까지 연장으로 셧다운 회피.",
+      "source": "미래에셋 리서치 캘린더",
+      "terms": [
+        "셧다운"
+      ],
+      "explain": {
+        "what": "미국 임시예산(CR)이 12월 11일 23:59 ET에 만료됨에 따라 상원이 12월 11일 밤 82-14로 연장안을 최종 가결했고, 12월 12일 트럼프 대통령이 서명해 발효됐습니다.",
+        "why": "예산 공백으로 연방정부 업무가 멈추는 셧다운과 지표 발표 지연 리스크가 해소됐습니다.",
+        "watch": "2027년 3월 19일 다음 시한까지의 예산 협상 및 국방·이란전 관련 추가 예산 논의."
+      },
+      "links": [
+        {
+          "title": "Senate poised to pass bill to avoid shutdown before deadline",
+          "url": "https://apnews.com/article/shutdown-spending-bill-house-senate-ca5c089ce4addfb8ec981a7be23ebddd",
+          "source": "AP News",
+          "date": "2026-12-10"
+        },
+        {
+          "title": "Shutdown risk ebbs as Senate turns to House-passed funding bill",
+          "url": "https://rollcall.com/2026/12/10/shutdown-risk-ebbs-as-senate-turns-to-house-passed-funding-bill",
+          "source": "Roll Call",
+          "date": "2026-12-10"
+        },
+        {
+          "title": "Senate advances a short-term funding bill to avert a shutdown this weekend",
+          "url": "https://www.nbcnews.com/politics/congress/senate-votes-short-term-funding-bill-avert-shutdown-weekend-rcna613838",
+          "source": "NBC News",
+          "date": "2026-12-11"
+        },
+        {
+          "title": "Trump signs bill that keeps the government open and averts shutdown",
+          "url": "https://apnews.com/article/trump-government-shutdown-funding-march-deadline-f13c82f6a5b1f25e14dc8a0cf4792a03",
+          "source": "AP News",
+          "date": "2026-12-12"
         }
       ]
     },
@@ -1169,78 +1169,6 @@
       ]
     },
     {
-      "id": "boj-20261218",
-      "date": "2026-12-18",
-      "time": null,
-      "market": "GLOBAL",
-      "category": "core",
-      "importance": 3,
-      "title": "일본은행(BOJ) 금리 결정",
-      "detail": "12/18 기준금리 0.25%p 인상(1.25% → 1.50%, 찬성 7·동결 소수의견 2). 올해 6·9월 이어 연 3회 인상(1989년 이후 처음), 1995년 4월 이후 31년 만에 최고치.",
-      "source": "일본은행",
-      "terms": [
-        "BOJ",
-        "기준금리"
-      ],
-      "explain": {
-        "what": "일본은행(BOJ)이 12월 18일 금융정책결정회의에서 기준금리를 1.25%에서 1.50%로 0.25%p 인상했습니다(7대 2 표결).",
-        "why": "연 3회 인상은 1989년 이후 처음이며, 근원 물가가 2% 목표에 부합한다는 판단과 엔저(달러·엔 160엔대)에 따른 수입 물가 압력을 반영했습니다.",
-        "watch": "우에다 총재의 추가 인상 시사와 엔·달러 환율 및 엔캐리 자금 흐름 변화."
-      },
-      "links": [
-        {
-          "title": "Japan's central bank raises its benchmark interest rate to around 1.5%",
-          "url": "https://apnews.com/article/boj-japan-yen-rate-economy-655a56fd3df89ad97fb37e604f8f859c",
-          "source": "AP News",
-          "date": "2026-12-18"
-        },
-        {
-          "title": "BOJ raises key interest rate to 1.5%",
-          "url": "https://www3.nhk.or.jp/nhkworld/news/20261218de93640/",
-          "source": "NHK WORLD-JAPAN",
-          "date": "2026-12-18"
-        },
-        {
-          "title": "BOJ raises interest rates to 31-year high",
-          "url": "https://www.investing.com/news/economy-news/boj-raises-interest-rates-to-31year-high-5094102",
-          "source": "Reuters·Investing.com",
-          "date": "2026-12-18"
-        }
-      ]
-    },
-    {
-      "id": "us-quadwitching-20261218",
-      "date": "2026-12-18",
-      "time": null,
-      "market": "US",
-      "category": "core",
-      "importance": 3,
-      "title": "미국 트리플 위칭(분기 옵션·선물 동시 만기)",
-      "detail": "미국 현지 12/18(금) 장 마감 기준 → 한국시간 12/19 06:00. 지수·개별주 옵션·선물 동시 만기와 S&P 500·나스닥 100 리밸런싱이 겹쳐 거래량 급증.",
-      "source": "CBOE·NYSE",
-      "terms": [
-        "트리플 위칭"
-      ],
-      "explain": {
-        "what": "미국 트리플 위칭 — 지수 옵션·개별주 옵션·지수 선물이 함께 만기되는 분기 만기일입니다(현지 12/18 장 마감 = 한국 12/19 06:00).",
-        "why": "만기 청산과 롤오버 주문이 몰려 마지막 1시간 거래량이 급증하고 종가 근처에서 가격이 흔들릴 수 있습니다.",
-        "watch": "만기일 종가 무렵 거래량과 S&P 500(셰니에르 에너지·로이반트)·나스닥 100(앤스로픽) 편입·편출 종목 수급 변동."
-      },
-      "links": [
-        {
-          "title": "NYSE 휴장일·거래시간",
-          "url": "https://www.nyse.com/trade/hours-calendars/",
-          "source": "NYSE"
-        },
-        {
-          "title": "주간 전망: 미국 11월 PPI·소매판매, 마이크론·오라클 실적 및 '세 마녀의 날'",
-          "url": "https://www.tradingkey.com/kr/analysis/stocks/us-stocks/262346795-week-ahead-us-nov-ppi-micron-oracle-earnings-triple-witching-tradingkey",
-          "source": "TradingKey",
-          "date": "2026-12-13"
-        }
-      ]
-    },
-    {
       "id": "mu-earnings-20261218",
       "date": "2026-12-18",
       "time": "06:30",
@@ -1366,6 +1294,78 @@
           "title": "38커뮤니케이션 신규상장 일정",
           "url": "http://www.38.co.kr/html/fund/ipo.htm?o=nw",
           "source": "38커뮤니케이션"
+        }
+      ]
+    },
+    {
+      "id": "boj-20261218",
+      "date": "2026-12-18",
+      "time": null,
+      "market": "GLOBAL",
+      "category": "core",
+      "importance": 3,
+      "title": "일본은행(BOJ) 금리 결정",
+      "detail": "12/18 기준금리 0.25%p 인상(1.25% → 1.50%, 찬성 7·동결 소수의견 2). 올해 6·9월 이어 연 3회 인상(1989년 이후 처음), 1995년 4월 이후 31년 만에 최고치.",
+      "source": "일본은행",
+      "terms": [
+        "BOJ",
+        "기준금리"
+      ],
+      "explain": {
+        "what": "일본은행(BOJ)이 12월 18일 금융정책결정회의에서 기준금리를 1.25%에서 1.50%로 0.25%p 인상했습니다(7대 2 표결).",
+        "why": "연 3회 인상은 1989년 이후 처음이며, 근원 물가가 2% 목표에 부합한다는 판단과 엔저(달러·엔 160엔대)에 따른 수입 물가 압력을 반영했습니다.",
+        "watch": "우에다 총재의 추가 인상 시사와 엔·달러 환율 및 엔캐리 자금 흐름 변화."
+      },
+      "links": [
+        {
+          "title": "Japan's central bank raises its benchmark interest rate to around 1.5%",
+          "url": "https://apnews.com/article/boj-japan-yen-rate-economy-655a56fd3df89ad97fb37e604f8f859c",
+          "source": "AP News",
+          "date": "2026-12-18"
+        },
+        {
+          "title": "BOJ raises key interest rate to 1.5%",
+          "url": "https://www3.nhk.or.jp/nhkworld/news/20261218de93640/",
+          "source": "NHK WORLD-JAPAN",
+          "date": "2026-12-18"
+        },
+        {
+          "title": "BOJ raises interest rates to 31-year high",
+          "url": "https://www.investing.com/news/economy-news/boj-raises-interest-rates-to-31year-high-5094102",
+          "source": "Reuters·Investing.com",
+          "date": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "us-quadwitching-20261218",
+      "date": "2026-12-18",
+      "time": null,
+      "market": "US",
+      "category": "core",
+      "importance": 3,
+      "title": "미국 트리플 위칭(분기 옵션·선물 동시 만기)",
+      "detail": "미국 현지 12/18(금) 장 마감 기준 → 한국시간 12/19 06:00. 지수·개별주 옵션·선물 동시 만기와 S&P 500·나스닥 100 리밸런싱이 겹쳐 거래량 급증.",
+      "source": "CBOE·NYSE",
+      "terms": [
+        "트리플 위칭"
+      ],
+      "explain": {
+        "what": "미국 트리플 위칭 — 지수 옵션·개별주 옵션·지수 선물이 함께 만기되는 분기 만기일입니다(현지 12/18 장 마감 = 한국 12/19 06:00).",
+        "why": "만기 청산과 롤오버 주문이 몰려 마지막 1시간 거래량이 급증하고 종가 근처에서 가격이 흔들릴 수 있습니다.",
+        "watch": "만기일 종가 무렵 거래량과 S&P 500(셰니에르 에너지·로이반트)·나스닥 100(앤스로픽) 편입·편출 종목 수급 변동."
+      },
+      "links": [
+        {
+          "title": "NYSE 휴장일·거래시간",
+          "url": "https://www.nyse.com/trade/hours-calendars/",
+          "source": "NYSE"
+        },
+        {
+          "title": "주간 전망: 미국 11월 PPI·소매판매, 마이크론·오라클 실적 및 '세 마녀의 날'",
+          "url": "https://www.tradingkey.com/kr/analysis/stocks/us-stocks/262346795-week-ahead-us-nov-ppi-micron-oracle-earnings-triple-witching-tradingkey",
+          "source": "TradingKey",
+          "date": "2026-12-13"
         }
       ]
     },
@@ -1597,6 +1597,17 @@
       ]
     },
     {
+      "id": "us-durable-20261223",
+      "date": "2026-12-23",
+      "time": "22:30",
+      "market": "US",
+      "category": "macro",
+      "importance": 1,
+      "title": "미국 11월 내구재 주문",
+      "detail": "현지 12/23 08:30 ET. 시장 예상 전월비 -0.5%.",
+      "source": "미 상무부 인구조사국"
+    },
+    {
       "id": "us-gdp-20261223",
       "date": "2026-12-23",
       "time": "22:30",
@@ -1658,17 +1669,6 @@
       ]
     },
     {
-      "id": "us-durable-20261223",
-      "date": "2026-12-23",
-      "time": "22:30",
-      "market": "US",
-      "category": "macro",
-      "importance": 1,
-      "title": "미국 11월 내구재 주문",
-      "detail": "현지 12/23 08:30 ET. 시장 예상 전월비 -0.5%.",
-      "source": "미 상무부 인구조사국"
-    },
-    {
       "id": "us-newhomesales-20261224",
       "date": "2026-12-24",
       "time": "00:00",
@@ -1728,6 +1728,17 @@
       ]
     },
     {
+      "id": "us-claims-20261224",
+      "date": "2026-12-24",
+      "time": "22:30",
+      "market": "US",
+      "category": "macro",
+      "importance": 1,
+      "title": "미국 신규 실업수당 청구건수",
+      "detail": "현지 12/24 08:30 ET. 전주(12/12 종료 주) 181,000건.",
+      "source": "미 노동부"
+    },
+    {
       "id": "us-earlyclose-20261224",
       "date": "2026-12-24",
       "time": "22:30",
@@ -1749,17 +1760,6 @@
           "source": "NYSE"
         }
       ]
-    },
-    {
-      "id": "us-claims-20261224",
-      "date": "2026-12-24",
-      "time": "22:30",
-      "market": "US",
-      "category": "macro",
-      "importance": 1,
-      "title": "미국 신규 실업수당 청구건수",
-      "detail": "현지 12/24 08:30 ET. 전주(12/12 종료 주) 181,000건.",
-      "source": "미 노동부"
     },
     {
       "id": "xmas-20261225",
@@ -1835,6 +1835,17 @@
       ]
     },
     {
+      "id": "kr-esi-20261229",
+      "date": "2026-12-29",
+      "time": "06:00",
+      "market": "KR",
+      "category": "macro",
+      "importance": 1,
+      "title": "한국 12월 기업경기조사·경제심리지수(ESI)",
+      "detail": "한국은행 발표(06:00).",
+      "source": "한국은행"
+    },
+    {
       "id": "kr-exdiv-20261229",
       "date": "2026-12-29",
       "time": null,
@@ -1863,40 +1874,6 @@
       ]
     },
     {
-      "id": "kr-esi-20261229",
-      "date": "2026-12-29",
-      "time": "06:00",
-      "market": "KR",
-      "category": "macro",
-      "importance": 1,
-      "title": "한국 12월 기업경기조사·경제심리지수(ESI)",
-      "detail": "한국은행 발표(06:00).",
-      "source": "한국은행"
-    },
-    {
-      "id": "kr-lastday-20261230",
-      "date": "2026-12-30",
-      "time": null,
-      "market": "KR",
-      "category": "core",
-      "importance": 3,
-      "title": "한국 증시 연말 폐장(마지막 거래일)",
-      "detail": "2026년 마지막 거래일. 정규장 15:30 종료.",
-      "source": "한국거래소",
-      "explain": {
-        "what": "2026년 한국 증시 마지막 거래일입니다. 정규장은 15:30에 끝납니다.",
-        "why": "연말 결산·평가 기준일이라 기관의 포트폴리오 정리 매매가 나올 수 있습니다.",
-        "watch": "연말 폐장 무렵 수급, 다음 거래일은 2027년 1월 4일."
-      },
-      "links": [
-        {
-          "title": "한국거래소 증시일정 — 휴장일",
-          "url": "https://open.krx.co.kr/contents/MKD/01/0110/01100305/MKD01100305.jsp",
-          "source": "한국거래소"
-        }
-      ]
-    },
-    {
       "id": "kr-industrial-20261230",
       "date": "2026-12-30",
       "time": "08:00",
@@ -1920,18 +1897,19 @@
       ]
     },
     {
-      "id": "kr-holiday-20261231",
-      "date": "2026-12-31",
+      "id": "kr-lastday-20261230",
+      "date": "2026-12-30",
       "time": null,
       "market": "KR",
-      "category": "closed",
+      "category": "core",
       "importance": 3,
-      "title": "한국 증시 연말 휴장",
-      "detail": "한국거래소 연말 휴장일(배당기준일). 미국 증시는 정상 개장.",
+      "title": "한국 증시 연말 폐장(마지막 거래일)",
+      "detail": "2026년 마지막 거래일. 정규장 15:30 종료.",
       "source": "한국거래소",
       "explain": {
-        "what": "한국거래소 연말 휴장일입니다(12월 결산 배당기준일). 미국 증시는 정상 개장합니다.",
-        "why": "국내 주식은 거래·결제가 모두 멈춥니다. 배당 기준일 주주명부가 이날 확정됩니다."
+        "what": "2026년 한국 증시 마지막 거래일입니다. 정규장은 15:30에 끝납니다.",
+        "why": "연말 결산·평가 기준일이라 기관의 포트폴리오 정리 매매가 나올 수 있습니다.",
+        "watch": "연말 폐장 무렵 수급, 다음 거래일은 2027년 1월 4일."
       },
       "links": [
         {
@@ -2001,24 +1979,24 @@
       ]
     },
     {
-      "id": "newyear-20270101",
-      "date": "2027-01-01",
+      "id": "kr-holiday-20261231",
+      "date": "2026-12-31",
       "time": null,
-      "market": "GLOBAL",
+      "market": "KR",
       "category": "closed",
       "importance": 3,
-      "title": "신정 — 한국·미국 증시 휴장",
-      "detail": "한국거래소·NYSE·나스닥 모두 휴장.",
-      "source": "한국거래소·NYSE",
+      "title": "한국 증시 연말 휴장",
+      "detail": "한국거래소 연말 휴장일(배당기준일). 미국 증시는 정상 개장.",
+      "source": "한국거래소",
       "explain": {
-        "what": "신정 — 한국거래소와 NYSE·나스닥이 모두 휴장합니다.",
-        "why": "한국은 12/31에 이어 이틀 연속, 미국은 12/25 이후 첫 휴장입니다. 새해 첫 거래일까지 수급 공백이 이어집니다."
+        "what": "한국거래소 연말 휴장일입니다(12월 결산 배당기준일). 미국 증시는 정상 개장합니다.",
+        "why": "국내 주식은 거래·결제가 모두 멈춥니다. 배당 기준일 주주명부가 이날 확정됩니다."
       },
       "links": [
         {
-          "title": "NYSE 휴장일·거래시간",
-          "url": "https://www.nyse.com/trade/hours-calendars/",
-          "source": "NYSE"
+          "title": "한국거래소 증시일정 — 휴장일",
+          "url": "https://open.krx.co.kr/contents/MKD/01/0110/01100305/MKD01100305.jsp",
+          "source": "한국거래소"
         }
       ]
     },
@@ -2051,6 +2029,28 @@
           "title": "2026년 12월 및 연간 수출입 동향 일정",
           "url": "https://www.knowingasset.com/app/calendar/16355",
           "source": "아는자산"
+        }
+      ]
+    },
+    {
+      "id": "newyear-20270101",
+      "date": "2027-01-01",
+      "time": null,
+      "market": "GLOBAL",
+      "category": "closed",
+      "importance": 3,
+      "title": "신정 — 한국·미국 증시 휴장",
+      "detail": "한국거래소·NYSE·나스닥 모두 휴장.",
+      "source": "한국거래소·NYSE",
+      "explain": {
+        "what": "신정 — 한국거래소와 NYSE·나스닥이 모두 휴장합니다.",
+        "why": "한국은 12/31에 이어 이틀 연속, 미국은 12/25 이후 첫 휴장입니다. 새해 첫 거래일까지 수급 공백이 이어집니다."
+      },
+      "links": [
+        {
+          "title": "NYSE 휴장일·거래시간",
+          "url": "https://www.nyse.com/trade/hours-calendars/",
+          "source": "NYSE"
         }
       ]
     },
@@ -2114,6 +2114,20 @@
       ]
     },
     {
+      "id": "us-jolts-20270106",
+      "date": "2027-01-06",
+      "time": "00:00",
+      "market": "US",
+      "category": "macro",
+      "importance": 1,
+      "title": "미국 11월 JOLTS 구인·이직 보고서",
+      "detail": "현지 1/5 10:00 ET. 구인 건수와 자발적 이직률 확인.",
+      "source": "미 노동부(BLS)",
+      "terms": [
+        "JOLTS"
+      ]
+    },
+    {
       "id": "ces-2027-20270106",
       "date": "2027-01-06",
       "time": null,
@@ -2139,51 +2153,6 @@
           "url": "https://www.deloitte.com/content/dam/assets-zone1/kr/ko/docs/industries/technology-media-telecommunications/2026/ces-2027-preview.pdf",
           "source": "딜로이트",
           "date": "2026-12"
-        }
-      ]
-    },
-    {
-      "id": "us-jolts-20270106",
-      "date": "2027-01-06",
-      "time": "00:00",
-      "market": "US",
-      "category": "macro",
-      "importance": 1,
-      "title": "미국 11월 JOLTS 구인·이직 보고서",
-      "detail": "현지 1/5 10:00 ET. 구인 건수와 자발적 이직률 확인.",
-      "source": "미 노동부(BLS)",
-      "terms": [
-        "JOLTS"
-      ]
-    },
-    {
-      "id": "samsung-q4-prelim-20270108",
-      "date": "2027-01-08",
-      "time": null,
-      "market": "KR",
-      "category": "earnings",
-      "importance": 3,
-      "title": "삼성전자 4분기 잠정실적 (일정 확인 중)",
-      "detail": "삼성전자는 분기 종료 7~10일 뒤 사전 공지 없이 잠정실적을 공시합니다. 최근 4년 4분기 잠정실적은 1월 7~8일로 1월 8일(금)이 유력하지만 공식 일정은 아직 미공지. 확정실적·컨퍼런스콜은 1월 말 예정(2026년은 1월 29일).",
-      "source": "삼성전자 IR·DART",
-      "check": true,
-      "explain": {
-        "what": "삼성전자가 2026년 4분기(10~12월) 매출과 영업이익 잠정치를 공시하는 날입니다. 회사가 사전에 날짜를 예고하지 않고 발표합니다.",
-        "why": "국내 시가총액 1위 기업의 분기 실적 첫 신호이고, 메모리 가격과 HBM 매출이 반도체 업종 전체와 국내 증시 방향을 좌우합니다.",
-        "watch": "영업이익 추정치와 반도체(DS)부문 흑자 폭, 메모리 가격 상승이 HBM·고용량 DDR5 매출로 이어지는지."
-      },
-      "links": [
-        {
-          "title": "삼성전자 분기 실적 발표 일정(잠정 10/8·컨콜 10/29 기준)",
-          "url": "https://www.dongriarchive.com/ko/post/samsung-q3-2026-earnings-calendar",
-          "source": "동그리의 기록소",
-          "date": "2026-09-28"
-        },
-        {
-          "title": "삼성전자 2026년 4분기 실적 이벤트",
-          "url": "https://whaleradar.com/ko/events/samsung-q4-2026",
-          "source": "WhaleRadar",
-          "date": "2026-12-22"
         }
       ]
     },
@@ -2222,6 +2191,65 @@
           "title": "BLS 고용보고서 공식 발표 일정",
           "url": "https://www.bls.gov/schedule/news_release/empsit.htm",
           "source": "미 노동부(BLS)"
+        }
+      ]
+    },
+    {
+      "id": "samsung-q4-prelim-20270108",
+      "date": "2027-01-08",
+      "time": null,
+      "market": "KR",
+      "category": "earnings",
+      "importance": 3,
+      "title": "삼성전자 4분기 잠정실적 (일정 확인 중)",
+      "detail": "삼성전자는 분기 종료 7~10일 뒤 사전 공지 없이 잠정실적을 공시합니다. 최근 4년 4분기 잠정실적은 1월 7~8일로 1월 8일(금)이 유력하지만 공식 일정은 아직 미공지. 확정실적·컨퍼런스콜은 1월 말 예정(2026년은 1월 29일).",
+      "source": "삼성전자 IR·DART",
+      "check": true,
+      "explain": {
+        "what": "삼성전자가 2026년 4분기(10~12월) 매출과 영업이익 잠정치를 공시하는 날입니다. 회사가 사전에 날짜를 예고하지 않고 발표합니다.",
+        "why": "국내 시가총액 1위 기업의 분기 실적 첫 신호이고, 메모리 가격과 HBM 매출이 반도체 업종 전체와 국내 증시 방향을 좌우합니다.",
+        "watch": "영업이익 추정치와 반도체(DS)부문 흑자 폭, 메모리 가격 상승이 HBM·고용량 DDR5 매출로 이어지는지."
+      },
+      "links": [
+        {
+          "title": "삼성전자 분기 실적 발표 일정(잠정 10/8·컨콜 10/29 기준)",
+          "url": "https://www.dongriarchive.com/ko/post/samsung-q3-2026-earnings-calendar",
+          "source": "동그리의 기록소",
+          "date": "2026-09-28"
+        },
+        {
+          "title": "삼성전자 2026년 4분기 실적 이벤트",
+          "url": "https://whaleradar.com/ko/events/samsung-q4-2026",
+          "source": "WhaleRadar",
+          "date": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "ipo-bnkspac4-sub-20270111",
+      "date": "2027-01-11",
+      "time": "10:00",
+      "market": "KR",
+      "category": "ipo",
+      "importance": 1,
+      "title": "BNK제4호스팩 공모주 청약 (1/11~12)",
+      "detail": "코스닥 스팩. 확정 공모가 2,000원(750만 주·150억 원). 수요예측 1/5~6, 환불 1/14. 주관 BNK투자증권.",
+      "source": "DART·증권신고서",
+      "terms": [
+        "스팩",
+        "공모가"
+      ],
+      "explain": {
+        "what": "2027년 첫 국내 공모주 청약으로, BNK제4호스팩의 일반청약(1월 11~12일)입니다.",
+        "why": "연초 코스닥 공모주 일정의 시작을 알리는 스팩 청약입니다.",
+        "watch": "스팩 상장 후 합병 대상 탐색 및 연이어 열리는 일반 기업 청약(1/13 제이앤티지 등) 자금 회전."
+      },
+      "links": [
+        {
+          "title": "2027년 1월 공모주 청약 일정 8종목 총정리",
+          "url": "https://info05808.tistory.com/32",
+          "source": "DART 정리",
+          "date": "2026-12-25"
         }
       ]
     },
@@ -2280,36 +2308,6 @@
       ]
     },
     {
-      "id": "tsmc-q4-20270114",
-      "date": "2027-01-14",
-      "time": null,
-      "market": "GLOBAL",
-      "category": "earnings",
-      "importance": 2,
-      "title": "TSMC 4분기 실적 발표 (일정 확인 중)",
-      "detail": "회사 공식 공지 전(일정 확인 중). 최근 3년 기준 1월 14일(목) 유력 의견과 셋째 주 목요일 패턴상 1월 21일(목) 예상(TipRanks 등)이 공존. 4분기 매출 가이던스 523억~543억 달러.",
-      "source": "TSMC IR",
-      "check": true,
-      "explain": {
-        "what": "TSMC가 2026년 4분기 실적과 2027년 설비투자·1분기 매출 전망을 발표하는 날입니다(일정 확인 중).",
-        "why": "AI 반도체 위탁생산 1위 기업의 실적은 엔비디아 등 AI 칩 수요와 글로벌·국내 반도체 업종의 분위기를 가르는 지표입니다.",
-        "watch": "4분기 매출(가이던스 523억~543억 달러)과 총마진, 2027년 설비투자 가이던스, 2나노 매출 비중."
-      },
-      "links": [
-        {
-          "title": "TSMC 4분기 법설회 일정·전망",
-          "url": "https://www.vlsi.kr/ko/tsmc-tsm-2nm-ramp-margin-bull-bear-ko/",
-          "source": "VLSI Korea Research",
-          "date": "2026-12-16"
-        },
-        {
-          "title": "TSMC (TSM) Earnings Dates (Est. Jan 21, TBA)",
-          "url": "https://www.tipranks.com/stocks/tsm/earnings",
-          "source": "TipRanks"
-        }
-      ]
-    },
-    {
       "id": "kr-bok-rate-20270114",
       "date": "2027-01-14",
       "time": "10:30",
@@ -2339,6 +2337,39 @@
           "source": "연합뉴스TV",
           "date": "2026-10-29"
         }
+      ]
+    },
+    {
+      "id": "tsmc-q4-20270114",
+      "date": "2027-01-14",
+      "time": "15:00",
+      "market": "GLOBAL",
+      "category": "earnings",
+      "importance": 2,
+      "title": "TSMC 4분기 실적 발표 (컨퍼런스콜)",
+      "detail": "TSMC 공식 확정(대만시간 14:00 = 한국시간 15:00, 타이베이 만다린 오리엔탈 호텔). 4분기 매출 가이던스 523억~543억 달러(총마진 65.0~67.0%, 영업마진 56.5~58.5%). 침묵기간 1/4~1/13.",
+      "source": "TSMC IR",
+      "explain": {
+        "what": "TSMC가 2026년 4분기 실적과 2027년 1분기 가이던스·설비투자 전망을 공식 발표하는 컨퍼런스콜입니다(한국시간 15:00).",
+        "why": "AI 반도체 위탁생산 1위 기업의 실적은 엔비디아 등 AI 칩 수요와 글로벌·국내 반도체 업종의 분위기를 가르는 핵심 지표입니다.",
+        "watch": "4분기 매출(가이던스 523억~543억 달러)과 총마진(65~67%), 2027년 설비투자 계획 및 1분기 매출 가이던스."
+      },
+      "links": [
+        {
+          "title": "TSMC 2026 Q4 Quarterly Results (공식)",
+          "url": "https://investor.tsmc.com/english/quarterly-results/2026/q4",
+          "source": "TSMC IR"
+        },
+        {
+          "title": "台積電: 1/14 4Q26 법설회 개최 공시",
+          "url": "https://news.cnyes.com/news/id/6704060",
+          "source": "鉅亨網",
+          "date": "2026-12-24"
+        }
+      ],
+      "terms": [
+        "가이던스",
+        "컨퍼런스콜"
       ]
     },
     {
@@ -2412,17 +2443,6 @@
       ]
     },
     {
-      "id": "us-bac-earnings-20270115",
-      "date": "2027-01-15",
-      "time": null,
-      "market": "US",
-      "category": "earnings",
-      "importance": 1,
-      "title": "뱅크오브아메리카(BAC) 4분기 실적",
-      "detail": "현지 1/15 장 시작 전 발표.",
-      "source": "뱅크오브아메리카 IR"
-    },
-    {
       "id": "us-retail-20270115",
       "date": "2027-01-15",
       "time": "22:30",
@@ -2450,20 +2470,40 @@
       ]
     },
     {
-      "id": "us-mlk-20270118",
-      "date": "2027-01-18",
+      "id": "us-bac-earnings-20270115",
+      "date": "2027-01-15",
       "time": null,
-      "market": "GLOBAL",
-      "category": "closed",
-      "importance": 3,
-      "title": "마틴 루서 킹 주니어 데이 — 미국 증시 휴장",
-      "detail": "NYSE·나스닥 휴장. 미국 채권 시장도 휴장.",
-      "source": "NYSE·Nasdaq",
+      "market": "US",
+      "category": "earnings",
+      "importance": 1,
+      "title": "뱅크오브아메리카(BAC) 4분기 실적",
+      "detail": "현지 1/15 장 시작 전 발표.",
+      "source": "뱅크오브아메리카 IR"
+    },
+    {
+      "id": "us-option-expiry-20270115",
+      "date": "2027-01-15",
+      "time": null,
+      "market": "US",
+      "category": "issue",
+      "importance": 2,
+      "title": "미국 1월 옵션 만기일 (OPEX)",
+      "detail": "1월 셋째 금요일 미국 월간 옵션 만기일. 12월 소매판매 발표(22:30)와 겹쳐 장중·마감 변동성 확대 유의.",
+      "source": "NYSE·옵션만기 달력",
+      "terms": [
+        "트리플 위칭"
+      ],
+      "explain": {
+        "what": "매월 셋째 금요일 돌아오는 미국 주식·ETF 월간 옵션 만기일입니다.",
+        "why": "만기 결제를 앞둔 기관의 헤지 조정(감마·델타) 물량으로 주요 지수와 대형 기술주 변동성이 커질 수 있습니다.",
+        "watch": "같은 날 22:30 미국 12월 소매판매와 맞물린 S&P500·나스닥 마감 수급."
+      },
       "links": [
         {
-          "title": "NYSE 휴장일·거래시간",
-          "url": "https://www.nyse.com/trade/hours-calendars/",
-          "source": "NYSE"
+          "title": "2027년 1월 미국 매크로 캘린더",
+          "url": "https://siondevelope.tistory.com/193",
+          "source": "블로그 정리",
+          "date": "2026-12-25"
         }
       ]
     },
@@ -2494,6 +2534,24 @@
       ]
     },
     {
+      "id": "us-mlk-20270118",
+      "date": "2027-01-18",
+      "time": null,
+      "market": "GLOBAL",
+      "category": "closed",
+      "importance": 3,
+      "title": "마틴 루서 킹 주니어 데이 — 미국 증시 휴장",
+      "detail": "NYSE·나스닥 휴장. 미국 채권 시장도 휴장.",
+      "source": "NYSE·Nasdaq",
+      "links": [
+        {
+          "title": "NYSE 휴장일·거래시간",
+          "url": "https://www.nyse.com/trade/hours-calendars/",
+          "source": "NYSE"
+        }
+      ]
+    },
+    {
       "id": "ipo-e9pay-sub-20270119",
       "date": "2027-01-19",
       "time": "10:00",
@@ -2516,32 +2574,6 @@
           "title": "2027년 1월 증시 캘린더 — 공모주 청약",
           "url": "https://jangjeon.kr/calendar/2027-01/",
           "source": "장전"
-        }
-      ]
-    },
-    {
-      "id": "ipo-cischemical-sub-20270121",
-      "date": "2027-01-21",
-      "time": "10:00",
-      "market": "KR",
-      "category": "ipo",
-      "importance": 1,
-      "title": "씨아이에스케미칼 공모주 청약 (1/21~22)",
-      "detail": "코스닥(기술특례, 12월에서 연기). 희망 공모가 5,000~6,000원(하향 조정). 주관 KB증권(단독). 환불 1/26, 상장 2/3 예정.",
-      "source": "DART·KIND",
-      "terms": [
-        "공모가"
-      ],
-      "explain": {
-        "what": "배터리 재활용·이차전지 소재 기업 씨아이에스케미칼의 일반청약(1월 21~22일)입니다. 수요예측은 1월 11~15일 예정입니다.",
-        "why": "희망 공모가 밴드를 5,400~6,800원에서 5,000~6,000원으로 낮춰 재도전하는 기술특례 IPO입니다.",
-        "watch": "확정 공모가와 상장 직후 유통 가능 물량 비율(37.7%)."
-      },
-      "links": [
-        {
-          "title": "2027년 1월 공모주 일정 · 씨아이에스케미칼",
-          "url": "https://mulstock.com/%EA%B3%B5%EB%AA%A8%EC%A3%BC/2027-01",
-          "source": "멀스톡"
         }
       ]
     },
@@ -2581,6 +2613,32 @@
       ]
     },
     {
+      "id": "ipo-cischemical-sub-20270121",
+      "date": "2027-01-21",
+      "time": "10:00",
+      "market": "KR",
+      "category": "ipo",
+      "importance": 1,
+      "title": "씨아이에스케미칼 공모주 청약 (1/21~22)",
+      "detail": "코스닥(기술특례, 12월에서 연기). 희망 공모가 5,000~6,000원(하향 조정). 주관 KB증권(단독). 환불 1/26, 상장 2/3 예정.",
+      "source": "DART·KIND",
+      "terms": [
+        "공모가"
+      ],
+      "explain": {
+        "what": "배터리 재활용·이차전지 소재 기업 씨아이에스케미칼의 일반청약(1월 21~22일)입니다. 수요예측은 1월 11~15일 예정입니다.",
+        "why": "희망 공모가 밴드를 5,400~6,800원에서 5,000~6,000원으로 낮춰 재도전하는 기술특례 IPO입니다.",
+        "watch": "확정 공모가와 상장 직후 유통 가능 물량 비율(37.7%)."
+      },
+      "links": [
+        {
+          "title": "2027년 1월 공모주 일정 · 씨아이에스케미칼",
+          "url": "https://mulstock.com/%EA%B3%B5%EB%AA%A8%EC%A3%BC/2027-01",
+          "source": "멀스톡"
+        }
+      ]
+    },
+    {
       "id": "nflx-earnings-20270122",
       "date": "2027-01-22",
       "time": "06:00",
@@ -2590,6 +2648,39 @@
       "title": "넷플릭스(NFLX) 4분기 실적",
       "detail": "현지 1/21 장 마감 후 = 한국 1/22 새벽.",
       "source": "넷플릭스 IR"
+    },
+    {
+      "id": "jp-boj-20270122",
+      "date": "2027-01-22",
+      "time": null,
+      "market": "GLOBAL",
+      "category": "core",
+      "importance": 2,
+      "title": "일본은행(BOJ) 금리 결정·전망보고서",
+      "detail": "1월 21~22일 금융정책결정회의. 결정 내용·경제/물가 전망보고서(기본적 견해) 발표(시각 미정, 통상 정오 전후), 총재 기자회견 15:30.",
+      "source": "일본은행(BOJ)",
+      "terms": [
+        "BOJ",
+        "기준금리"
+      ],
+      "explain": {
+        "what": "일본은행(BOJ)이 1월 21~22일 회의 결과를 발표하고 분기 경제·물가 전망보고서를 내놓는 날입니다.",
+        "why": "BOJ의 금리·통화정책 기조 변화는 엔/달러 환율과 엔캐리 트레이드 청산 여부에 영향을 줘 한국·미국 증시에도 파급됩니다.",
+        "watch": "단기 정책금리 결정, 물가 전망 수정 폭, 15:30 우에다 총재 기자회견 발언."
+      },
+      "links": [
+        {
+          "title": "公表予定 : 日本銀行 Bank of Japan",
+          "url": "https://www.boj.or.jp/about/calendar/index.htm",
+          "source": "BOJ 공식",
+          "date": "2026-12-25"
+        },
+        {
+          "title": "Monetary Policy Meetings (BOJ)",
+          "url": "https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm",
+          "source": "BOJ 공식"
+        }
+      ]
     },
     {
       "id": "ipo-bumhan-sub-20270125",
@@ -2770,8 +2861,8 @@
     {
       "id": "chip-export-controls",
       "title": "미 수출통제 현대화법 — 트럼프 서명 방침",
-      "status": "거부권 불행사 · 서명 방침 (12/24)",
-      "updated": "2026-12-25",
+      "status": "트럼프 서명 방침 · 중국 반격 경고 (12/25)",
+      "updated": "2026-12-26",
       "accent": "core",
       "points": [
         "12/21(현지) 미 하원이 '수출통제 현대화법'을 331대 0으로 통과시켜 트럼프 대통령 서명만 남았습니다(상원은 12/20 만장일치 통과).",
@@ -2780,48 +2871,25 @@
       ],
       "links": [
         {
-          "title": "트럼프 \"칩 수출통제법안에 거부권 행사 안 하고 서명할 것\"",
-          "url": "https://www.yna.co.kr/view/AKR20261225003600071",
-          "source": "연합뉴스",
+          "title": "트럼프 '대중 반도체 수출통제법' 서명 예고…중국 '반드시 반격' 다짐",
+          "url": "https://www.hani.co.kr/arti/international/america/1293717.html",
+          "source": "한겨레",
           "date": "2026-12-25"
         },
         {
-          "title": "Trump will sign sweeping export controls bill despite reservations",
-          "url": "https://www.nbcnews.com/business/economy/trump-sign-export-controls-bill-reservations-rcna616312",
-          "source": "NBC News",
-          "date": "2026-12-24"
-        },
-        {
-          "title": "House passes bill to tighten AI export controls in aftermath of Nvidia hearings",
-          "url": "https://apnews.com/article/chips-china-nvidia-export-controls-c9e2cf6aa5d50855eb8328f43faa74f7",
-          "source": "AP News",
-          "date": "2026-12-21"
-        },
-        {
-          "title": "House passes AI chip export restrictions, sending bill to Trump's desk",
-          "url": "https://www.nbcnews.com/business/economy/house-passes-ai-chip-export-limits-trump-nvidia-rcna615847",
-          "source": "NBC News",
-          "date": "2026-12-21"
-        },
-        {
-          "title": "House sends China chip sales crackdown to Trump's desk",
-          "url": "https://www.axios.com/2026/12/21/house-passes-chip-export-controls-ai-nvidia",
-          "source": "Axios",
-          "date": "2026-12-21"
-        },
-        {
-          "title": "韓 HBM 장비도 中수출 막히나…美하원, 오늘 수출통제법 표결",
-          "url": "https://www.news1.kr/world/usa-canada/6394416",
-          "source": "뉴스1",
-          "date": "2026-12-22"
+          "title": "트럼프 '반도체 수출통제법 서명'…중국 '단호히 반격'",
+          "url": "https://www.joongang.co.kr/article/25490910",
+          "source": "중앙일보",
+          "date": "2026-12-25"
         }
-      ]
+      ],
+      "summary": "트럼프 대통령이 12/24 거부권 불행사·서명 방침을 밝힌 가운데, 중국 외교부·상무부가 12/25 '단호히 반격할 것'이라고 경고했습니다."
     },
     {
       "id": "ipo-market",
-      "title": "12월 IPO 시장 — 이번 주 상장 4곳, 청약은 새해부터",
-      "status": "이번 주 상장 4곳 · 청약 없음",
-      "updated": "2026-12-21",
+      "title": "2027년 1월 공모주 — 청약 8종목 예정",
+      "status": "12월 종료 · 1/11~27 청약 집중",
+      "updated": "2026-12-26",
       "accent": "ipo",
       "points": [
         "이번 주(12/21~24) 인터엑스(21일)·데스틴파워(22일)·엠디에스코리아(23일)·제논(24일) 4곳이 나흘 연속 코스닥에 상장합니다. 이번 주 공모청약은 없습니다.",
@@ -2830,35 +2898,13 @@
       ],
       "links": [
         {
-          "title": "IPO 철회·연기 잇따라… 11개 기업 5620억 조달 차질",
-          "url": "https://www.etoday.co.kr/news/view/2658228",
-          "source": "이투데이",
-          "date": "2026-12-09"
-        },
-        {
-          "title": "38커뮤니케이션 신규상장 일정",
-          "url": "http://www.38.co.kr/html/fund/ipo.htm?o=nw",
-          "source": "38커뮤니케이션"
-        },
-        {
-          "title": "이나인페이, 증권신고서 정정 제출… IPO 일정 내년 1월로 순연",
-          "url": "https://www.mt.co.kr/stock/2026/12/09/2026120910092364061",
-          "source": "머니투데이",
-          "date": "2026-12-09"
-        },
-        {
-          "title": "인터엑스·데스틴파워·엠디에스코리아 등 4곳 코스닥 입성[증시캘린더]",
-          "url": "https://www.edaily.co.kr/News/Read?newsId=01207046645680488",
-          "source": "이데일리",
-          "date": "2026-12-20"
-        },
-        {
-          "title": "12월 4주차 공모주 캘린더: 4곳 상장, 청약은 1월로",
-          "url": "https://ipomoa.com/notes/56",
-          "source": "공모주나침반",
-          "date": "2026-12-18"
+          "title": "2027년 1월 공모주 청약 일정 총정리",
+          "url": "https://marketreport.tistory.com/66",
+          "source": "DART 정리",
+          "date": "2026-12-25"
         }
-      ]
+      ],
+      "summary": "12/24 제논 상장으로 2026년 일정이 마무리됐고, 1/11 BNK제4호스팩부터 1/27 피지티까지 코스닥 8종목(일반 7·스팩 1) 청약이 몰려 있습니다."
     },
     {
       "id": "tesla-spacex",
