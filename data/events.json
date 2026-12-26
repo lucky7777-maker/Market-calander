@@ -1,7 +1,7 @@
 {
   "title": "한국·미국 증시 주요 일정",
   "timezone": "Asia/Seoul",
-  "updated_at": "2026-12-26T06:42+09:00",
+  "updated_at": "2026-12-27T06:43+09:00",
   "period": "2026-12-01 ~ 2027-01-28",
   "events": [
     {
@@ -1795,10 +1795,33 @@
       "time": "12:00",
       "market": "KR",
       "category": "macro",
-      "importance": 1,
+      "importance": 2,
       "title": "한국은행 2027년 통화신용정책 운영방향",
       "detail": "한국은행(12:00). 내년 금리 운용 방향 제시.",
-      "source": "한국은행"
+      "source": "한국은행",
+      "terms": [
+        "기준금리",
+        "점도표"
+      ],
+      "explain": {
+        "what": "한국은행법 제6조에 따라 매년 말 공표하는 「2027년 통화신용정책 운영방향」으로, 내년 금리 운용 원칙과 주요 추진 과제를 제시합니다.",
+        "why": "올해 하반기 세 차례 인상으로 기준금리가 3.25%가 된 상태에서 1월 14일 새해 첫 금통위를 앞두고 긴축 수위를 가늠할 수 있는 문서입니다.",
+        "watch": "추가 금리 인상 문구 강도, 물가·환율·가계부채 언급, 1월 14일 금통위 시그널."
+      },
+      "links": [
+        {
+          "title": "한은 내년 기준금리 가늠자 공개…'긴축'으로 시작할까?",
+          "url": "https://news.bizwatch.co.kr/article/finance/2026/12/18/0019",
+          "source": "비즈워치",
+          "date": "2026-12-20"
+        },
+        {
+          "title": "[2027 경제전망] ④ \"한미 금리 더 오른다…환율은 1,300원대 초반\"",
+          "url": "https://www.yna.co.kr/view/AKR20261226045500002",
+          "source": "연합뉴스",
+          "date": "2026-12-27"
+        }
+      ]
     },
     {
       "id": "kr-buydeadline-20261228",
@@ -2071,22 +2094,22 @@
       },
       "links": [
         {
+          "title": "중국 '미국 반도체법 시행되면 글로벌 경제 혼란 초래할 것'",
+          "url": "https://www.bbc.com/korean/articles/cv2ddxj3w0k7o",
+          "source": "BBC News 코리아",
+          "date": "2026-12-26"
+        },
+        {
+          "title": "트럼프 “반도체 수출통제법 서명”…중국 “단호히 반격”",
+          "url": "https://www.joongang.co.kr/article/25490910",
+          "source": "중앙일보",
+          "date": "2026-12-25"
+        },
+        {
           "title": "트럼프 \"칩 수출통제법안에 거부권 행사 안 하고 서명할 것\"",
           "url": "https://www.yna.co.kr/view/AKR20261225003600071",
           "source": "연합뉴스",
           "date": "2026-12-25"
-        },
-        {
-          "title": "Trump says he will sign a bill curbing China's access to advanced US computing chips",
-          "url": "https://apnews.com/article/trump-china-ai-chip-controls-congress-315ba62255081296ea4ecfecb404d7b1",
-          "source": "AP News",
-          "date": "2026-12-24"
-        },
-        {
-          "title": "Trump will sign sweeping export controls bill despite reservations",
-          "url": "https://www.nbcnews.com/business/economy/trump-sign-export-controls-bill-reservations-rcna616312",
-          "source": "NBC News",
-          "date": "2026-12-24"
         }
       ]
     },
@@ -2111,6 +2134,20 @@
           "url": "https://open.krx.co.kr/contents/MKD/01/0110/01100305/MKD01100305.jsp",
           "source": "한국거래소"
         }
+      ]
+    },
+    {
+      "id": "us-ism-mfg-20270106",
+      "date": "2027-01-06",
+      "time": "00:00",
+      "market": "US",
+      "category": "macro",
+      "importance": 2,
+      "title": "미국 12월 ISM 제조업 PMI",
+      "detail": "현지 1/5 10:00 ET. 신년 휴일 일정으로 JOLTS 구인·이직 보고서와 같은 시각에 발표. 50 기준선 상회 여부와 물가 하위지수 확인.",
+      "source": "ISM(미국공급관리협회)",
+      "terms": [
+        "ISM PMI"
       ]
     },
     {
@@ -2154,6 +2191,20 @@
           "source": "딜로이트",
           "date": "2026-12"
         }
+      ]
+    },
+    {
+      "id": "us-ism-svc-20270108",
+      "date": "2027-01-08",
+      "time": "00:00",
+      "market": "US",
+      "category": "macro",
+      "importance": 2,
+      "title": "미국 12월 ISM 서비스업 PMI",
+      "detail": "현지 1/7 10:00 ET. 같은 날 밤(22:30) 12월 고용보고서 발표를 앞두고 서비스업 경기·고용·물가 흐름 점검.",
+      "source": "ISM(미국공급관리협회)",
+      "terms": [
+        "ISM PMI"
       ]
     },
     {
@@ -2861,8 +2912,8 @@
     {
       "id": "chip-export-controls",
       "title": "미 수출통제 현대화법 — 트럼프 서명 방침",
-      "status": "트럼프 서명 방침 · 중국 반격 경고 (12/25)",
-      "updated": "2026-12-26",
+      "status": "서명 시한 1/1 · 중국 보복 경고 지속 (12/26)",
+      "updated": "2026-12-27",
       "accent": "core",
       "points": [
         "12/21(현지) 미 하원이 '수출통제 현대화법'을 331대 0으로 통과시켜 트럼프 대통령 서명만 남았습니다(상원은 12/20 만장일치 통과).",
@@ -2871,19 +2922,19 @@
       ],
       "links": [
         {
-          "title": "트럼프 '대중 반도체 수출통제법' 서명 예고…중국 '반드시 반격' 다짐",
-          "url": "https://www.hani.co.kr/arti/international/america/1293717.html",
-          "source": "한겨레",
-          "date": "2026-12-25"
+          "title": "중국 '미국 반도체법 시행되면 글로벌 경제 혼란 초래할 것'",
+          "url": "https://www.bbc.com/korean/articles/cv2ddxj3w0k7o",
+          "source": "BBC News 코리아",
+          "date": "2026-12-26"
         },
         {
-          "title": "트럼프 '반도체 수출통제법 서명'…중국 '단호히 반격'",
-          "url": "https://www.joongang.co.kr/article/25490910",
-          "source": "중앙일보",
-          "date": "2026-12-25"
+          "title": "중국 \"미국, 반도체 수출통제법 시행하면 단호히 반격\"",
+          "url": "https://www.ytn.co.kr/_ln/0104_202612262313221737",
+          "source": "YTN",
+          "date": "2026-12-26"
         }
       ],
-      "summary": "트럼프 대통령이 12/24 거부권 불행사·서명 방침을 밝힌 가운데, 중국 외교부·상무부가 12/25 '단호히 반격할 것'이라고 경고했습니다."
+      "summary": "12/24 트럼프 서명 방침 예고 뒤 중국 상무부·외교부가 12/25~26 거듭 \"글로벌 공급망 혼란·단호히 반격\"을 경고했습니다. 1/1 서명 시한과 희토류 대응이 핵심입니다."
     },
     {
       "id": "ipo-market",
@@ -3027,20 +3078,29 @@
     {
       "id": "kr-rate",
       "title": "한국은행 기준금리 3.25% · 추가 인상 가능성",
-      "status": "긴축 기조",
-      "updated": "2026-12-11",
+      "status": "12/27 운영방향 발표 · 2027 금통위 8회 확정",
+      "updated": "2026-12-27",
       "accent": "issue",
       "points": [
         "한국은행이 11/26 기준금리를 연 3.25%로 인상하며 추가 인상 가능성을 열어두었습니다.",
-        "미국 FOMC(12/10)도 0.25%p 인상을 단행해 한·미 동반 긴축 기조가 이어지고 있습니다."
+        "2027년 기준금리 결정 회의 일정(8회): 1/14, 2/25, 4/9, 5/27, 7/15, 8/26, 10/15, 11/25.",
+        "주요 경제연구기관장들도 2027년 한은 1~2차례 추가 인상 및 미 연준 2차례 추가 인상을 전망했습니다(연합뉴스 12/27)."
       ],
       "links": [
         {
-          "title": "한국은행 2026년 12월 통계공표일정",
-          "url": "https://www.bok.or.kr/portal/stats/statsPublictSchdul/listCldr.do?date=2026-12&menuNo=200775",
-          "source": "한국은행"
+          "title": "[2027 경제전망] ④ \"한미 금리 더 오른다…환율은 1,300원대 초반\"",
+          "url": "https://www.yna.co.kr/view/AKR20261226045500002",
+          "source": "연합뉴스",
+          "date": "2026-12-27"
+        },
+        {
+          "title": "한은 내년 기준금리 가늠자 공개…'긴축'으로 시작할까?",
+          "url": "https://news.bizwatch.co.kr/article/finance/2026/12/18/0019",
+          "source": "비즈워치",
+          "date": "2026-12-20"
         }
-      ]
+      ],
+      "summary": "12/27 「2027년 통화신용정책 운영방향」 발표 예정. 2027년 금리 결정 회의는 1/14·2/25·4/9·5/27·7/15·8/26·10/15·11/25로 확정됐습니다."
     },
     {
       "id": "nasdaq-23h",
