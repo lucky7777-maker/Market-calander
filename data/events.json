@@ -1,7 +1,7 @@
 {
   "title": "한국·미국 증시 주요 일정",
   "timezone": "Asia/Seoul",
-  "updated_at": "2026-12-30T06:52+09:00",
+  "updated_at": "2026-12-31T06:45+09:00",
   "period": "2026-12-01 ~ 2027-01-28",
   "events": [
     {
@@ -1969,7 +1969,7 @@
       "category": "core",
       "importance": 3,
       "title": "삼성전자·SK하이닉스 중국 공장 미 장비 반입 허가 만료",
-      "detail": "미 상무부(BIS)가 연간 단위로 전환한 삼성전자 시안(NAND)·SK하이닉스 우시(DRAM)·다롄(NAND) 공장의 미국산 장비 반입 허가가 12/31 만료. 수출통제법(매치법) 예외 여부와 별개로 매년 갱신 필요. 미 상무부 심사 중.",
+      "detail": "미 상무부(BIS)가 연간 단위로 전환한 삼성전자 시안(NAND)·SK하이닉스 우시(DRAM)·다롄(NAND) 공장의 미국산 장비 반입 허가가 12/31 만료. 12/30(현지 오전) 기준 승인 공시 없음 — 연말 '막판 승인' 여부와 유지·보수 외 고도화 장비 허용 범위에 주목.",
       "source": "대한경제·매일일보·뉴스토마토",
       "terms": [
         "HBM"
@@ -1980,6 +1980,12 @@
         "watch": "연말 만료 전 갱신 승인 발표 여부와 첨단 공정 장비 반입 허용 범위."
       },
       "links": [
+        {
+          "title": "삼성·SK 中 반도체 공장 美 장비 허가 31일 만료…'연말 막판 승인' 재연되나",
+          "url": "https://www.etnews.com/20261230000306",
+          "source": "전자신문",
+          "date": "2026-12-30"
+        },
         {
           "title": "연말연시 덮친 美 '이중 시한'…삼성ㆍSK 中 공장 긴장",
           "url": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612281324261750998",
@@ -2030,22 +2036,34 @@
       "category": "core",
       "importance": 2,
       "title": "12월 FOMC 의사록 공개",
-      "detail": "현지 12/30 14:00 ET. 12/8~9 회의 의사록 — 인상 폭 논의 배경 확인.",
+      "detail": "현지 12/30 14:00 ET 공개 완료. 12/8~9 회의(4.00~4.25% 만장일치 인상) 의사록에서 거의 모든 위원이 추가 금리 인상을 시사했고, 일부 위원은 물가 둔화가 더딜 경우 0.25%p보다 큰 폭(0.5%p) 인상 가능성도 언급.",
       "source": "연준",
       "terms": [
         "FOMC",
         "점도표"
       ],
       "explain": {
-        "what": "12월 FOMC(12/8~9) 의사록이 공개됩니다(현지 12/30 14:00 ET = 한국 12/31 04:00).",
+        "what": "12월 FOMC(12/8~9) 의사록이 공개됐습니다(현지 12/30 14:00 ET = 한국 12/31 04:00). 전원 0.25%p 인상(4.00~4.25%)에 동의했고 거의 모든 위원이 추가 인상이 필요할 것으로 봤습니다.",
         "why": "결정문에는 드러나지 않은 위원들 간 논쟁이 담깁니다. 0.25%p와 0.5%p 사이에서 무엇을 두고 다퉜는지 알 수 있습니다.",
-        "watch": "인상 폭 논의, 물가·고용 판단, 향후 금리 경로에 대한 언급."
+        "watch": "인플레 상방 위험(관세·에너지·AI 데이터센터 투자 비용), 추가 인상 횟수 및 일부 위원의 0.5%p 언급 여파."
       },
       "links": [
         {
           "title": "연준 2026년 12월 일정(의사록 12/30)",
           "url": "https://www.federalreserve.gov/newsevents/2026-december.htm",
           "source": "미 연준"
+        },
+        {
+          "title": "FOMC 12월 회의 의사록 원문 (2026-12-08~09)",
+          "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm",
+          "source": "미 연준",
+          "date": "2026-12-30"
+        },
+        {
+          "title": "Fed officials see more rate hikes ahead, with some open to bigger moves",
+          "url": "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html",
+          "source": "CNBC",
+          "date": "2026-12-30"
         }
       ]
     },
